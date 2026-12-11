@@ -1,0 +1,139 @@
+const IRCC_DRAWS_URL =
+  "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json";
+
+const scoreRanges = [
+  ["dd1", "601-1200"],
+  ["dd2", "501-600"],
+  ["dd3", "451-500"],
+  ["dd4", "491-500"],
+  ["dd5", "481-490"],
+  ["dd6", "471-480"],
+  ["dd7", "461-470"],
+  ["dd8", "451-460"],
+  ["dd9", "401-450"],
+  ["dd10", "441-450"],
+  ["dd11", "431-440"],
+  ["dd12", "421-430"],
+  ["dd13", "411-420"],
+  ["dd14", "401-410"],
+  ["dd15", "351-400"],
+  ["dd16", "301-350"],
+  ["dd17", "0-300"],
+  ["dd18", "Total"],
+];
+
+const categoryMappings = [
+  [/provincial nominee program/i, "PNP"],
+  [/french[- ]language proficiency/i, "French"],
+  [/canadian experience class/i, "CEC"],
+  [/healthcare/i, "Healthcare"],
+  [/trade/i, "Trades"],
+  [/stem/i, "STEM"],
+  [/transport/i, "Transport"],
+  [/agriculture|agri-food/i, "Agriculture"],
+  [/^general$/i, "General"],
+  [/^education$/i, "Education"],
+  [/physician/i, "Physician"],
+  [/military/i, "Military"],
+  [/no program specified/i, null],
+];
+
+function parseNumber(value, fieldName) {
+  const parsed = Number.parseInt(String(value).replace(/,/g, ""), 10);
+  if (!Number.isFinite(parsed)) {
+    throw new Error(`IRCC draw has an invalid ${fieldName}`);
+  }
+  return parsed;
+}
+
+export function mapCategory(irccCategory) {
+  const mapping = categoryMappings.find(([pattern]) => pattern.test(irccCategory));
+  return mapping ? mapping[1] : null;
+}
+
+export function convertDrawFormat(irccDraw) {
+  if (!irccDraw || typeof irccDraw.drawName !== "string") {
+    throw new Error("IRCC draw is missing its category");
+  }
+
+  const drawDate = new Date(irccDraw.drawDate);
+  if (Number.isNaN(drawDate.getTime())) {
+    throw new Error("IRCC draw has an invalid date");
+  }
+
+  return {
+    drawNumber: parseNumber(irccDraw.drawNumber, "draw number"),
+    date: irccDraw.drawDate,
+    invitationsIssued: parseNumber(irccDraw.drawSize, "invitation count"),
+    minimumCRS: parseNumber(irccDraw.drawCRS, "CRS score"),
+    category: mapCategory(irccDraw.drawName) ?? irccDraw.drawName,
+    year: drawDate.getUTCFullYear().toString(),
+  };
+}
+
+export function mapDrawDistribution(irccDraw) {
+  return {
+    drawNumber: parseNumber(irccDraw.drawNumber, "draw number"),
+    drawDate: irccDraw.drawDate,
+    ranges: scoreRanges.map(([key, range]) => ({
+      key,
+      range,
+      value: irccDraw[key] || "0",
+    })),
+  };
+}
+
+export async function fetchLatestIrccDraw(fetchImpl = fetch) {
+  const response = await fetchImpl(IRCC_DRAWS_URL, {
+    headers: { Accept: "application/json" },
+    signal: AbortSignal.timeout(20_000),
+  });
+
+  if (!response.ok) {
+    throw new Error(`IRCC request failed with HTTP ${response.status}`);
+  }
+
+  const data = await response.json();
+  if (!Array.isArray(data.rounds) || data.rounds.length === 0) {
+    throw new Error("IRCC returned no Express Entry draws");
+  }
+
+  return data.rounds[0];
+}
+
+export function prepareDrawUpdates(irccDraw, existingDraws, existingDistributions) {
+  if (!existingDraws || !Array.isArray(existingDraws.draws)) {
+    throw new Error("data/ee-draws.json does not contain a draws array");
+  }
+  if (!Array.isArray(existingDistributions)) {
+    throw new Error("data/distribution.json is not an array");
+  }
+
+  const newDraw = convertDrawFormat(irccDraw);
+  const drawExists = existingDraws.draws.some(
+    (draw) => draw.drawNumber === newDraw.drawNumber,
+  );
+  const distributionExists = existingDistributions.some(
+    (distribution) => distribution.drawNumber === newDraw.drawNumber,
+  );
+
+  const draws = drawExists
+    ? existingDraws
+    : {
+        ...existingDraws,
+        draws: [newDraw, ...existingDraws.draws].sort(
+          (a, b) => b.drawNumber - a.drawNumber,
+        ),
+      };
+
+  const distributions = distributionExists
+    ? existingDistributions
+    : [mapDrawDistribution(irccDraw), ...existingDistributions];
+
+  return {
+    changed: !drawExists || !distributionExists,
+    newDraw: drawExists ? null : newDraw,
+    draws,
+    distributions,
+  };
+}

@@ -1,0 +1,2 @@
+GITHUB_TOKEN=replace-with-fine-grained-token
+WEBHOOK_API=https://your-webhook-api.com/events

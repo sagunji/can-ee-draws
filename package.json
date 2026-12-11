@@ -4,10 +4,15 @@
   "description": "A lightweight API for tracking Canada's Express Entry draw history.",
   "type": "module",
   "main": "worker.js",
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "dev": "wrangler dev",
     "build": "rollup -c",
-    "deploy": "wrangler deploy",
+    "deploy": "wrangler deploy --env=\"\"",
+    "deploy:production": "wrangler deploy --env production",
+    "test": "node --test",
     "extract": "node ./scripts/extractor.js"
   },
   "keywords": [],
@@ -17,14 +22,15 @@
     "hono": "^4.7.7"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20250415.0",
+    "@cloudflare/workers-types": "^5.20261207.1",
     "@rollup/plugin-commonjs": "^25.0.7",
     "@rollup/plugin-json": "^6.1.0",
     "@rollup/plugin-node-resolve": "^15.2.3",
     "@rollup/plugin-terser": "^0.4.4",
+    "@types/node": "^26.6.11",
     "nodemon": "^3.1.9",
     "patch-package": "^8.0.1",
     "rollup": "^4.9.6",
-    "wrangler": "^4.12.0"
+    "wrangler": "^4.172.1"
   }
 }

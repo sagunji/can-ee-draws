@@ -12,7 +12,7 @@ A RESTful API service that provides access to historical data of Canada's Expres
 - Filter draws by year and category
 - Get the latest draw (closest to today's date)
 - View CRS score distribution in the candidate pool
-- Automated updates via GitHub Actions
+- Automated updates via Cloudflare Cron Triggers
 - Deployed on Cloudflare Workers
 
 ## 🚀 API Endpoints
@@ -88,7 +88,7 @@ For detailed API documentation, visit: [https://can-ee-draws.workers.dev/api/doc
 
 ## 🔧 Data Extraction
 
-The project includes a data extraction script that fetches the latest Express Entry draw data from IRCC and updates the local data files.
+The Worker checks IRCC every five minutes during the weekday polling window. When a new draw appears, it updates both data files in one GitHub commit and then sends the optional webhook notification. GitHub stores the draw history.
 
 ### Running the Extractor
 
@@ -116,26 +116,47 @@ The project includes a data extraction script that fetches the latest Express En
 
 - `WEBHOOK_API` (optional): URL to send notifications when new draws are found
 
-### Automated Extraction
+### Cloudflare scheduler setup
 
-The extractor runs automatically via GitHub Actions:
+Polling runs Monday through Friday from 9:00 a.m. through 3:55 p.m. Toronto time. The UTC trigger covers both daylight saving offsets, and the Worker skips any invocation outside the local polling window before contacting IRCC or GitHub.
 
-- **Schedule**: Every 5 minutes from 10:00-22:00 UTC, Monday-Friday
-- **Manual trigger**: Available via GitHub Actions workflow_dispatch
-- **Webhook**: Configured via GitHub repository secrets
+Create a fine-grained GitHub token with **Contents: Read and write** access to this repository, then store it as a Worker secret:
+
+```bash
+pnpm wrangler secret put GITHUB_TOKEN
+```
+
+If you deploy the named production environment, configure its secret separately:
+
+```bash
+pnpm wrangler secret put GITHUB_TOKEN --env production
+```
+
+Deploy only the default Worker or the named production Worker as the scheduler owner, not both, so there is a single Cron Trigger polling IRCC.
+
+The notification endpoint is optional:
+
+```bash
+pnpm wrangler secret put WEBHOOK_API
+pnpm wrangler secret put WEBHOOK_API --env production
+```
+
+For local scheduled-handler testing, copy `.dev.vars.example` to `.dev.vars`, run `pnpm dev`, and invoke the local scheduled endpoint shown by Wrangler.
 
 ## 🔄 Automated Workflows
 
-### GitHub Actions
+### Automation
 
 1. **Pull Request Checks**
 
    - Automatically runs build checks on pull requests
    - Ensures code quality before merging
 
-2. **Automated Deployment**
-   - Automatically deploys to Cloudflare Workers when code is pushed to main
-   - Runs data updates every 30 minutes during business hours (UTC 10:00-17:00, Mon-Fri)
+2. **Draw synchronization**
+   - The Worker polls every five minutes during Toronto weekday business hours
+   - The Worker validates IRCC data before modifying repository data
+   - Both JSON files are committed atomically to avoid partial updates
+   - Cloudflare Workers Logs record structured success and failure events
 
 ## 📦 Tech Stack
 
@@ -143,7 +164,7 @@ The extractor runs automatically via GitHub Actions:
 - Cloudflare Workers - Edge computing platform
 - pnpm - Package manager
 - Rollup - Module bundler
-- GitHub Actions - CI/CD and automation
+- GitHub Actions - pull request build checks only
 
 ## 🤝 Contributing
 

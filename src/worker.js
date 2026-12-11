@@ -6,6 +6,7 @@ import { getCategories } from "./controllers/category.controller";
 import { getDraws, getLatestDraw } from "./controllers/draws.controller";
 import { getRegionalDraws, getRegionalDrawsDetails } from "./controllers/regional-draws.controller";
 import { getOINPDraws, getOINPDetails } from "./controllers/oinp.controller";
+import { handleScheduledDrawSync } from "./scheduler";
 
 const app = new Hono();
 
@@ -54,4 +55,5 @@ app.get("/api/draws/oinp/details", async (c) => {
 // Export the fetch handler for Cloudflare Workers
 export default {
   fetch: app.fetch,
+  scheduled: handleScheduledDrawSync,
 };

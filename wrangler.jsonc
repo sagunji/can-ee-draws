@@ -1,0 +1,43 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "can-ee-draws",
+  "main": "dist/worker.js",
+  "compatibility_date": "2026-12-09",
+  "compatibility_flags": ["nodejs_compat"],
+  "build": {
+    "command": "pnpm build"
+  },
+  "vars": {
+    "GITHUB_OWNER": "sagunji",
+    "GITHUB_REPO": "can-ee-draws",
+    "GITHUB_BRANCH": "main"
+  },
+  "secrets": {
+    "required": ["GITHUB_TOKEN"]
+  },
+  "triggers": {
+    "crons": ["*/5 13-20 * * MON-FRI"]
+  },
+  "observability": {
+    "enabled": true
+  },
+  "env": {
+    "production": {
+      "name": "can-ee-draws-prod",
+      "vars": {
+        "GITHUB_OWNER": "sagunji",
+        "GITHUB_REPO": "can-ee-draws",
+        "GITHUB_BRANCH": "main"
+      },
+      "secrets": {
+        "required": ["GITHUB_TOKEN"]
+      },
+      "triggers": {
+        "crons": ["*/5 13-20 * * MON-FRI"]
+      },
+      "observability": {
+        "enabled": true
+      }
+    }
+  }
+}
