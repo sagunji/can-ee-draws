@@ -1,0 +1,1796 @@
+{
+  "meta": {
+    "name": "Alberta Advantage Immigration Program",
+    "program": "AAIP",
+    "source_url": "https://www.alberta.ca/aaip-processing-information",
+    "archive_2025_url": "https://www.alberta.ca/system/files/im-aaip-draw-history-summary.pdf",
+    "notes": [
+      "One record represents one published Worker Expression of Interest draw.",
+      "Minimum scores use the Alberta Worker Expression of Interest points scale.",
+      "When only an invitation threshold is reported, invitations is null and invitations_less_than contains the published upper bound."
+    ],
+    "generated_at": "2026-12-12T21:33:46.775Z"
+  },
+  "draws": [
+    {
+      "id": "aaip-2026-12-01-alberta_opportunity_stream",
+      "date_issued": "2026-12-01",
+      "year": 2026,
+      "stream_key": "alberta_opportunity_stream",
+      "stream_name": "Alberta Opportunity Stream",
+      "minimum_score": 57,
+      "invitations": 480,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-11-24-alberta_express_entry_stream_priority_sectors_general",
+      "date_issued": "2026-11-24",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_general",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (General)",
+      "minimum_score": 60,
+      "invitations": 437,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-11-13-alberta_opportunity_stream",
+      "date_issued": "2026-11-13",
+      "year": 2026,
+      "stream_key": "alberta_opportunity_stream",
+      "stream_name": "Alberta Opportunity Stream",
+      "minimum_score": 55,
+      "invitations": 241,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-11-09-tourism_and_hospitality_stream",
+      "date_issued": "2026-11-09",
+      "year": 2026,
+      "stream_key": "tourism_and_hospitality_stream",
+      "stream_name": "Tourism and Hospitality Stream",
+      "minimum_score": 72,
+      "invitations": 20,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-11-06-rural_renewal_stream",
+      "date_issued": "2026-11-06",
+      "year": 2026,
+      "stream_key": "rural_renewal_stream",
+      "stream_name": "Rural Renewal Stream",
+      "minimum_score": 51,
+      "invitations": 113,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-11-02-rural_renewal_stream",
+      "date_issued": "2026-11-02",
+      "year": 2026,
+      "stream_key": "rural_renewal_stream",
+      "stream_name": "Rural Renewal Stream",
+      "minimum_score": 51,
+      "invitations": 173,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-10-30-alberta_opportunity_stream",
+      "date_issued": "2026-10-30",
+      "year": 2026,
+      "stream_key": "alberta_opportunity_stream",
+      "stream_name": "Alberta Opportunity Stream",
+      "minimum_score": 59,
+      "invitations": 132,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-10-29-dedicated_health_care_pathway_non_express_entry",
+      "date_issued": "2026-10-29",
+      "year": 2026,
+      "stream_key": "dedicated_health_care_pathway_non_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – non-Express Entry",
+      "minimum_score": 50,
+      "invitations": 64,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-10-27-dedicated_health_care_pathway_express_entry",
+      "date_issued": "2026-10-27",
+      "year": 2026,
+      "stream_key": "dedicated_health_care_pathway_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – Express Entry",
+      "minimum_score": 60,
+      "invitations": 19,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-10-23-rural_renewal_stream",
+      "date_issued": "2026-10-23",
+      "year": 2026,
+      "stream_key": "rural_renewal_stream",
+      "stream_name": "Rural Renewal Stream",
+      "minimum_score": 51,
+      "invitations": 37,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-10-22-alberta_opportunity_stream",
+      "date_issued": "2026-10-22",
+      "year": 2026,
+      "stream_key": "alberta_opportunity_stream",
+      "stream_name": "Alberta Opportunity Stream",
+      "minimum_score": 58,
+      "invitations": 100,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-10-20-alberta_express_entry_stream_priority_sectors_general",
+      "date_issued": "2026-10-20",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_general",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (General)",
+      "minimum_score": 60,
+      "invitations": 386,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-10-16-alberta_express_entry_stream_law_enforcement_pathway",
+      "date_issued": "2026-10-16",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_law_enforcement_pathway",
+      "stream_name": "Alberta Express Entry Stream – Law Enforcement Pathway",
+      "minimum_score": 49,
+      "invitations": null,
+      "invitations_less_than": 10
+    },
+    {
+      "id": "aaip-2026-10-14-tourism_and_hospitality_stream",
+      "date_issued": "2026-10-14",
+      "year": 2026,
+      "stream_key": "tourism_and_hospitality_stream",
+      "stream_name": "Tourism and Hospitality Stream",
+      "minimum_score": 73,
+      "invitations": 25,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-10-13-dedicated_health_care_pathway_express_entry",
+      "date_issued": "2026-10-13",
+      "year": 2026,
+      "stream_key": "dedicated_health_care_pathway_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – Express Entry",
+      "minimum_score": 57,
+      "invitations": 53,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-10-09-alberta_express_entry_stream_priority_sectors_health_care",
+      "date_issued": "2026-10-09",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_health_care",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Health care)",
+      "minimum_score": 60,
+      "invitations": 97,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-10-07-alberta_express_entry_stream_priority_sectors_aviation",
+      "date_issued": "2026-10-07",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_aviation",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Aviation)",
+      "minimum_score": 56,
+      "invitations": 22,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-10-02-alberta_opportunity_stream",
+      "date_issued": "2026-10-02",
+      "year": 2026,
+      "stream_key": "alberta_opportunity_stream",
+      "stream_name": "Alberta Opportunity Stream",
+      "minimum_score": 54,
+      "invitations": 123,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-09-29-alberta_express_entry_stream_priority_sectors_general",
+      "date_issued": "2026-09-29",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_general",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (General)",
+      "minimum_score": 64,
+      "invitations": 200,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-09-24-rural_renewal_stream",
+      "date_issued": "2026-09-24",
+      "year": 2026,
+      "stream_key": "rural_renewal_stream",
+      "stream_name": "Rural Renewal Stream",
+      "minimum_score": 51,
+      "invitations": 131,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-09-23-alberta_opportunity_stream",
+      "date_issued": "2026-09-23",
+      "year": 2026,
+      "stream_key": "alberta_opportunity_stream",
+      "stream_name": "Alberta Opportunity Stream",
+      "minimum_score": 58,
+      "invitations": 113,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-09-22-alberta_express_entry_stream_accelerated_tech_pathway",
+      "date_issued": "2026-09-22",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_accelerated_tech_pathway",
+      "stream_name": "Alberta Express Entry Stream – Accelerated Tech Pathway",
+      "minimum_score": 59,
+      "invitations": 100,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-09-21-alberta_express_entry_stream_law_enforcement_pathway",
+      "date_issued": "2026-09-21",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_law_enforcement_pathway",
+      "stream_name": "Alberta Express Entry Stream – Law Enforcement Pathway",
+      "minimum_score": 49,
+      "invitations": null,
+      "invitations_less_than": 10
+    },
+    {
+      "id": "aaip-2026-09-18-alberta_express_entry_stream_priority_sectors_health_care",
+      "date_issued": "2026-09-18",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_health_care",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Health Care)",
+      "minimum_score": 62,
+      "invitations": 100,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-09-15-alberta_express_entry_stream_priority_sectors_agriculture",
+      "date_issued": "2026-09-15",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_agriculture",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Agriculture)",
+      "minimum_score": 60,
+      "invitations": 18,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-09-10-alberta_express_entry_stream_priority_sectors_manufacturing",
+      "date_issued": "2026-09-10",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_manufacturing",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Manufacturing)",
+      "minimum_score": 60,
+      "invitations": 48,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-09-09-dedicated_health_care_pathway_express_entry",
+      "date_issued": "2026-09-09",
+      "year": 2026,
+      "stream_key": "dedicated_health_care_pathway_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – Express Entry",
+      "minimum_score": 60,
+      "invitations": 51,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-09-03-alberta_express_entry_stream_accelerated_tech_pathway",
+      "date_issued": "2026-09-03",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_accelerated_tech_pathway",
+      "stream_name": "Alberta Express Entry Stream – Accelerated Tech Pathway",
+      "minimum_score": 60,
+      "invitations": 96,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-09-01-alberta_opportunity_stream",
+      "date_issued": "2026-09-01",
+      "year": 2026,
+      "stream_key": "alberta_opportunity_stream",
+      "stream_name": "Alberta Opportunity Stream",
+      "minimum_score": 56,
+      "invitations": 575,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-08-19-dedicated_health_care_pathway_non_express_entry",
+      "date_issued": "2026-08-19",
+      "year": 2026,
+      "stream_key": "dedicated_health_care_pathway_non_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – non-Express Entry",
+      "minimum_score": 60,
+      "invitations": 24,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-08-14-alberta_opportunity_stream",
+      "date_issued": "2026-08-14",
+      "year": 2026,
+      "stream_key": "alberta_opportunity_stream",
+      "stream_name": "Alberta Opportunity Stream",
+      "minimum_score": 58,
+      "invitations": 743,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-08-12-dedicated_health_care_pathway_express_entry",
+      "date_issued": "2026-08-12",
+      "year": 2026,
+      "stream_key": "dedicated_health_care_pathway_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – Express Entry",
+      "minimum_score": 60,
+      "invitations": 57,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-08-11-rural_renewal_stream",
+      "date_issued": "2026-08-11",
+      "year": 2026,
+      "stream_key": "rural_renewal_stream",
+      "stream_name": "Rural Renewal Stream",
+      "minimum_score": 51,
+      "invitations": 127,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-08-07-alberta_express_entry_stream_priority_sectors_agriculture",
+      "date_issued": "2026-08-07",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_agriculture",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Agriculture)",
+      "minimum_score": 55,
+      "invitations": 38,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-08-06-alberta_express_entry_stream_accelerated_tech_pathway",
+      "date_issued": "2026-08-06",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_accelerated_tech_pathway",
+      "stream_name": "Alberta Express Entry Stream – Accelerated Tech Pathway",
+      "minimum_score": 60,
+      "invitations": 95,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-08-04-alberta_express_entry_stream_priority_sectors_health_care",
+      "date_issued": "2026-08-04",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_health_care",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Health Care)",
+      "minimum_score": 66,
+      "invitations": 50,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-07-21-alberta_express_entry_stream_priority_sectors_construction",
+      "date_issued": "2026-07-21",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_construction",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Construction)",
+      "minimum_score": 65,
+      "invitations": 53,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-07-16-alberta_express_entry_stream_priority_sectors_agriculture",
+      "date_issued": "2026-07-16",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_agriculture",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Agriculture)",
+      "minimum_score": 56,
+      "invitations": 29,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-07-15-alberta_opportunity_stream",
+      "date_issued": "2026-07-15",
+      "year": 2026,
+      "stream_key": "alberta_opportunity_stream",
+      "stream_name": "Alberta Opportunity Stream",
+      "minimum_score": 53,
+      "invitations": 833,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-07-14-dedicated_health_care_pathway_non_express_entry",
+      "date_issued": "2026-07-14",
+      "year": 2026,
+      "stream_key": "dedicated_health_care_pathway_non_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – non-Express Entry",
+      "minimum_score": 52,
+      "invitations": 51,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-07-10-alberta_express_entry_stream_law_enforcement_pathway",
+      "date_issued": "2026-07-10",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_law_enforcement_pathway",
+      "stream_name": "Alberta Express Entry Stream – Law Enforcement Pathway",
+      "minimum_score": 52,
+      "invitations": null,
+      "invitations_less_than": 10
+    },
+    {
+      "id": "aaip-2026-07-08-alberta_express_entry_stream_accelerated_tech_pathway",
+      "date_issued": "2026-07-08",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_accelerated_tech_pathway",
+      "stream_name": "Alberta Express Entry Stream – Accelerated Tech Pathway",
+      "minimum_score": 55,
+      "invitations": 149,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-07-07-rural_renewal_stream",
+      "date_issued": "2026-07-07",
+      "year": 2026,
+      "stream_key": "rural_renewal_stream",
+      "stream_name": "Rural Renewal Stream",
+      "minimum_score": 55,
+      "invitations": 42,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-07-03-dedicated_health_care_pathway_express_entry",
+      "date_issued": "2026-07-03",
+      "year": 2026,
+      "stream_key": "dedicated_health_care_pathway_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – Express Entry",
+      "minimum_score": 55,
+      "invitations": 92,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-06-29-dedicated_health_care_pathway_non_express_entry",
+      "date_issued": "2026-06-29",
+      "year": 2026,
+      "stream_key": "dedicated_health_care_pathway_non_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – non-Express Entry",
+      "minimum_score": 63,
+      "invitations": 75,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-06-24-alberta_express_entry_stream_priority_sectors_aviation_and_skilled_trade",
+      "date_issued": "2026-06-24",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_aviation_and_skilled_trade",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Aviation and skilled trade)",
+      "minimum_score": 47,
+      "invitations": 35,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-06-22-dedicated_health_care_pathway_express_entry",
+      "date_issued": "2026-06-22",
+      "year": 2026,
+      "stream_key": "dedicated_health_care_pathway_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – Express Entry",
+      "minimum_score": 64,
+      "invitations": 46,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-06-19-alberta_express_entry_stream_accelerated_tech_pathway",
+      "date_issued": "2026-06-19",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_accelerated_tech_pathway",
+      "stream_name": "Alberta Express Entry Stream – Accelerated Tech Pathway",
+      "minimum_score": 59,
+      "invitations": 100,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-06-18-tourism_and_hospitality_stream",
+      "date_issued": "2026-06-18",
+      "year": 2026,
+      "stream_key": "tourism_and_hospitality_stream",
+      "stream_name": "Tourism and Hospitality Stream",
+      "minimum_score": 71,
+      "invitations": 61,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-06-17-alberta_opportunity_stream",
+      "date_issued": "2026-06-17",
+      "year": 2026,
+      "stream_key": "alberta_opportunity_stream",
+      "stream_name": "Alberta Opportunity Stream",
+      "minimum_score": 58,
+      "invitations": 720,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-06-15-alberta_express_entry_stream_priority_sectors_manufacturing",
+      "date_issued": "2026-06-15",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_manufacturing",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Manufacturing)",
+      "minimum_score": 56,
+      "invitations": 50,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-06-12-alberta_express_entry_stream_priority_sectors_agriculture",
+      "date_issued": "2026-06-12",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_agriculture",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Agriculture)",
+      "minimum_score": 52,
+      "invitations": 37,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-06-11-alberta_express_entry_stream_priority_sectors_health_care",
+      "date_issued": "2026-06-11",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_health_care",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Health Care)",
+      "minimum_score": 63,
+      "invitations": 50,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-06-10-rural_renewal_stream",
+      "date_issued": "2026-06-10",
+      "year": 2026,
+      "stream_key": "rural_renewal_stream",
+      "stream_name": "Rural Renewal Stream",
+      "minimum_score": 51,
+      "invitations": 54,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-06-09-dedicated_health_care_pathway_non_express_entry",
+      "date_issued": "2026-06-09",
+      "year": 2026,
+      "stream_key": "dedicated_health_care_pathway_non_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – non-Express Entry",
+      "minimum_score": 45,
+      "invitations": 35,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-06-08-dedicated_health_care_pathway_express_entry",
+      "date_issued": "2026-06-08",
+      "year": 2026,
+      "stream_key": "dedicated_health_care_pathway_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – Express Entry",
+      "minimum_score": 60,
+      "invitations": 49,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-06-05-alberta_opportunity_stream",
+      "date_issued": "2026-06-05",
+      "year": 2026,
+      "stream_key": "alberta_opportunity_stream",
+      "stream_name": "Alberta Opportunity Stream",
+      "minimum_score": 50,
+      "invitations": 462,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-06-02-alberta_express_entry_stream_priority_sectors_manufacturing",
+      "date_issued": "2026-06-02",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_manufacturing",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Manufacturing)",
+      "minimum_score": 53,
+      "invitations": 49,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-05-29-alberta_express_entry_stream_accelerated_tech_pathway",
+      "date_issued": "2026-05-29",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_accelerated_tech_pathway",
+      "stream_name": "Alberta Express Entry Stream – Accelerated Tech Pathway",
+      "minimum_score": 55,
+      "invitations": 200,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-05-27-alberta_opportunity_stream",
+      "date_issued": "2026-05-27",
+      "year": 2026,
+      "stream_key": "alberta_opportunity_stream",
+      "stream_name": "Alberta Opportunity Stream",
+      "minimum_score": 51,
+      "invitations": 993,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-05-25-rural_renewal_stream",
+      "date_issued": "2026-05-25",
+      "year": 2026,
+      "stream_key": "rural_renewal_stream",
+      "stream_name": "Rural Renewal Stream",
+      "minimum_score": 50,
+      "invitations": 83,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-05-22-alberta_express_entry_stream_priority_sectors_agriculture",
+      "date_issued": "2026-05-22",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_agriculture",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Agriculture)",
+      "minimum_score": 48,
+      "invitations": 76,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-05-21-alberta_express_entry_stream_priority_sectors_manufacturing",
+      "date_issued": "2026-05-21",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_manufacturing",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Manufacturing)",
+      "minimum_score": 56,
+      "invitations": 99,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-05-20-alberta_express_entry_stream_priority_sectors_construction_and_skilled_trade",
+      "date_issued": "2026-05-20",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_construction_and_skilled_trade",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Construction and skilled trade)",
+      "minimum_score": 61,
+      "invitations": 50,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-05-19-alberta_express_entry_stream_priority_sectors_aviation",
+      "date_issued": "2026-05-19",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_aviation",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Aviation)",
+      "minimum_score": 46,
+      "invitations": 38,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-05-13-dedicated_health_care_pathway_express_entry",
+      "date_issued": "2026-05-13",
+      "year": 2026,
+      "stream_key": "dedicated_health_care_pathway_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – Express Entry",
+      "minimum_score": 57,
+      "invitations": 61,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-05-07-alberta_express_entry_stream_accelerated_tech_pathway",
+      "date_issued": "2026-05-07",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_accelerated_tech_pathway",
+      "stream_name": "Alberta Express Entry Stream – Accelerated Tech Pathway",
+      "minimum_score": 57,
+      "invitations": 146,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-05-06-alberta_opportunity_stream",
+      "date_issued": "2026-05-06",
+      "year": 2026,
+      "stream_key": "alberta_opportunity_stream",
+      "stream_name": "Alberta Opportunity Stream",
+      "minimum_score": 54,
+      "invitations": 832,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-05-01-rural_renewal_stream",
+      "date_issued": "2026-05-01",
+      "year": 2026,
+      "stream_key": "rural_renewal_stream",
+      "stream_name": "Rural Renewal Stream",
+      "minimum_score": 50,
+      "invitations": 12,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-04-27-tourism_and_hospitality_stream",
+      "date_issued": "2026-04-27",
+      "year": 2026,
+      "stream_key": "tourism_and_hospitality_stream",
+      "stream_name": "Tourism and Hospitality Stream",
+      "minimum_score": 71,
+      "invitations": 98,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-04-23-alberta_express_entry_stream_law_enforcement_pathway",
+      "date_issued": "2026-04-23",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_law_enforcement_pathway",
+      "stream_name": "Alberta Express Entry Stream – Law Enforcement Pathway",
+      "minimum_score": 58,
+      "invitations": null,
+      "invitations_less_than": 10
+    },
+    {
+      "id": "aaip-2026-04-16-dedicated_health_care_pathway_non_express_entry",
+      "date_issued": "2026-04-16",
+      "year": 2026,
+      "stream_key": "dedicated_health_care_pathway_non_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – non-Express Entry",
+      "minimum_score": 46,
+      "invitations": 37,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-04-15-alberta_express_entry_stream_priority_sectors_health_care",
+      "date_issued": "2026-04-15",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_health_care",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Health Care)",
+      "minimum_score": 55,
+      "invitations": 50,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-04-14-alberta_express_entry_stream_priority_sectors_construction_and_skilled_trade",
+      "date_issued": "2026-04-14",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_construction_and_skilled_trade",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Construction and skilled trade)",
+      "minimum_score": 60,
+      "invitations": 50,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-04-13-dedicated_health_care_pathway_express_entry",
+      "date_issued": "2026-04-13",
+      "year": 2026,
+      "stream_key": "dedicated_health_care_pathway_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – Express Entry",
+      "minimum_score": 59,
+      "invitations": 62,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-04-10-alberta_opportunity_stream",
+      "date_issued": "2026-04-10",
+      "year": 2026,
+      "stream_key": "alberta_opportunity_stream",
+      "stream_name": "Alberta Opportunity Stream",
+      "minimum_score": 65,
+      "invitations": 447,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-04-09-rural_renewal_stream",
+      "date_issued": "2026-04-09",
+      "year": 2026,
+      "stream_key": "rural_renewal_stream",
+      "stream_name": "Rural Renewal Stream",
+      "minimum_score": 50,
+      "invitations": 74,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-04-08-alberta_express_entry_stream_accelerated_tech_pathway",
+      "date_issued": "2026-04-08",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_accelerated_tech_pathway",
+      "stream_name": "Alberta Express Entry Stream – Accelerated Tech Pathway",
+      "minimum_score": 59,
+      "invitations": 146,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-03-27-alberta_express_entry_stream_law_enforcement_pathway",
+      "date_issued": "2026-03-27",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_law_enforcement_pathway",
+      "stream_name": "Alberta Express Entry Stream – Law Enforcement Pathway",
+      "minimum_score": 46,
+      "invitations": null,
+      "invitations_less_than": 10
+    },
+    {
+      "id": "aaip-2026-03-26-rural_renewal_stream",
+      "date_issued": "2026-03-26",
+      "year": 2026,
+      "stream_key": "rural_renewal_stream",
+      "stream_name": "Rural Renewal Stream",
+      "minimum_score": 50,
+      "invitations": 60,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-03-24-dedicated_health_care_pathway_non_express_entry",
+      "date_issued": "2026-03-24",
+      "year": 2026,
+      "stream_key": "dedicated_health_care_pathway_non_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – non-Express Entry",
+      "minimum_score": 54,
+      "invitations": 102,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-03-19-alberta_express_entry_stream_priority_sectors_construction",
+      "date_issued": "2026-03-19",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_construction",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Construction)",
+      "minimum_score": 59,
+      "invitations": 109,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-03-17-alberta_express_entry_stream_priority_sectors_manufacturing",
+      "date_issued": "2026-03-17",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_manufacturing",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Manufacturing)",
+      "minimum_score": 50,
+      "invitations": 27,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-03-16-alberta_express_entry_stream_priority_sectors_health_care",
+      "date_issued": "2026-03-16",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_health_care",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Health Care)",
+      "minimum_score": 63,
+      "invitations": 50,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-03-13-rural_renewal_stream",
+      "date_issued": "2026-03-13",
+      "year": 2026,
+      "stream_key": "rural_renewal_stream",
+      "stream_name": "Rural Renewal Stream",
+      "minimum_score": 51,
+      "invitations": 349,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-03-12-dedicated_health_care_pathway_non_express_entry",
+      "date_issued": "2026-03-12",
+      "year": 2026,
+      "stream_key": "dedicated_health_care_pathway_non_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – non-Express Entry",
+      "minimum_score": 47,
+      "invitations": 47,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-03-06-alberta_express_entry_stream_accelerated_tech_pathway",
+      "date_issued": "2026-03-06",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_accelerated_tech_pathway",
+      "stream_name": "Alberta Express Entry Stream – Accelerated Tech Pathway",
+      "minimum_score": 56,
+      "invitations": 139,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-03-05-alberta_opportunity_stream",
+      "date_issued": "2026-03-05",
+      "year": 2026,
+      "stream_key": "alberta_opportunity_stream",
+      "stream_name": "Alberta Opportunity Stream",
+      "minimum_score": 61,
+      "invitations": 832,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-02-26-rural_renewal_stream",
+      "date_issued": "2026-02-26",
+      "year": 2026,
+      "stream_key": "rural_renewal_stream",
+      "stream_name": "Rural Renewal Stream",
+      "minimum_score": 55,
+      "invitations": 30,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-02-24-tourism_and_hospitality_stream",
+      "date_issued": "2026-02-24",
+      "year": 2026,
+      "stream_key": "tourism_and_hospitality_stream",
+      "stream_name": "Tourism and Hospitality Stream",
+      "minimum_score": 73,
+      "invitations": 68,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-02-20-alberta_opportunity_stream_priority_sectors",
+      "date_issued": "2026-02-20",
+      "year": 2026,
+      "stream_key": "alberta_opportunity_stream_priority_sectors",
+      "stream_name": "Alberta Opportunity Stream – Priority Sectors",
+      "minimum_score": 56,
+      "invitations": 831,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-02-19-alberta_express_entry_stream_priority_sectors_construction",
+      "date_issued": "2026-02-19",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_construction",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Construction)",
+      "minimum_score": 61,
+      "invitations": 50,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-02-17-alberta_express_entry_stream_priority_sectors_agriculture",
+      "date_issued": "2026-02-17",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_agriculture",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Agriculture)",
+      "minimum_score": 49,
+      "invitations": null,
+      "invitations_less_than": 10
+    },
+    {
+      "id": "aaip-2026-02-12-alberta_express_entry_stream_priority_sectors_manufacturing",
+      "date_issued": "2026-02-12",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_manufacturing",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Manufacturing)",
+      "minimum_score": 50,
+      "invitations": 32,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-02-11-alberta_express_entry_stream_accelerated_tech_pathway",
+      "date_issued": "2026-02-11",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_accelerated_tech_pathway",
+      "stream_name": "Alberta Express Entry Stream – Accelerated Tech Pathway",
+      "minimum_score": 59,
+      "invitations": 147,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-02-10-rural_renewal_stream",
+      "date_issued": "2026-02-10",
+      "year": 2026,
+      "stream_key": "rural_renewal_stream",
+      "stream_name": "Rural Renewal Stream",
+      "minimum_score": 54,
+      "invitations": 212,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-02-06-alberta_express_entry_stream_law_enforcement_pathway",
+      "date_issued": "2026-02-06",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_law_enforcement_pathway",
+      "stream_name": "Alberta Express Entry Stream – Law Enforcement Pathway",
+      "minimum_score": 50,
+      "invitations": null,
+      "invitations_less_than": 10
+    },
+    {
+      "id": "aaip-2026-02-02-alberta_opportunity_stream",
+      "date_issued": "2026-02-02",
+      "year": 2026,
+      "stream_key": "alberta_opportunity_stream",
+      "stream_name": "Alberta Opportunity Stream",
+      "minimum_score": 57,
+      "invitations": 915,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-01-29-alberta_express_entry_stream_accelerated_tech_pathway",
+      "date_issued": "2026-01-29",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_accelerated_tech_pathway",
+      "stream_name": "Alberta Express Entry Stream – Accelerated Tech Pathway",
+      "minimum_score": 63,
+      "invitations": 148,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-01-27-dedicated_health_care_pathway_non_express_entry",
+      "date_issued": "2026-01-27",
+      "year": 2026,
+      "stream_key": "dedicated_health_care_pathway_non_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – non-Express Entry",
+      "minimum_score": 45,
+      "invitations": 43,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-01-26-dedicated_health_care_pathway_express_entry",
+      "date_issued": "2026-01-26",
+      "year": 2026,
+      "stream_key": "dedicated_health_care_pathway_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – Express Entry",
+      "minimum_score": 61,
+      "invitations": 63,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-11-24-dedicated_health_care_pathway_non_express_entry",
+      "date_issued": "2025-11-24",
+      "year": 2025,
+      "stream_key": "dedicated_health_care_pathway_non_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – non-Express Entry",
+      "minimum_score": 49,
+      "invitations": 39,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-11-21-dedicated_health_care_pathway_express_entry",
+      "date_issued": "2025-11-21",
+      "year": 2025,
+      "stream_key": "dedicated_health_care_pathway_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – Express Entry",
+      "minimum_score": 49,
+      "invitations": 68,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-11-14-alberta_express_entry_stream_priority_sectors_health_care",
+      "date_issued": "2025-11-14",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_health_care",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Health Care)",
+      "minimum_score": 52,
+      "invitations": 80,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-11-10-alberta_opportunity_stream",
+      "date_issued": "2025-11-10",
+      "year": 2025,
+      "stream_key": "alberta_opportunity_stream",
+      "stream_name": "Alberta Opportunity Stream",
+      "minimum_score": 55,
+      "invitations": 1045,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-10-29-alberta_express_entry_stream_law_enforcement_pathway",
+      "date_issued": "2025-10-29",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_law_enforcement_pathway",
+      "stream_name": "Alberta Express Entry Stream – Law Enforcement Pathway",
+      "minimum_score": 46,
+      "invitations": null,
+      "invitations_less_than": 10
+    },
+    {
+      "id": "aaip-2025-10-28-alberta_express_entry_stream_priority_sectors_construction",
+      "date_issued": "2025-10-28",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_construction",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Construction)",
+      "minimum_score": 60,
+      "invitations": 60,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-10-24-alberta_express_entry_stream_priority_sectors_health_care",
+      "date_issued": "2025-10-24",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_health_care",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Health Care)",
+      "minimum_score": 42,
+      "invitations": 142,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-10-23-alberta_opportunity_stream",
+      "date_issued": "2025-10-23",
+      "year": 2025,
+      "stream_key": "alberta_opportunity_stream",
+      "stream_name": "Alberta Opportunity Stream",
+      "minimum_score": 60,
+      "invitations": 900,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-10-21-alberta_express_entry_stream_accelerated_tech_pathway",
+      "date_issued": "2025-10-21",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_accelerated_tech_pathway",
+      "stream_name": "Alberta Express Entry Stream – Accelerated Tech Pathway",
+      "minimum_score": 60,
+      "invitations": 89,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-10-16-alberta_express_entry_stream_priority_sectors_aviation",
+      "date_issued": "2025-10-16",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_aviation",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Aviation)",
+      "minimum_score": 46,
+      "invitations": 13,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-10-15-alberta_express_entry_stream_priority_sectors_agriculture",
+      "date_issued": "2025-10-15",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_agriculture",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Agriculture)",
+      "minimum_score": 67,
+      "invitations": 10,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-10-10-dedicated_health_care_pathway_non_express_entry",
+      "date_issued": "2025-10-10",
+      "year": 2025,
+      "stream_key": "dedicated_health_care_pathway_non_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – non-Express Entry",
+      "minimum_score": 45,
+      "invitations": 41,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-10-08-dedicated_health_care_pathway_express_entry",
+      "date_issued": "2025-10-08",
+      "year": 2025,
+      "stream_key": "dedicated_health_care_pathway_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – Express Entry",
+      "minimum_score": 52,
+      "invitations": 46,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-10-07-alberta_express_entry_stream_priority_sectors_construction",
+      "date_issued": "2025-10-07",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_construction",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Construction)",
+      "minimum_score": 60,
+      "invitations": 91,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-10-03-alberta_express_entry_stream_accelerated_tech_pathway",
+      "date_issued": "2025-10-03",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_accelerated_tech_pathway",
+      "stream_name": "Alberta Express Entry Stream – Accelerated Tech Pathway",
+      "minimum_score": 52,
+      "invitations": 230,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-10-01-alberta_opportunity_stream",
+      "date_issued": "2025-10-01",
+      "year": 2025,
+      "stream_key": "alberta_opportunity_stream",
+      "stream_name": "Alberta Opportunity Stream",
+      "minimum_score": 61,
+      "invitations": 1003,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-09-17-alberta_express_entry_stream_law_enforcement_pathway",
+      "date_issued": "2025-09-17",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_law_enforcement_pathway",
+      "stream_name": "Alberta Express Entry Stream – Law Enforcement Pathway",
+      "minimum_score": 56,
+      "invitations": null,
+      "invitations_less_than": 10
+    },
+    {
+      "id": "aaip-2025-09-16-alberta_express_entry_stream_accelerated_tech_pathway",
+      "date_issued": "2025-09-16",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_accelerated_tech_pathway",
+      "stream_name": "Alberta Express Entry Stream – Accelerated Tech Pathway",
+      "minimum_score": 55,
+      "invitations": 320,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-09-12-alberta_opportunity_stream",
+      "date_issued": "2025-09-12",
+      "year": 2025,
+      "stream_key": "alberta_opportunity_stream",
+      "stream_name": "Alberta Opportunity Stream",
+      "minimum_score": 63,
+      "invitations": 1113,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-09-10-alberta_express_entry_stream_priority_sectors_aviation",
+      "date_issued": "2025-09-10",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_aviation",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Aviation)",
+      "minimum_score": 50,
+      "invitations": 30,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-09-09-alberta_express_entry_stream_priority_sectors_health_care",
+      "date_issued": "2025-09-09",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_health_care",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Health Care)",
+      "minimum_score": 64,
+      "invitations": 70,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-09-08-alberta_express_entry_stream_priority_sectors_construction",
+      "date_issued": "2025-09-08",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_construction",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Construction)",
+      "minimum_score": 61,
+      "invitations": 121,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-09-05-alberta_express_entry_stream_priority_sectors_agriculture",
+      "date_issued": "2025-09-05",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_agriculture",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Agriculture)",
+      "minimum_score": 48,
+      "invitations": 71,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-09-04-alberta_opportunity_stream",
+      "date_issued": "2025-09-04",
+      "year": 2025,
+      "stream_key": "alberta_opportunity_stream",
+      "stream_name": "Alberta Opportunity Stream",
+      "minimum_score": 56,
+      "invitations": 891,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-09-03-dedicated_health_care_pathway_non_express_entry",
+      "date_issued": "2025-09-03",
+      "year": 2025,
+      "stream_key": "dedicated_health_care_pathway_non_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – non-Express Entry",
+      "minimum_score": 44,
+      "invitations": 67,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-09-02-dedicated_health_care_pathway_express_entry",
+      "date_issued": "2025-09-02",
+      "year": 2025,
+      "stream_key": "dedicated_health_care_pathway_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – Express Entry",
+      "minimum_score": 49,
+      "invitations": 126,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-08-19-alberta_express_entry_stream_law_enforcement_pathway",
+      "date_issued": "2025-08-19",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_law_enforcement_pathway",
+      "stream_name": "Alberta Express Entry Stream – Law Enforcement Pathway",
+      "minimum_score": 45,
+      "invitations": null,
+      "invitations_less_than": 10
+    },
+    {
+      "id": "aaip-2025-08-12-alberta_opportunity_stream",
+      "date_issued": "2025-08-12",
+      "year": 2025,
+      "stream_key": "alberta_opportunity_stream",
+      "stream_name": "Alberta Opportunity Stream",
+      "minimum_score": 70,
+      "invitations": 581,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-08-11-dedicated_health_care_pathway_non_express_entry",
+      "date_issued": "2025-08-11",
+      "year": 2025,
+      "stream_key": "dedicated_health_care_pathway_non_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – non-Express Entry",
+      "minimum_score": 53,
+      "invitations": 39,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-08-07-dedicated_health_care_pathway_express_entry",
+      "date_issued": "2025-08-07",
+      "year": 2025,
+      "stream_key": "dedicated_health_care_pathway_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – Express Entry",
+      "minimum_score": 56,
+      "invitations": 63,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-07-25-alberta_express_entry_stream_priority_sectors_construction",
+      "date_issued": "2025-07-25",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_construction",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Construction)",
+      "minimum_score": 66,
+      "invitations": 39,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-07-17-alberta_express_entry_stream_accelerated_tech_pathway",
+      "date_issued": "2025-07-17",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_accelerated_tech_pathway",
+      "stream_name": "Alberta Express Entry Stream – Accelerated Tech Pathway",
+      "minimum_score": 69,
+      "invitations": 22,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-07-16-alberta_express_entry_stream_law_enforcement_pathway",
+      "date_issued": "2025-07-16",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_law_enforcement_pathway",
+      "stream_name": "Alberta Express Entry Stream – Law Enforcement Pathway",
+      "minimum_score": 49,
+      "invitations": null,
+      "invitations_less_than": 10
+    },
+    {
+      "id": "aaip-2025-07-11-alberta_opportunity_stream",
+      "date_issued": "2025-07-11",
+      "year": 2025,
+      "stream_key": "alberta_opportunity_stream",
+      "stream_name": "Alberta Opportunity Stream",
+      "minimum_score": 72,
+      "invitations": 269,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-07-09-dedicated_health_care_pathway_non_express_entry",
+      "date_issued": "2025-07-09",
+      "year": 2025,
+      "stream_key": "dedicated_health_care_pathway_non_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – non-Express Entry",
+      "minimum_score": 53,
+      "invitations": 32,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-07-08-alberta_express_entry_stream_priority_sectors_aviation",
+      "date_issued": "2025-07-08",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_aviation",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Aviation)",
+      "minimum_score": 53,
+      "invitations": 20,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-07-04-alberta_express_entry_stream_priority_sectors_agriculture",
+      "date_issued": "2025-07-04",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_agriculture",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Agriculture)",
+      "minimum_score": 64,
+      "invitations": 15,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-07-03-dedicated_health_care_pathway_express_entry",
+      "date_issued": "2025-07-03",
+      "year": 2025,
+      "stream_key": "dedicated_health_care_pathway_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – Express Entry",
+      "minimum_score": 62,
+      "invitations": 36,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-06-25-alberta_express_entry_stream_priority_sectors_construction",
+      "date_issued": "2025-06-25",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_construction",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Construction)",
+      "minimum_score": 67,
+      "invitations": 15,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-06-20-alberta_opportunity_stream_priority_sectors_agriculture",
+      "date_issued": "2025-06-20",
+      "year": 2025,
+      "stream_key": "alberta_opportunity_stream_priority_sectors_agriculture",
+      "stream_name": "Alberta Opportunity Stream – Priority Sectors (Agriculture)",
+      "minimum_score": 52,
+      "invitations": 118,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-06-19-alberta_express_entry_stream_accelerated_tech_pathway",
+      "date_issued": "2025-06-19",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_accelerated_tech_pathway",
+      "stream_name": "Alberta Express Entry Stream – Accelerated Tech Pathway",
+      "minimum_score": 73,
+      "invitations": 22,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-06-18-alberta_express_entry_stream_law_enforcement_pathway",
+      "date_issued": "2025-06-18",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_law_enforcement_pathway",
+      "stream_name": "Alberta Express Entry Stream – Law Enforcement Pathway",
+      "minimum_score": 51,
+      "invitations": null,
+      "invitations_less_than": 10
+    },
+    {
+      "id": "aaip-2025-06-17-tourism_and_hospitality_stream",
+      "date_issued": "2025-06-17",
+      "year": 2025,
+      "stream_key": "tourism_and_hospitality_stream",
+      "stream_name": "Tourism and Hospitality Stream",
+      "minimum_score": 71,
+      "invitations": 39,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-06-10-dedicated_health_care_pathway_non_express_entry",
+      "date_issued": "2025-06-10",
+      "year": 2025,
+      "stream_key": "dedicated_health_care_pathway_non_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – non-Express Entry",
+      "minimum_score": 53,
+      "invitations": 33,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-06-05-alberta_express_entry_stream_priority_sectors_health_care",
+      "date_issued": "2025-06-05",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_health_care",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Health Care)",
+      "minimum_score": 70,
+      "invitations": 18,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-06-03-dedicated_health_care_pathway_express_entry",
+      "date_issued": "2025-06-03",
+      "year": 2025,
+      "stream_key": "dedicated_health_care_pathway_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – Express Entry",
+      "minimum_score": 60,
+      "invitations": 36,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-05-29-alberta_express_entry_stream_priority_sectors_agriculture",
+      "date_issued": "2025-05-29",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_agriculture",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Agriculture)",
+      "minimum_score": 64,
+      "invitations": 14,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-05-28-alberta_express_entry_stream_priority_sectors_construction",
+      "date_issued": "2025-05-28",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_construction",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Construction)",
+      "minimum_score": 67,
+      "invitations": 20,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-05-22-alberta_express_entry_stream_accelerated_tech_pathway",
+      "date_issued": "2025-05-22",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_accelerated_tech_pathway",
+      "stream_name": "Alberta Express Entry Stream – Accelerated Tech Pathway",
+      "minimum_score": 69,
+      "invitations": 22,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-05-15-tourism_and_hospitality_stream",
+      "date_issued": "2025-05-15",
+      "year": 2025,
+      "stream_key": "tourism_and_hospitality_stream",
+      "stream_name": "Tourism and Hospitality Stream",
+      "minimum_score": 72,
+      "invitations": 33,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-05-13-alberta_opportunity_stream",
+      "date_issued": "2025-05-13",
+      "year": 2025,
+      "stream_key": "alberta_opportunity_stream",
+      "stream_name": "Alberta Opportunity Stream",
+      "minimum_score": 76,
+      "invitations": 125,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-05-08-dedicated_health_care_pathway_non_express_entry",
+      "date_issued": "2025-05-08",
+      "year": 2025,
+      "stream_key": "dedicated_health_care_pathway_non_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – non-Express Entry",
+      "minimum_score": 53,
+      "invitations": 35,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-05-06-alberta_express_entry_stream_priority_sectors_aviation",
+      "date_issued": "2025-05-06",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_aviation",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Aviation)",
+      "minimum_score": 51,
+      "invitations": 20,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-05-05-rural_renewal_stream",
+      "date_issued": "2025-05-05",
+      "year": 2025,
+      "stream_key": "rural_renewal_stream",
+      "stream_name": "Rural Renewal Stream",
+      "minimum_score": 68,
+      "invitations": 165,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-05-01-dedicated_health_care_pathway_express_entry",
+      "date_issued": "2025-05-01",
+      "year": 2025,
+      "stream_key": "dedicated_health_care_pathway_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – Express Entry",
+      "minimum_score": 59,
+      "invitations": 36,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-04-30-alberta_express_entry_stream_priority_sectors_agriculture",
+      "date_issued": "2025-04-30",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_agriculture",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Agriculture)",
+      "minimum_score": 64,
+      "invitations": 19,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-04-29-alberta_express_entry_stream_priority_sectors_construction",
+      "date_issued": "2025-04-29",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_construction",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Construction)",
+      "minimum_score": 67,
+      "invitations": 20,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-04-22-alberta_express_entry_stream_accelerated_tech_pathway",
+      "date_issued": "2025-04-22",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_accelerated_tech_pathway",
+      "stream_name": "Alberta Express Entry Stream – Accelerated Tech Pathway",
+      "minimum_score": 71,
+      "invitations": 22,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-04-17-alberta_express_entry_stream_law_enforcement_pathway",
+      "date_issued": "2025-04-17",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_law_enforcement_pathway",
+      "stream_name": "Alberta Express Entry Stream – Law Enforcement Pathway",
+      "minimum_score": 49,
+      "invitations": null,
+      "invitations_less_than": 10
+    },
+    {
+      "id": "aaip-2025-04-15-tourism_and_hospitality_stream",
+      "date_issued": "2025-04-15",
+      "year": 2025,
+      "stream_key": "tourism_and_hospitality_stream",
+      "stream_name": "Tourism and Hospitality Stream",
+      "minimum_score": 73,
+      "invitations": 33,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-04-11-alberta_opportunity_stream",
+      "date_issued": "2025-04-11",
+      "year": 2025,
+      "stream_key": "alberta_opportunity_stream",
+      "stream_name": "Alberta Opportunity Stream",
+      "minimum_score": 77,
+      "invitations": 108,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-04-08-dedicated_health_care_pathway_non_express_entry",
+      "date_issued": "2025-04-08",
+      "year": 2025,
+      "stream_key": "dedicated_health_care_pathway_non_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – non-Express Entry",
+      "minimum_score": 53,
+      "invitations": 28,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-04-03-alberta_express_entry_stream_priority_sectors_health_care",
+      "date_issued": "2025-04-03",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_health_care",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Health Care)",
+      "minimum_score": 71,
+      "invitations": 19,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-04-01-dedicated_health_care_pathway_express_entry",
+      "date_issued": "2025-04-01",
+      "year": 2025,
+      "stream_key": "dedicated_health_care_pathway_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – Express Entry",
+      "minimum_score": 60,
+      "invitations": 34,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-03-07-alberta_opportunity_stream_aviation",
+      "date_issued": "2025-03-07",
+      "year": 2025,
+      "stream_key": "alberta_opportunity_stream_aviation",
+      "stream_name": "Alberta Opportunity Stream – Aviation",
+      "minimum_score": 56,
+      "invitations": 16,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-03-06-alberta_express_entry_stream_priority_sectors_aviation",
+      "date_issued": "2025-03-06",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_aviation",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Aviation)",
+      "minimum_score": 53,
+      "invitations": 13,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-03-05-alberta_express_entry_stream_law_enforcement_pathway",
+      "date_issued": "2025-03-05",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_law_enforcement_pathway",
+      "stream_name": "Alberta Express Entry Stream – Law Enforcement Pathway",
+      "minimum_score": 48,
+      "invitations": null,
+      "invitations_less_than": 10
+    },
+    {
+      "id": "aaip-2025-02-28-dedicated_health_care_pathway_non_express_entry",
+      "date_issued": "2025-02-28",
+      "year": 2025,
+      "stream_key": "dedicated_health_care_pathway_non_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – non-Express Entry",
+      "minimum_score": 49,
+      "invitations": null,
+      "invitations_less_than": 10
+    },
+    {
+      "id": "aaip-2025-02-27-dedicated_health_care_pathway_express_entry",
+      "date_issued": "2025-02-27",
+      "year": 2025,
+      "stream_key": "dedicated_health_care_pathway_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – Express Entry",
+      "minimum_score": 45,
+      "invitations": 22,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-02-19-dedicated_health_care_pathway_non_express_entry",
+      "date_issued": "2025-02-19",
+      "year": 2025,
+      "stream_key": "dedicated_health_care_pathway_non_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – non-Express Entry",
+      "minimum_score": 51,
+      "invitations": null,
+      "invitations_less_than": 10
+    },
+    {
+      "id": "aaip-2025-02-18-dedicated_health_care_pathway_express_entry",
+      "date_issued": "2025-02-18",
+      "year": 2025,
+      "stream_key": "dedicated_health_care_pathway_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – Express Entry",
+      "minimum_score": 47,
+      "invitations": 32,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-02-14-alberta_opportunity_stream_construction",
+      "date_issued": "2025-02-14",
+      "year": 2025,
+      "stream_key": "alberta_opportunity_stream_construction",
+      "stream_name": "Alberta Opportunity Stream – Construction",
+      "minimum_score": 61,
+      "invitations": 88,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-02-12-alberta_express_entry_stream_accelerated_tech_pathway",
+      "date_issued": "2025-02-12",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_accelerated_tech_pathway",
+      "stream_name": "Alberta Express Entry Stream – Accelerated Tech Pathway",
+      "minimum_score": 67,
+      "invitations": 63,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-02-07-alberta_express_entry_stream_priority_sectors_agriculture",
+      "date_issued": "2025-02-07",
+      "year": 2025,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_agriculture",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (Agriculture)",
+      "minimum_score": 64,
+      "invitations": 20,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-02-06-dedicated_health_care_pathway_non_express_entry",
+      "date_issued": "2025-02-06",
+      "year": 2025,
+      "stream_key": "dedicated_health_care_pathway_non_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – non-Express Entry",
+      "minimum_score": 50,
+      "invitations": 48,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-02-05-dedicated_health_care_pathway_express_entry",
+      "date_issued": "2025-02-05",
+      "year": 2025,
+      "stream_key": "dedicated_health_care_pathway_express_entry",
+      "stream_name": "Dedicated Health Care Pathway – Express Entry",
+      "minimum_score": 52,
+      "invitations": 70,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2025-02-03-rural_renewal_stream",
+      "date_issued": "2025-02-03",
+      "year": 2025,
+      "stream_key": "rural_renewal_stream",
+      "stream_name": "Rural Renewal Stream",
+      "minimum_score": 68,
+      "invitations": 190,
+      "invitations_less_than": null
+    }
+  ]
+}

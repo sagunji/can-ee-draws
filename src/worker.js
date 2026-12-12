@@ -8,6 +8,7 @@ import { getRegionalDraws, getRegionalDrawsDetails } from "./controllers/regiona
 import { getOINPDraws, getOINPDetails } from "./controllers/oinp.controller";
 import { getBCPNPDraws, getBCPNPDetails } from "./controllers/bcpnp.controller";
 import { getNLPNPDraws, getNLPNPDetails } from "./controllers/nlpnp.controller";
+import { getAAIPDraws, getAAIPDetails } from "./controllers/aaip.controller";
 import { handleScheduledDrawSync } from "./scheduler";
 
 const app = new Hono();
@@ -64,6 +65,9 @@ app.get("/api/draws/bcpnp/details", async (c) => {
 
 app.get("/api/draws/nlpnp", getNLPNPDraws);
 app.get("/api/draws/nlpnp/details", getNLPNPDetails);
+
+app.get("/api/draws/aaip", getAAIPDraws);
+app.get("/api/draws/aaip/details", getAAIPDetails);
 
 // Export the Worker handlers
 export default {

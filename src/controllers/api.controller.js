@@ -73,6 +73,15 @@ const getApiInfo = (c) => {
         path: "/api/draws/nlpnp/details",
         description: "Get NLPNP source metadata and available years",
       },
+      aaipDraws: {
+        path: "/api/draws/aaip",
+        description: "Get Alberta worker invitation rounds with optional year and stream filters",
+        parameters: ["year (optional)", "stream_key (optional)"],
+      },
+      aaipDetails: {
+        path: "/api/draws/aaip/details",
+        description: "Get AAIP source metadata, years, and stream keys",
+      },
     },
   });
 };

@@ -118,6 +118,10 @@ The Worker checks IRCC every five minutes during the weekday polling window. Whe
 
 ### Cloudflare scheduler setup
 
+AAIP checks the official [Alberta draw table](https://www.alberta.ca/aaip-processing-information) on the hour and half-hour during the weekday polling window. Publish the seeded `data/aaip.json` before deploying the watcher. Run `pnpm backfill:aaip [saved-draw-page.html]` to refresh locally without sending notifications. To rebuild the 2025 archive, extract the [official PDF](https://www.alberta.ca/system/files/im-aaip-draw-history-summary.pdf) using `pdftotext -layout` and pass the resulting text file as the second argument.
+
+Use `GET /api/draws/aaip` with optional `year` and `stream_key` filters, and `GET /api/draws/aaip/details` for metadata and available years and stream keys. The `X-AAIP-Data-Source` header indicates the snapshot source. Set `AAIP_WEBHOOK_TOKEN` if the receiving webhook supports AAIP events. Threshold-only counts are available in the API and omitted from numeric-count notifications.
+
 NLPNP polls the official [Newfoundland and Labrador invitation results](https://www.gov.nl.ca/immigration/invitations-to-apply-updates/) on the hour and half-hour during the weekday polling window. Publish the seeded `data/nlpnp.json` to the scheduler's GitHub branch before deploying. Run `pnpm backfill:nlpnp [saved-invitations-page.html]` to refresh the snapshot locally without sending notifications.
 
 Use `GET /api/draws/nlpnp?year=2026` for draws and `GET /api/draws/nlpnp/details` for metadata and available years. The `X-NLPNP-Data-Source` header indicates whether the result came from GitHub or the bundled snapshot. The source reports NLPNP counts at program level. Set `NLPNP_WEBHOOK_TOKEN` if the receiving webhook supports NLPNP events.

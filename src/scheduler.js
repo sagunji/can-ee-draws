@@ -4,6 +4,7 @@ import { notifyNewDraw } from "./notify.js";
 import { fetchOinpDraws, OINP_PATH, prepareOinpUpdate } from "./oinp-sync.js";
 import { fetchBcpnpDraws, BCPNP_PATH, prepareBcpnpUpdate } from "./bcpnp-sync.js";
 import { fetchNlpnpDraws, NLPNP_PATH, prepareNlpnpUpdate } from "./nlpnp-sync.js";
+import { fetchAaipDraws, AAIP_PATH, prepareAaipUpdate } from "./aaip-sync.js";
 
 const DRAWS_PATH = "data/ee-draws.json";
 const DISTRIBUTION_PATH = "data/distribution.json";
@@ -128,6 +129,31 @@ async function prepareNewfoundlandAndLabradorUpdate(env, baseCommitSha) {
   };
 }
 
+async function prepareAlbertaUpdate(env, baseCommitSha) {
+  const [source, existing] = await Promise.all([
+    fetchAaipDraws(),
+    getJsonFile(env, AAIP_PATH, baseCommitSha),
+  ]);
+  const update = prepareAaipUpdate(existing, source);
+  return {
+    aaipAdded: update.newDraws.length,
+    files: update.changed ? [jsonFile(AAIP_PATH, update.data)] : [],
+    notifications: env.AAIP_WEBHOOK_TOKEN ? update.newDraws
+      .filter((draw) => draw.invitations !== null)
+      .map((draw) => ({
+        program: "AAIP",
+        eventId: draw.id,
+        category: draw.stream_name,
+        date: draw.date_issued,
+        invitationsIssued: draw.invitations,
+        score: draw.minimum_score === null ? null : {
+          label: "Minimum AAIP Worker EOI score",
+          minimum: draw.minimum_score,
+        },
+      })) : [],
+  };
+}
+
 export async function syncLatestDraw(env, scheduledTime) {
   validateEnvironment(env);
   const baseCommitSha = await getBranchHead(env);
@@ -138,6 +164,7 @@ export async function syncLatestDraw(env, scheduledTime) {
       prepareOntarioUpdate(env, baseCommitSha),
       prepareBritishColumbiaUpdate(env, baseCommitSha),
       prepareNewfoundlandAndLabradorUpdate(env, baseCommitSha),
+      prepareAlbertaUpdate(env, baseCommitSha),
     ] : []),
   ]);
   const updates = results.flatMap((result) => result.status === "fulfilled" ? [result.value] : []);
@@ -146,11 +173,13 @@ export async function syncLatestDraw(env, scheduledTime) {
   const oinpAdded = updates.find((update) => update.oinpAdded !== undefined)?.oinpAdded;
   const bcpnpAdded = updates.find((update) => update.bcpnpAdded !== undefined)?.bcpnpAdded;
   const nlpnpAdded = updates.find((update) => update.nlpnpAdded !== undefined)?.nlpnpAdded;
+  const aaipAdded = updates.find((update) => update.aaipAdded !== undefined)?.aaipAdded;
   const labels = [
     files.some(({ path }) => path === DRAWS_PATH) ? `draw #${drawNumber}` : null,
     files.some(({ path }) => path === OINP_PATH) ? "OINP draws" : null,
     files.some(({ path }) => path === BCPNP_PATH) ? "BC PNP draws" : null,
     files.some(({ path }) => path === NLPNP_PATH) ? "NLPNP draws" : null,
+    files.some(({ path }) => path === AAIP_PATH) ? "AAIP draws" : null,
   ].filter(Boolean);
   const commitSha = files.length
     ? await commitFiles(env, baseCommitSha, files, `[bot] Update ${labels.join(" and ")}`)
@@ -160,7 +189,8 @@ export async function syncLatestDraw(env, scheduledTime) {
     try {
       const token = draw.program === "OINP" ? env.DRAW_WEBHOOK_TOKEN ?? env.OINP_WEBHOOK_TOKEN
         : draw.program === "BCPNP" ? env.BCPNP_WEBHOOK_TOKEN
-        : draw.program === "NLPNP" ? env.NLPNP_WEBHOOK_TOKEN : undefined;
+        : draw.program === "NLPNP" ? env.NLPNP_WEBHOOK_TOKEN
+        : draw.program === "AAIP" ? env.AAIP_WEBHOOK_TOKEN : undefined;
       await notifyNewDraw(env.WEBHOOK_API, draw, token);
     } catch (error) {
       console.error(
@@ -175,9 +205,9 @@ export async function syncLatestDraw(env, scheduledTime) {
   }));
 
   const failures = results.flatMap((result, index) => result.status === "rejected"
-    ? [`${["IRCC", "OINP", "BC PNP", "NLPNP"][index]}: ${result.reason.message}`] : []);
+    ? [`${["IRCC", "OINP", "BC PNP", "NLPNP", "AAIP"][index]}: ${result.reason.message}`] : []);
   if (failures.length) throw new Error(failures.join("; "));
-  return { status: files.length ? "updated" : "unchanged", drawNumber, oinpAdded, bcpnpAdded, nlpnpAdded, commitSha };
+  return { status: files.length ? "updated" : "unchanged", drawNumber, oinpAdded, bcpnpAdded, nlpnpAdded, aaipAdded, commitSha };
 }
 
 export async function handleScheduledDrawSync(controller, env, _ctx) {

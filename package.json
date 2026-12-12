@@ -15,6 +15,7 @@
     "test": "node --test",
     "backfill:bcpnp": "node ./scripts/bcpnp-backfill.js",
     "backfill:nlpnp": "node ./scripts/nlpnp-backfill.js",
+    "backfill:aaip": "node ./scripts/aaip-backfill.js",
     "extract": "node ./scripts/extractor.js"
   },
   "keywords": [],
