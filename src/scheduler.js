@@ -1,6 +1,7 @@
 import { fetchLatestIrccDraw, prepareDrawUpdates } from "./draws-sync.js";
 import { commitFiles, getBranchHead, getJsonFile } from "./github.js";
 import { notifyNewDraw } from "./notify.js";
+import { fetchOinpDraws, OINP_PATH, OINP_URL, prepareOinpUpdate } from "./oinp-sync.js";
 
 const DRAWS_PATH = "data/ee-draws.json";
 const DISTRIBUTION_PATH = "data/distribution.json";
@@ -31,10 +32,7 @@ function validateEnvironment(env) {
   }
 }
 
-export async function syncLatestDraw(env) {
-  validateEnvironment(env);
-
-  const baseCommitSha = await getBranchHead(env);
+async function prepareFederalUpdate(env, baseCommitSha) {
   const [irccDraw, existingDraws, existingDistributions] = await Promise.all([
     fetchLatestIrccDraw(),
     getJsonFile(env, DRAWS_PATH, baseCommitSha),
@@ -47,48 +45,80 @@ export async function syncLatestDraw(env) {
     existingDistributions,
   );
 
-  if (!update.changed) {
-    return {
-      status: "unchanged",
-      drawNumber: Number.parseInt(irccDraw.drawNumber, 10),
-      commitSha: baseCommitSha,
-    };
-  }
-
-  const files = [
-    {
-      path: DRAWS_PATH,
-      content: `${JSON.stringify(update.draws, null, 2)}\n`,
-    },
-    {
-      path: DISTRIBUTION_PATH,
-      content: `${JSON.stringify(update.distributions, null, 2)}\n`,
-    },
-  ];
-
   const drawNumber = Number.parseInt(irccDraw.drawNumber, 10);
-  const commitSha = await commitFiles(
-    env,
-    baseCommitSha,
-    files,
-    `[bot] Update draw #${drawNumber}`,
-  );
+  return {
+    drawNumber,
+    files: update.changed ? [
+      jsonFile(DRAWS_PATH, update.draws),
+      jsonFile(DISTRIBUTION_PATH, update.distributions),
+    ] : [],
+    notifications: update.newDraw ? [update.newDraw] : [],
+  };
+}
 
-  if (update.newDraw) {
+function jsonFile(path, data) {
+  return { path, content: `${JSON.stringify(data, null, 2)}\n` };
+}
+
+async function prepareOntarioUpdate(env, baseCommitSha) {
+  const [source, existing] = await Promise.all([
+    fetchOinpDraws(),
+    getJsonFile(env, OINP_PATH, baseCommitSha),
+  ]);
+  const update = prepareOinpUpdate(existing, source);
+  return {
+    oinpAdded: update.newDraws.length,
+    files: update.changed ? [jsonFile(OINP_PATH, update.data)] : [],
+    notifications: update.newDraws.map((draw) => ({
+      ...draw,
+      program: "OINP",
+      category: `OINP — ${draw.stream_name}`,
+      date: draw.date_issued,
+      invitationsIssued: draw.invitations,
+      source_url: OINP_URL,
+    })),
+  };
+}
+
+export async function syncLatestDraw(env, scheduledTime) {
+  validateEnvironment(env);
+  const baseCommitSha = await getBranchHead(env);
+  const pollOinp = scheduledTime !== undefined && new Date(scheduledTime).getUTCMinutes() % 30 === 0;
+  const results = await Promise.allSettled([
+    prepareFederalUpdate(env, baseCommitSha),
+    ...(pollOinp ? [prepareOntarioUpdate(env, baseCommitSha)] : []),
+  ]);
+  const updates = results.flatMap((result) => result.status === "fulfilled" ? [result.value] : []);
+  const files = updates.flatMap((update) => update.files);
+  const drawNumber = updates.find((update) => update.drawNumber !== undefined)?.drawNumber;
+  const oinpAdded = updates.find((update) => update.oinpAdded !== undefined)?.oinpAdded;
+  const labels = [
+    files.some(({ path }) => path === DRAWS_PATH) ? `draw #${drawNumber}` : null,
+    files.some(({ path }) => path === OINP_PATH) ? "OINP draws" : null,
+  ].filter(Boolean);
+  const commitSha = files.length
+    ? await commitFiles(env, baseCommitSha, files, `[bot] Update ${labels.join(" and ")}`)
+    : baseCommitSha;
+
+  await Promise.all(updates.flatMap((update) => update.notifications).map(async (draw) => {
     try {
-      await notifyNewDraw(env.WEBHOOK_API, update.newDraw);
+      await notifyNewDraw(env.WEBHOOK_API, draw);
     } catch (error) {
       console.error(
         JSON.stringify({
           message: "Draw committed, but webhook notification failed",
-          drawNumber,
+          program: draw.program ?? "IRCC",
+          drawId: draw.id ?? drawNumber,
           error: error instanceof Error ? error.message : String(error),
         }),
       );
     }
-  }
+  }));
 
-  return { status: "updated", drawNumber, commitSha };
+  const failures = results.flatMap((result, index) => result.status === "rejected"
+    ? [`${index === 0 ? "IRCC" : "OINP"}: ${result.reason.message}`] : []);
+  if (failures.length) throw new Error(failures.join("; "));
+  return { status: files.length ? "updated" : "unchanged", drawNumber, oinpAdded, commitSha };
 }
 
 export async function handleScheduledDrawSync(controller, env, _ctx) {
@@ -104,7 +134,7 @@ export async function handleScheduledDrawSync(controller, env, _ctx) {
   console.log(JSON.stringify({ message: "Draw sync started", ...metadata }));
 
   try {
-    const result = await syncLatestDraw(env);
+    const result = await syncLatestDraw(env, controller.scheduledTime);
     console.log(
       JSON.stringify({
         message: "Draw sync completed",

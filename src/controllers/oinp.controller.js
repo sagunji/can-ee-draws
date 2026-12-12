@@ -1,9 +1,34 @@
 const oinpData = require("../../data/oinp.json");
 
-const getOINPDraws = (c) => {
+async function getOinpData(c) {
+  const { GITHUB_OWNER, GITHUB_REPO, GITHUB_BRANCH } = c.env ?? {};
+  if (GITHUB_OWNER && GITHUB_REPO && GITHUB_BRANCH) {
+    const ref = [GITHUB_OWNER, GITHUB_REPO, GITHUB_BRANCH].map(encodeURIComponent).join("/");
+    try {
+      const response = await fetch(`https://raw.githubusercontent.com/${ref}/data/oinp.json`, {
+        signal: AbortSignal.timeout(3_000),
+      });
+      if (!response.ok) throw new Error(`GitHub returned HTTP ${response.status}`);
+      const data = await response.json();
+      if (!data.draws?.length || !Array.isArray(data.draws) || !data.streams ||
+          !(Date.parse(data.meta?.generated_at) >= Date.parse(oinpData.meta.generated_at))) {
+        throw new Error("GitHub OINP snapshot is invalid or older than the bundled snapshot");
+      }
+      c.header("X-OINP-Data-Source", "github");
+      return data;
+    } catch (error) {
+      console.warn(JSON.stringify({ message: "Using bundled OINP snapshot", error: error.message }));
+    }
+  }
+  c.header("X-OINP-Data-Source", "bundle");
+  return oinpData;
+}
+
+const getOINPDraws = async (c) => {
   const streamKey = c.req.query("stream_key");
 
-  let filteredDraws = [...oinpData.draws];
+  const data = await getOinpData(c);
+  let filteredDraws = data.draws;
 
   if (streamKey) {
     const streamKeyLower = streamKey.toLowerCase();
@@ -16,10 +41,11 @@ const getOINPDraws = (c) => {
   return c.json({ draws: filteredDraws });
 };
 
-const getOINPDetails = (c) => {
+const getOINPDetails = async (c) => {
+  const data = await getOinpData(c);
   return c.json({
-    meta: oinpData.meta,
-    streams: oinpData.streams,
+    meta: data.meta,
+    streams: data.streams,
   });
 };
 

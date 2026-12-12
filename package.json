@@ -19,7 +19,8 @@
   "author": "Sagun Karanjit",
   "license": "MIT",
   "dependencies": {
-    "hono": "^4.7.7"
+    "hono": "^4.7.7",
+    "parse5": "^8.1.1"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261207.1",

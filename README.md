@@ -118,6 +118,10 @@ The Worker checks IRCC every five minutes during the weekday polling window. Whe
 
 ### Cloudflare scheduler setup
 
+The same cron checks [Ontario's OINP invitations page](https://www.ontario.ca/page/invitations-apply-oinp) on the hour and half-hour during the Toronto polling window. It syncs invitation tables from 2026 onward into `data/oinp.json`. New rows use the existing webhook with `program: "OINP"` and an OINP-prefixed `category`. The local backfill command, `node scripts/oinp-backfill.js [saved-ontario-page.html]`, writes the JSON directly and sends no notifications. Include the backfill when publishing the scheduler so the first run starts with the reviewed data.
+
+The OINP API reads the configured public GitHub branch at request time. GitHub may cache the file for up to five minutes. Check `X-OINP-Data-Source` on either OINP endpoint. A value of `github` indicates a runtime snapshot, while `bundle` indicates the build-time fallback.
+
 Polling runs Monday through Friday from 9:00 a.m. through 3:55 p.m. Toronto time. The UTC trigger covers both daylight saving offsets, and the Worker skips any invocation outside the local polling window before contacting IRCC or GitHub.
 
 Create a fine-grained GitHub token with **Contents: Read and write** access to this repository, then store it as a Worker secret:
