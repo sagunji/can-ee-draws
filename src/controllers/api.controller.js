@@ -53,6 +53,17 @@ const getApiInfo = (c) => {
         description:
           "Get OINP details including available streams with keys and natural names",
       },
+      bcpnpDraws: {
+        path: "/api/draws/bcpnp",
+        description:
+          "Get BC PNP invitation cohorts with optional category, stream, and year filters",
+        parameters: ["category_key (optional)", "stream_key (optional)", "year (optional)"],
+      },
+      bcpnpDetails: {
+        path: "/api/draws/bcpnp/details",
+        description:
+          "Get BC PNP metadata plus available categories and streams",
+      },
     },
   });
 };

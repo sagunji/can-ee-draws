@@ -118,6 +118,10 @@ The Worker checks IRCC every five minutes during the weekday polling window. Whe
 
 ### Cloudflare scheduler setup
 
+BC PNP sync runs on the hour and half-hour alongside OINP. It reads the [WelcomeBC invitations page](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/invitations-to-apply) and updates `data/bcpnp.json`. Use `GET /api/draws/bcpnp` with optional `year`, `category_key`, and `stream_key` filters. The `/api/draws/bcpnp/details` endpoint lists available categories and streams. Both routes report the snapshot source in `X-BCPNP-Data-Source`.
+
+Run `pnpm backfill:bcpnp [saved-welcomebc-page.html]` to refresh live results locally. The 2025 archive is already included in the snapshot. Set `BCPNP_WEBHOOK_TOKEN` if the webhook receiver supports BC PNP events. Counts reported only as thresholds are preserved in the API and skipped by the numeric-count webhook.
+
 The same cron checks [Ontario's OINP invitations page](https://www.ontario.ca/page/invitations-apply-oinp) on the hour and half-hour during the Toronto polling window. It syncs invitation tables from 2026 onward into `data/oinp.json`. New rows use the shared draw webhook format. Immime combines the program, stream, invitation count, and optional score into a push notification. The local backfill command, `node scripts/oinp-backfill.js [saved-ontario-page.html]`, writes the JSON directly and sends no notifications.
 
 The OINP API reads the configured public GitHub branch at request time. GitHub may cache the file for up to five minutes. Check `X-OINP-Data-Source` on either OINP endpoint. A value of `github` indicates a runtime snapshot, while `bundle` indicates the build-time fallback.

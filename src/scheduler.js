@@ -2,6 +2,7 @@ import { fetchLatestIrccDraw, prepareDrawUpdates } from "./draws-sync.js";
 import { commitFiles, getBranchHead, getJsonFile } from "./github.js";
 import { notifyNewDraw } from "./notify.js";
 import { fetchOinpDraws, OINP_PATH, prepareOinpUpdate } from "./oinp-sync.js";
+import { fetchBcpnpDraws, BCPNP_PATH, prepareBcpnpUpdate } from "./bcpnp-sync.js";
 
 const DRAWS_PATH = "data/ee-draws.json";
 const DISTRIBUTION_PATH = "data/distribution.json";
@@ -82,21 +83,50 @@ async function prepareOntarioUpdate(env, baseCommitSha) {
   };
 }
 
+async function prepareBritishColumbiaUpdate(env, baseCommitSha) {
+  const [source, existing] = await Promise.all([
+    fetchBcpnpDraws(),
+    getJsonFile(env, BCPNP_PATH, baseCommitSha),
+  ]);
+  const update = prepareBcpnpUpdate(existing, source);
+  return {
+    bcpnpAdded: update.newDraws.length,
+    files: update.changed ? [jsonFile(BCPNP_PATH, update.data)] : [],
+    notifications: env.BCPNP_WEBHOOK_TOKEN ? update.newDraws
+      .filter((draw) => draw.invitations !== null)
+      .map((draw) => ({
+        program: "BCPNP",
+        eventId: draw.id,
+        category: draw.stream_name,
+        date: draw.date_issued,
+        invitationsIssued: draw.invitations,
+        score: draw.minimum_score === null
+          ? null
+          : { label: "Minimum BC PNP score", minimum: draw.minimum_score },
+      })) : [],
+  };
+}
+
 export async function syncLatestDraw(env, scheduledTime) {
   validateEnvironment(env);
   const baseCommitSha = await getBranchHead(env);
-  const pollOinp = scheduledTime !== undefined && new Date(scheduledTime).getUTCMinutes() % 30 === 0;
+  const pollProvincial = scheduledTime !== undefined && new Date(scheduledTime).getUTCMinutes() % 30 === 0;
   const results = await Promise.allSettled([
     prepareFederalUpdate(env, baseCommitSha),
-    ...(pollOinp ? [prepareOntarioUpdate(env, baseCommitSha)] : []),
+    ...(pollProvincial ? [
+      prepareOntarioUpdate(env, baseCommitSha),
+      prepareBritishColumbiaUpdate(env, baseCommitSha),
+    ] : []),
   ]);
   const updates = results.flatMap((result) => result.status === "fulfilled" ? [result.value] : []);
   const files = updates.flatMap((update) => update.files);
   const drawNumber = updates.find((update) => update.drawNumber !== undefined)?.drawNumber;
   const oinpAdded = updates.find((update) => update.oinpAdded !== undefined)?.oinpAdded;
+  const bcpnpAdded = updates.find((update) => update.bcpnpAdded !== undefined)?.bcpnpAdded;
   const labels = [
     files.some(({ path }) => path === DRAWS_PATH) ? `draw #${drawNumber}` : null,
     files.some(({ path }) => path === OINP_PATH) ? "OINP draws" : null,
+    files.some(({ path }) => path === BCPNP_PATH) ? "BC PNP draws" : null,
   ].filter(Boolean);
   const commitSha = files.length
     ? await commitFiles(env, baseCommitSha, files, `[bot] Update ${labels.join(" and ")}`)
@@ -104,7 +134,8 @@ export async function syncLatestDraw(env, scheduledTime) {
 
   await Promise.all(updates.flatMap((update) => update.notifications).map(async (draw) => {
     try {
-      const token = draw.program === "OINP" ? env.DRAW_WEBHOOK_TOKEN ?? env.OINP_WEBHOOK_TOKEN : undefined;
+      const token = draw.program === "OINP" ? env.DRAW_WEBHOOK_TOKEN ?? env.OINP_WEBHOOK_TOKEN
+        : draw.program === "BCPNP" ? env.BCPNP_WEBHOOK_TOKEN : undefined;
       await notifyNewDraw(env.WEBHOOK_API, draw, token);
     } catch (error) {
       console.error(
@@ -119,9 +150,9 @@ export async function syncLatestDraw(env, scheduledTime) {
   }));
 
   const failures = results.flatMap((result, index) => result.status === "rejected"
-    ? [`${index === 0 ? "IRCC" : "OINP"}: ${result.reason.message}`] : []);
+    ? [`${["IRCC", "OINP", "BC PNP"][index]}: ${result.reason.message}`] : []);
   if (failures.length) throw new Error(failures.join("; "));
-  return { status: files.length ? "updated" : "unchanged", drawNumber, oinpAdded, commitSha };
+  return { status: files.length ? "updated" : "unchanged", drawNumber, oinpAdded, bcpnpAdded, commitSha };
 }
 
 export async function handleScheduledDrawSync(controller, env, _ctx) {
