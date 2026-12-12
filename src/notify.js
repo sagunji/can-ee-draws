@@ -1,4 +1,4 @@
-export async function notifyNewDraw(webhookUrl, newDraw) {
+export async function notifyNewDraw(webhookUrl, newDraw, bearerToken) {
   if (!webhookUrl) {
     console.log(
       JSON.stringify({ message: "Webhook not configured; notification skipped" }),
@@ -6,9 +6,16 @@ export async function notifyNewDraw(webhookUrl, newDraw) {
     return;
   }
 
+  if (newDraw.program === "OINP" && !bearerToken) {
+    throw new Error("OINP webhook credential is not configured");
+  }
+
   const response = await fetch(webhookUrl, {
     method: "POST",
-    headers: { "Content-Type": "application/json" },
+    headers: {
+      "Content-Type": "application/json",
+      ...(bearerToken ? { Authorization: `Bearer ${bearerToken}` } : {}),
+    },
     body: JSON.stringify(newDraw),
     signal: AbortSignal.timeout(15_000),
   });

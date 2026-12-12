@@ -102,7 +102,7 @@ export async function syncLatestDraw(env, scheduledTime) {
 
   await Promise.all(updates.flatMap((update) => update.notifications).map(async (draw) => {
     try {
-      await notifyNewDraw(env.WEBHOOK_API, draw);
+      await notifyNewDraw(env.WEBHOOK_API, draw, draw.program === "OINP" ? env.OINP_WEBHOOK_TOKEN : undefined);
     } catch (error) {
       console.error(
         JSON.stringify({

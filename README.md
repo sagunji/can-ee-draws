@@ -145,6 +145,8 @@ pnpm wrangler secret put WEBHOOK_API
 pnpm wrangler secret put WEBHOOK_API --env production
 ```
 
+OINP notifications also require `OINP_WEBHOOK_TOKEN` on the active Worker. Set it to the same bearer secret configured on the Immime API. The Worker uses this credential only for OINP notifications.
+
 For local scheduled-handler testing, copy `.dev.vars.example` to `.dev.vars`, run `pnpm dev`, and invoke the local scheduled endpoint shown by Wrangler.
 
 ## 🔄 Automated Workflows
