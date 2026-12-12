@@ -118,6 +118,10 @@ The Worker checks IRCC every five minutes during the weekday polling window. Whe
 
 ### Cloudflare scheduler setup
 
+NLPNP polls the official [Newfoundland and Labrador invitation results](https://www.gov.nl.ca/immigration/invitations-to-apply-updates/) on the hour and half-hour during the weekday polling window. Publish the seeded `data/nlpnp.json` to the scheduler's GitHub branch before deploying. Run `pnpm backfill:nlpnp [saved-invitations-page.html]` to refresh the snapshot locally without sending notifications.
+
+Use `GET /api/draws/nlpnp?year=2026` for draws and `GET /api/draws/nlpnp/details` for metadata and available years. The `X-NLPNP-Data-Source` header indicates whether the result came from GitHub or the bundled snapshot. The source reports NLPNP counts at program level. Set `NLPNP_WEBHOOK_TOKEN` if the receiving webhook supports NLPNP events.
+
 BC PNP sync runs on the hour and half-hour alongside OINP. It reads the [WelcomeBC invitations page](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/invitations-to-apply) and updates `data/bcpnp.json`. Use `GET /api/draws/bcpnp` with optional `year`, `category_key`, and `stream_key` filters. The `/api/draws/bcpnp/details` endpoint lists available categories and streams. Both routes report the snapshot source in `X-BCPNP-Data-Source`.
 
 Run `pnpm backfill:bcpnp [saved-welcomebc-page.html]` to refresh live results locally. The 2025 archive is already included in the snapshot. Set `BCPNP_WEBHOOK_TOKEN` if the webhook receiver supports BC PNP events. Counts reported only as thresholds are preserved in the API and skipped by the numeric-count webhook.

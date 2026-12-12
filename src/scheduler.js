@@ -3,6 +3,7 @@ import { commitFiles, getBranchHead, getJsonFile } from "./github.js";
 import { notifyNewDraw } from "./notify.js";
 import { fetchOinpDraws, OINP_PATH, prepareOinpUpdate } from "./oinp-sync.js";
 import { fetchBcpnpDraws, BCPNP_PATH, prepareBcpnpUpdate } from "./bcpnp-sync.js";
+import { fetchNlpnpDraws, NLPNP_PATH, prepareNlpnpUpdate } from "./nlpnp-sync.js";
 
 const DRAWS_PATH = "data/ee-draws.json";
 const DISTRIBUTION_PATH = "data/distribution.json";
@@ -107,6 +108,26 @@ async function prepareBritishColumbiaUpdate(env, baseCommitSha) {
   };
 }
 
+async function prepareNewfoundlandAndLabradorUpdate(env, baseCommitSha) {
+  const [source, existing] = await Promise.all([
+    fetchNlpnpDraws(),
+    getJsonFile(env, NLPNP_PATH, baseCommitSha),
+  ]);
+  const update = prepareNlpnpUpdate(existing, source);
+  return {
+    nlpnpAdded: update.newDraws.length,
+    files: update.changed ? [jsonFile(NLPNP_PATH, update.data)] : [],
+    notifications: env.NLPNP_WEBHOOK_TOKEN ? update.newDraws.map((draw) => ({
+      program: "NLPNP",
+      eventId: draw.id,
+      category: "Provincial Nominee Program",
+      date: draw.date_issued,
+      invitationsIssued: draw.invitations,
+      score: null,
+    })) : [],
+  };
+}
+
 export async function syncLatestDraw(env, scheduledTime) {
   validateEnvironment(env);
   const baseCommitSha = await getBranchHead(env);
@@ -116,6 +137,7 @@ export async function syncLatestDraw(env, scheduledTime) {
     ...(pollProvincial ? [
       prepareOntarioUpdate(env, baseCommitSha),
       prepareBritishColumbiaUpdate(env, baseCommitSha),
+      prepareNewfoundlandAndLabradorUpdate(env, baseCommitSha),
     ] : []),
   ]);
   const updates = results.flatMap((result) => result.status === "fulfilled" ? [result.value] : []);
@@ -123,10 +145,12 @@ export async function syncLatestDraw(env, scheduledTime) {
   const drawNumber = updates.find((update) => update.drawNumber !== undefined)?.drawNumber;
   const oinpAdded = updates.find((update) => update.oinpAdded !== undefined)?.oinpAdded;
   const bcpnpAdded = updates.find((update) => update.bcpnpAdded !== undefined)?.bcpnpAdded;
+  const nlpnpAdded = updates.find((update) => update.nlpnpAdded !== undefined)?.nlpnpAdded;
   const labels = [
     files.some(({ path }) => path === DRAWS_PATH) ? `draw #${drawNumber}` : null,
     files.some(({ path }) => path === OINP_PATH) ? "OINP draws" : null,
     files.some(({ path }) => path === BCPNP_PATH) ? "BC PNP draws" : null,
+    files.some(({ path }) => path === NLPNP_PATH) ? "NLPNP draws" : null,
   ].filter(Boolean);
   const commitSha = files.length
     ? await commitFiles(env, baseCommitSha, files, `[bot] Update ${labels.join(" and ")}`)
@@ -135,7 +159,8 @@ export async function syncLatestDraw(env, scheduledTime) {
   await Promise.all(updates.flatMap((update) => update.notifications).map(async (draw) => {
     try {
       const token = draw.program === "OINP" ? env.DRAW_WEBHOOK_TOKEN ?? env.OINP_WEBHOOK_TOKEN
-        : draw.program === "BCPNP" ? env.BCPNP_WEBHOOK_TOKEN : undefined;
+        : draw.program === "BCPNP" ? env.BCPNP_WEBHOOK_TOKEN
+        : draw.program === "NLPNP" ? env.NLPNP_WEBHOOK_TOKEN : undefined;
       await notifyNewDraw(env.WEBHOOK_API, draw, token);
     } catch (error) {
       console.error(
@@ -150,9 +175,9 @@ export async function syncLatestDraw(env, scheduledTime) {
   }));
 
   const failures = results.flatMap((result, index) => result.status === "rejected"
-    ? [`${["IRCC", "OINP", "BC PNP"][index]}: ${result.reason.message}`] : []);
+    ? [`${["IRCC", "OINP", "BC PNP", "NLPNP"][index]}: ${result.reason.message}`] : []);
   if (failures.length) throw new Error(failures.join("; "));
-  return { status: files.length ? "updated" : "unchanged", drawNumber, oinpAdded, bcpnpAdded, commitSha };
+  return { status: files.length ? "updated" : "unchanged", drawNumber, oinpAdded, bcpnpAdded, nlpnpAdded, commitSha };
 }
 
 export async function handleScheduledDrawSync(controller, env, _ctx) {

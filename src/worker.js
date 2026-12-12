@@ -7,6 +7,7 @@ import { getDraws, getLatestDraw } from "./controllers/draws.controller";
 import { getRegionalDraws, getRegionalDrawsDetails } from "./controllers/regional-draws.controller";
 import { getOINPDraws, getOINPDetails } from "./controllers/oinp.controller";
 import { getBCPNPDraws, getBCPNPDetails } from "./controllers/bcpnp.controller";
+import { getNLPNPDraws, getNLPNPDetails } from "./controllers/nlpnp.controller";
 import { handleScheduledDrawSync } from "./scheduler";
 
 const app = new Hono();
@@ -61,7 +62,10 @@ app.get("/api/draws/bcpnp/details", async (c) => {
   return await getBCPNPDetails(c);
 });
 
-// Export the fetch handler for Cloudflare Workers
+app.get("/api/draws/nlpnp", getNLPNPDraws);
+app.get("/api/draws/nlpnp/details", getNLPNPDetails);
+
+// Export the Worker handlers
 export default {
   fetch: app.fetch,
   scheduled: handleScheduledDrawSync,

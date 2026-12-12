@@ -64,6 +64,15 @@ const getApiInfo = (c) => {
         description:
           "Get BC PNP metadata plus available categories and streams",
       },
+      nlpnpDraws: {
+        path: "/api/draws/nlpnp",
+        description: "Get NLPNP invitation rounds with an optional year filter",
+        parameters: ["year (optional)"],
+      },
+      nlpnpDetails: {
+        path: "/api/draws/nlpnp/details",
+        description: "Get NLPNP source metadata and available years",
+      },
     },
   });
 };

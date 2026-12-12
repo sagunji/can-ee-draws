@@ -14,6 +14,7 @@
     "deploy:production": "wrangler deploy --env production",
     "test": "node --test",
     "backfill:bcpnp": "node ./scripts/bcpnp-backfill.js",
+    "backfill:nlpnp": "node ./scripts/nlpnp-backfill.js",
     "extract": "node ./scripts/extractor.js"
   },
   "keywords": [],
