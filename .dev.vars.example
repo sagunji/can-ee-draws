@@ -1,6 +1,3 @@
 GITHUB_TOKEN=replace-with-fine-grained-token
 WEBHOOK_API=https://your-webhook-api.com/events
 DRAW_WEBHOOK_TOKEN=
-BCPNP_WEBHOOK_TOKEN=
-NLPNP_WEBHOOK_TOKEN=
-AAIP_WEBHOOK_TOKEN=

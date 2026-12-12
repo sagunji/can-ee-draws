@@ -94,7 +94,7 @@ async function prepareBritishColumbiaUpdate(env, baseCommitSha) {
   return {
     bcpnpAdded: update.newDraws.length,
     files: update.changed ? [jsonFile(BCPNP_PATH, update.data)] : [],
-    notifications: env.BCPNP_WEBHOOK_TOKEN ? update.newDraws
+    notifications: env.DRAW_WEBHOOK_TOKEN ? update.newDraws
       .filter((draw) => draw.invitations !== null)
       .map((draw) => ({
         program: "BCPNP",
@@ -118,7 +118,7 @@ async function prepareNewfoundlandAndLabradorUpdate(env, baseCommitSha) {
   return {
     nlpnpAdded: update.newDraws.length,
     files: update.changed ? [jsonFile(NLPNP_PATH, update.data)] : [],
-    notifications: env.NLPNP_WEBHOOK_TOKEN ? update.newDraws.map((draw) => ({
+    notifications: env.DRAW_WEBHOOK_TOKEN ? update.newDraws.map((draw) => ({
       program: "NLPNP",
       eventId: draw.id,
       category: "Provincial Nominee Program",
@@ -138,7 +138,7 @@ async function prepareAlbertaUpdate(env, baseCommitSha) {
   return {
     aaipAdded: update.newDraws.length,
     files: update.changed ? [jsonFile(AAIP_PATH, update.data)] : [],
-    notifications: env.AAIP_WEBHOOK_TOKEN ? update.newDraws
+    notifications: env.DRAW_WEBHOOK_TOKEN ? update.newDraws
       .filter((draw) => draw.invitations !== null)
       .map((draw) => ({
         program: "AAIP",
@@ -187,10 +187,10 @@ export async function syncLatestDraw(env, scheduledTime) {
 
   await Promise.all(updates.flatMap((update) => update.notifications).map(async (draw) => {
     try {
-      const token = draw.program === "OINP" ? env.DRAW_WEBHOOK_TOKEN ?? env.OINP_WEBHOOK_TOKEN
-        : draw.program === "BCPNP" ? env.BCPNP_WEBHOOK_TOKEN
-        : draw.program === "NLPNP" ? env.NLPNP_WEBHOOK_TOKEN
-        : draw.program === "AAIP" ? env.AAIP_WEBHOOK_TOKEN : undefined;
+      const provincial = draw.program && draw.program !== "IRCC";
+      const token = provincial
+        ? env.DRAW_WEBHOOK_TOKEN ?? (draw.program === "OINP" ? env.OINP_WEBHOOK_TOKEN : undefined)
+        : undefined;
       await notifyNewDraw(env.WEBHOOK_API, draw, token);
     } catch (error) {
       console.error(

@@ -120,15 +120,15 @@ The Worker checks IRCC every five minutes during the weekday polling window. Whe
 
 AAIP checks the official [Alberta draw table](https://www.alberta.ca/aaip-processing-information) on the hour and half-hour during the weekday polling window. Publish the seeded `data/aaip.json` before deploying the watcher. Run `pnpm backfill:aaip [saved-draw-page.html]` to refresh locally without sending notifications. To rebuild the 2025 archive, extract the [official PDF](https://www.alberta.ca/system/files/im-aaip-draw-history-summary.pdf) using `pdftotext -layout` and pass the resulting text file as the second argument.
 
-Use `GET /api/draws/aaip` with optional `year` and `stream_key` filters, and `GET /api/draws/aaip/details` for metadata and available years and stream keys. The `X-AAIP-Data-Source` header indicates the snapshot source. Set `AAIP_WEBHOOK_TOKEN` if the receiving webhook supports AAIP events. Threshold-only counts are available in the API and omitted from numeric-count notifications.
+Use `GET /api/draws/aaip` with optional `year` and `stream_key` filters, and `GET /api/draws/aaip/details` for metadata and available years and stream keys. The `X-AAIP-Data-Source` header indicates the snapshot source. Threshold-only counts are available in the API and omitted from numeric-count notifications.
 
 NLPNP polls the official [Newfoundland and Labrador invitation results](https://www.gov.nl.ca/immigration/invitations-to-apply-updates/) on the hour and half-hour during the weekday polling window. Publish the seeded `data/nlpnp.json` to the scheduler's GitHub branch before deploying. Run `pnpm backfill:nlpnp [saved-invitations-page.html]` to refresh the snapshot locally without sending notifications.
 
-Use `GET /api/draws/nlpnp?year=2026` for draws and `GET /api/draws/nlpnp/details` for metadata and available years. The `X-NLPNP-Data-Source` header indicates whether the result came from GitHub or the bundled snapshot. The source reports NLPNP counts at program level. Set `NLPNP_WEBHOOK_TOKEN` if the receiving webhook supports NLPNP events.
+Use `GET /api/draws/nlpnp?year=2026` for draws and `GET /api/draws/nlpnp/details` for metadata and available years. The `X-NLPNP-Data-Source` header indicates whether the result came from GitHub or the bundled snapshot. The source reports NLPNP counts at program level.
 
 BC PNP sync runs on the hour and half-hour alongside OINP. It reads the [WelcomeBC invitations page](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/invitations-to-apply) and updates `data/bcpnp.json`. Use `GET /api/draws/bcpnp` with optional `year`, `category_key`, and `stream_key` filters. The `/api/draws/bcpnp/details` endpoint lists available categories and streams. Both routes report the snapshot source in `X-BCPNP-Data-Source`.
 
-Run `pnpm backfill:bcpnp [saved-welcomebc-page.html]` to refresh live results locally. The 2025 archive is already included in the snapshot. Set `BCPNP_WEBHOOK_TOKEN` if the webhook receiver supports BC PNP events. Counts reported only as thresholds are preserved in the API and skipped by the numeric-count webhook.
+Run `pnpm backfill:bcpnp [saved-welcomebc-page.html]` to refresh live results locally. The 2025 archive is already included in the snapshot. Counts reported only as thresholds are preserved in the API and skipped by the numeric-count webhook.
 
 The same cron checks [Ontario's OINP invitations page](https://www.ontario.ca/page/invitations-apply-oinp) on the hour and half-hour during the Toronto polling window. It syncs invitation tables from 2026 onward into `data/oinp.json`. New rows use the shared draw webhook format. Immime combines the program, stream, invitation count, and optional score into a push notification. The local backfill command, `node scripts/oinp-backfill.js [saved-ontario-page.html]`, writes the JSON directly and sends no notifications.
 
@@ -157,7 +157,7 @@ pnpm wrangler secret put WEBHOOK_API
 pnpm wrangler secret put WEBHOOK_API --env production
 ```
 
-OINP notifications use `DRAW_WEBHOOK_TOKEN` on the active Worker. Set it to the same bearer secret configured on the Immime API. The Worker also supports the older `OINP_WEBHOOK_TOKEN` setting and leaves federal webhook requests unchanged.
+OINP, BC PNP, NLPNP, and AAIP use the shared `DRAW_WEBHOOK_TOKEN` bearer secret. The receiving API must support the relevant program. OINP also supports the legacy `OINP_WEBHOOK_TOKEN` setting.
 
 For local scheduled-handler testing, copy `.dev.vars.example` to `.dev.vars`, run `pnpm dev`, and invoke the local scheduled endpoint shown by Wrangler.
 
