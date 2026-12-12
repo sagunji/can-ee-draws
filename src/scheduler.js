@@ -1,7 +1,7 @@
 import { fetchLatestIrccDraw, prepareDrawUpdates } from "./draws-sync.js";
 import { commitFiles, getBranchHead, getJsonFile } from "./github.js";
 import { notifyNewDraw } from "./notify.js";
-import { fetchOinpDraws, OINP_PATH, OINP_URL, prepareOinpUpdate } from "./oinp-sync.js";
+import { fetchOinpDraws, OINP_PATH, prepareOinpUpdate } from "./oinp-sync.js";
 
 const DRAWS_PATH = "data/ee-draws.json";
 const DISTRIBUTION_PATH = "data/distribution.json";
@@ -70,12 +70,14 @@ async function prepareOntarioUpdate(env, baseCommitSha) {
     oinpAdded: update.newDraws.length,
     files: update.changed ? [jsonFile(OINP_PATH, update.data)] : [],
     notifications: update.newDraws.map((draw) => ({
-      ...draw,
       program: "OINP",
-      category: `OINP — ${draw.stream_name}`,
+      eventId: draw.id,
+      category: draw.stream_name,
       date: draw.date_issued,
       invitationsIssued: draw.invitations,
-      source_url: OINP_URL,
+      score: draw.score_min === null
+        ? null
+        : { label: "Minimum OINP score", minimum: draw.score_min },
     })),
   };
 }
@@ -102,13 +104,14 @@ export async function syncLatestDraw(env, scheduledTime) {
 
   await Promise.all(updates.flatMap((update) => update.notifications).map(async (draw) => {
     try {
-      await notifyNewDraw(env.WEBHOOK_API, draw, draw.program === "OINP" ? env.OINP_WEBHOOK_TOKEN : undefined);
+      const token = draw.program === "OINP" ? env.DRAW_WEBHOOK_TOKEN ?? env.OINP_WEBHOOK_TOKEN : undefined;
+      await notifyNewDraw(env.WEBHOOK_API, draw, token);
     } catch (error) {
       console.error(
         JSON.stringify({
           message: "Draw committed, but webhook notification failed",
           program: draw.program ?? "IRCC",
-          drawId: draw.id ?? drawNumber,
+          drawId: draw.eventId ?? drawNumber,
           error: error instanceof Error ? error.message : String(error),
         }),
       );

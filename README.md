@@ -118,7 +118,7 @@ The Worker checks IRCC every five minutes during the weekday polling window. Whe
 
 ### Cloudflare scheduler setup
 
-The same cron checks [Ontario's OINP invitations page](https://www.ontario.ca/page/invitations-apply-oinp) on the hour and half-hour during the Toronto polling window. It syncs invitation tables from 2026 onward into `data/oinp.json`. New rows use the existing webhook with `program: "OINP"` and an OINP-prefixed `category`. The local backfill command, `node scripts/oinp-backfill.js [saved-ontario-page.html]`, writes the JSON directly and sends no notifications. Include the backfill when publishing the scheduler so the first run starts with the reviewed data.
+The same cron checks [Ontario's OINP invitations page](https://www.ontario.ca/page/invitations-apply-oinp) on the hour and half-hour during the Toronto polling window. It syncs invitation tables from 2026 onward into `data/oinp.json`. New rows use the shared draw webhook format. Immime combines the program, stream, invitation count, and optional score into a push notification. The local backfill command, `node scripts/oinp-backfill.js [saved-ontario-page.html]`, writes the JSON directly and sends no notifications.
 
 The OINP API reads the configured public GitHub branch at request time. GitHub may cache the file for up to five minutes. Check `X-OINP-Data-Source` on either OINP endpoint. A value of `github` indicates a runtime snapshot, while `bundle` indicates the build-time fallback.
 
@@ -145,7 +145,7 @@ pnpm wrangler secret put WEBHOOK_API
 pnpm wrangler secret put WEBHOOK_API --env production
 ```
 
-OINP notifications also require `OINP_WEBHOOK_TOKEN` on the active Worker. Set it to the same bearer secret configured on the Immime API. The Worker uses this credential only for OINP notifications.
+OINP notifications use `DRAW_WEBHOOK_TOKEN` on the active Worker. Set it to the same bearer secret configured on the Immime API. The Worker also supports the older `OINP_WEBHOOK_TOKEN` setting and leaves federal webhook requests unchanged.
 
 For local scheduled-handler testing, copy `.dev.vars.example` to `.dev.vars`, run `pnpm dev`, and invoke the local scheduled endpoint shown by Wrangler.
 

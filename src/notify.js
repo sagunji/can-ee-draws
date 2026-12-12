@@ -6,8 +6,8 @@ export async function notifyNewDraw(webhookUrl, newDraw, bearerToken) {
     return;
   }
 
-  if (newDraw.program === "OINP" && !bearerToken) {
-    throw new Error("OINP webhook credential is not configured");
+  if (newDraw.program && newDraw.program !== "IRCC" && !bearerToken) {
+    throw new Error(`${newDraw.program} webhook credential is not configured`);
   }
 
   const response = await fetch(webhookUrl, {
