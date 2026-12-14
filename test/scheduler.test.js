@@ -22,16 +22,23 @@ test("skips weekends and after-hours events before starting the sync", async () 
   }
 });
 
-test("commits a successful IRCC update when provincial feeds fail", async (t) => {
+test("commits and notifies a draw fetched via Browser Run after an IRCC 520", async (t) => {
   const files = [];
   let branchUpdated = false;
+  let directRequests = 0;
+  let browserRequests = 0;
+  const notifications = [];
   t.mock.method(globalThis, "fetch", async (input, init) => {
     const url = new URL(input);
     if (url.hostname === "www.canada.ca") {
-      return Response.json({ rounds: [{
-        drawNumber: "459", drawDate: "2026-12-14", drawName: "General",
-        drawSize: "100", drawCRS: "450",
-      }] });
+      directRequests++;
+      return new Response(null, { status: 520 });
+    }
+    if (url.hostname === "notifications.example") {
+      assert.equal(branchUpdated, true);
+      assert.equal(init.method, "POST");
+      notifications.push(JSON.parse(init.body));
+      return new Response(null, { status: 204 });
     }
     if (url.hostname === "www.ontario.ca") {
       assert.equal(init.headers.Accept, "text/html");
@@ -59,10 +66,30 @@ test("commits a successful IRCC update when provincial feeds fail", async (t) =>
   const result = await syncLatestDraw({
     GITHUB_OWNER: "test", GITHUB_REPO: "draws", GITHUB_BRANCH: "main",
     GITHUB_TOKEN: "test-token",
+    WEBHOOK_API: "https://notifications.example/api/notify",
+    IRCC_BROWSER: {
+      async quickAction(action, options) {
+        browserRequests++;
+        assert.equal(action, "scrape");
+        assert.equal(options.url, "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json");
+        assert.deepEqual(options.elements, [{ selector: "pre" }]);
+        const text = JSON.stringify({ rounds: [{
+          drawNumber: "459", drawDate: "2026-12-14", drawName: "General",
+          drawSize: "100", drawCRS: "450",
+        }] });
+        return Response.json({ success: true, result: [{ results: [{ text }] }] });
+      },
+    },
   });
   assert.equal(result.status, "partial");
   assert.equal(result.drawNumber, 459);
   assert.ok(result.failures.some(({ source, error }) => source === "OINP" && error.includes("403")));
   assert.deepEqual(files, ["data/ee-draws.json", "data/distribution.json"]);
   assert.equal(branchUpdated, true);
+  assert.equal(directRequests, 1);
+  assert.equal(browserRequests, 1);
+  assert.deepEqual(notifications, [{
+    drawNumber: 459, date: "2026-12-14", invitationsIssued: 100,
+    minimumCRS: 450, category: "General", year: "2026",
+  }]);
 });

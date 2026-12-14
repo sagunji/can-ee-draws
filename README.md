@@ -88,7 +88,7 @@ For detailed API documentation, visit: [https://can-ee-draws.workers.dev/api/doc
 
 ## 🔧 Data Extraction
 
-The Worker checks IRCC every 30 minutes during the weekday polling window. When a new draw appears, it updates both data files in one GitHub commit and then sends the optional webhook notification. GitHub stores the draw history.
+The Worker checks IRCC every 30 minutes during the weekday polling window. If the direct request returns HTTP 520, the Worker uses Cloudflare Browser Run to read the same official JSON. When a new draw appears, it updates both data files in one GitHub commit and then sends the optional webhook notification. GitHub stores the draw history.
 
 ### Running the Extractor
 

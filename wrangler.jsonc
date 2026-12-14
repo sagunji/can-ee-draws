@@ -15,6 +15,9 @@
   "secrets": {
     "required": ["GITHUB_TOKEN"]
   },
+  "browser": {
+    "binding": "IRCC_BROWSER"
+  },
   "triggers": {
     "crons": ["0,30 13-20 * * MON-FRI"]
   },
@@ -31,6 +34,9 @@
       },
       "secrets": {
         "required": ["GITHUB_TOKEN"]
+      },
+      "browser": {
+        "binding": "IRCC_BROWSER"
       },
       "triggers": {
         "crons": ["0,30 13-20 * * MON-FRI"]

@@ -83,10 +83,39 @@ export function mapDrawDistribution(irccDraw) {
   };
 }
 
-export async function fetchLatestIrccDraw(
+function latestIrccDraw(data) {
+  if (!Array.isArray(data?.rounds) || data.rounds.length === 0) {
+    throw new Error("IRCC returned no Express Entry draws");
+  }
+  return data.rounds[0];
+}
+
+async function fetchIrccWithBrowser(browser) {
+  const response = await browser.quickAction("scrape", {
+    url: IRCC_DRAWS_URL,
+    elements: [{ selector: "pre" }],
+    gotoOptions: { waitUntil: "domcontentloaded", timeout: 12_000 },
+    userAgent: "can-ee-draws/2.0 (+https://github.com/sagunji/can-ee-draws/issues)",
+  });
+  if (!response.ok) {
+    await response.body?.cancel();
+    throw new Error(`IRCC direct fetch returned HTTP 520; Browser Run returned HTTP ${response.status}`);
+  }
+  const result = await response.json();
+  const json = result.result?.[0]?.results?.[0]?.text;
+  if (result.success !== true || typeof json !== "string" || !json.trim()) {
+    throw new Error("IRCC direct fetch returned HTTP 520; Browser Run found no JSON");
+  }
+  const draw = latestIrccDraw(JSON.parse(json));
+  console.info(JSON.stringify({ message: "IRCC Browser Run fallback succeeded", drawNumber: draw.drawNumber }));
+  return draw;
+}
+
+export async function fetchLatestIrccDraw({
   fetchImpl = fetch,
   wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms)),
-) {
+  browser,
+} = {}) {
   const request = () => fetchImpl(IRCC_DRAWS_URL, {
     headers: { Accept: "application/json" },
     signal: AbortSignal.timeout(20_000),
@@ -94,6 +123,7 @@ export async function fetchLatestIrccDraw(
 
   let response = await request();
   for (const delay of [1_000, 2_000]) {
+    if (response.status === 520 && browser) break;
     if (response.status < 500 || response.status >= 600) break;
     await response.body?.cancel();
     await wait(delay + Math.floor(Math.random() * delay));
@@ -102,15 +132,11 @@ export async function fetchLatestIrccDraw(
 
   if (!response.ok) {
     await response.body?.cancel();
+    if (response.status === 520 && browser) return fetchIrccWithBrowser(browser);
     throw new Error(`IRCC request failed with HTTP ${response.status}`);
   }
 
-  const data = await response.json();
-  if (!Array.isArray(data.rounds) || data.rounds.length === 0) {
-    throw new Error("IRCC returned no Express Entry draws");
-  }
-
-  return data.rounds[0];
+  return latestIrccDraw(await response.json());
 }
 
 export function prepareDrawUpdates(irccDraw, existingDraws, existingDistributions) {

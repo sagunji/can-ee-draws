@@ -25,10 +25,10 @@ test("retries IRCC 5xx responses twice with increasing jittered delays", async (
     Response.json({ rounds: [irccDraw] }),
   ];
   const delays = [];
-  const result = await fetchLatestIrccDraw(
-    async () => responses.shift(),
-    async (delay) => { delays.push(delay); },
-  );
+  const result = await fetchLatestIrccDraw({
+    fetchImpl: async () => responses.shift(),
+    wait: async (delay) => { delays.push(delay); },
+  });
   assert.deepEqual(result, irccDraw);
   assert.equal(delays.length, 2);
   assert.ok(delays[0] >= 1_000 && delays[0] < 2_000);
@@ -37,11 +37,22 @@ test("retries IRCC 5xx responses twice with increasing jittered delays", async (
 
 test("does not retry an IRCC 403", async () => {
   let requests = 0;
-  await assert.rejects(fetchLatestIrccDraw(async () => {
-    requests++;
-    return new Response(null, { status: 403 });
+  await assert.rejects(fetchLatestIrccDraw({
+    fetchImpl: async () => {
+      requests++;
+      return new Response(null, { status: 403 });
+    },
+    browser: { quickAction: () => assert.fail("403 must not use Browser Run") },
   }), /HTTP 403/);
   assert.equal(requests, 1);
+});
+
+test("does not use Browser Run when ordinary IRCC fetch works", async () => {
+  const result = await fetchLatestIrccDraw({
+    fetchImpl: async () => Response.json({ rounds: [irccDraw] }),
+    browser: { quickAction: () => assert.fail("HTTP 200 must not use Browser Run") },
+  });
+  assert.deepEqual(result, irccDraw);
 });
 
 test("normalizes the latest IRCC draw", () => {

@@ -37,7 +37,7 @@ function validateEnvironment(env) {
 
 async function prepareFederalUpdate(env, baseCommitSha) {
   const [irccDraw, existingDraws, existingDistributions] = await Promise.all([
-    fetchLatestIrccDraw(),
+    fetchLatestIrccDraw({ browser: env.IRCC_BROWSER }),
     getJsonFile(env, DRAWS_PATH, baseCommitSha),
     getJsonFile(env, DISTRIBUTION_PATH, baseCommitSha),
   ]);
