@@ -132,7 +132,13 @@ export function parseOinpDraws(html) {
 }
 
 export async function fetchOinpDraws() {
-  const response = await fetch(OINP_URL, { signal: AbortSignal.timeout(20_000) });
+  const response = await fetch(OINP_URL, {
+    headers: {
+      Accept: "text/html",
+      "User-Agent": "can-ee-draws/2.0 (+https://github.com/sagunji/can-ee-draws/issues)",
+    },
+    signal: AbortSignal.timeout(20_000),
+  });
   if (!response.ok) throw new Error(`Ontario returned HTTP ${response.status}`);
   return parseOinpDraws(await response.text());
 }

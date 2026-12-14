@@ -3,6 +3,7 @@ import test from "node:test";
 
 import {
   convertDrawFormat,
+  fetchLatestIrccDraw,
   mapCategory,
   prepareDrawUpdates,
 } from "../src/draws-sync.js";
@@ -16,6 +17,32 @@ const irccDraw = {
   dd1: "800",
   dd18: "250,000",
 };
+
+test("retries IRCC 5xx responses twice with increasing jittered delays", async () => {
+  const responses = [
+    new Response(null, { status: 520 }),
+    new Response(null, { status: 503 }),
+    Response.json({ rounds: [irccDraw] }),
+  ];
+  const delays = [];
+  const result = await fetchLatestIrccDraw(
+    async () => responses.shift(),
+    async (delay) => { delays.push(delay); },
+  );
+  assert.deepEqual(result, irccDraw);
+  assert.equal(delays.length, 2);
+  assert.ok(delays[0] >= 1_000 && delays[0] < 2_000);
+  assert.ok(delays[1] >= 2_000 && delays[1] < 4_000);
+});
+
+test("does not retry an IRCC 403", async () => {
+  let requests = 0;
+  await assert.rejects(fetchLatestIrccDraw(async () => {
+    requests++;
+    return new Response(null, { status: 403 });
+  }), /HTTP 403/);
+  assert.equal(requests, 1);
+});
 
 test("normalizes the latest IRCC draw", () => {
   assert.equal(mapCategory(irccDraw.drawName), "French");

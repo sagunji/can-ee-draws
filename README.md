@@ -88,7 +88,7 @@ For detailed API documentation, visit: [https://can-ee-draws.workers.dev/api/doc
 
 ## 🔧 Data Extraction
 
-The Worker checks IRCC every five minutes during the weekday polling window. When a new draw appears, it updates both data files in one GitHub commit and then sends the optional webhook notification. GitHub stores the draw history.
+The Worker checks IRCC every 30 minutes during the weekday polling window. When a new draw appears, it updates both data files in one GitHub commit and then sends the optional webhook notification. GitHub stores the draw history.
 
 ### Running the Extractor
 
@@ -134,7 +134,7 @@ The same cron checks [Ontario's OINP invitations page](https://www.ontario.ca/pa
 
 The OINP API reads the configured public GitHub branch at request time. GitHub may cache the file for up to five minutes. Check `X-OINP-Data-Source` on either OINP endpoint. A value of `github` indicates a runtime snapshot, while `bundle` indicates the build-time fallback.
 
-Polling runs Monday through Friday from 9:00 a.m. through 3:55 p.m. Toronto time. The UTC trigger covers both daylight saving offsets, and the Worker skips any invocation outside the local polling window before contacting IRCC or GitHub.
+Polling runs Monday through Friday on the hour and half-hour from 9:00 a.m. through 3:30 p.m. Toronto time. The UTC trigger covers both daylight saving offsets, and the Worker skips any invocation outside the local polling window before contacting IRCC or GitHub. Source failures are logged as warnings while successful sources can still publish updates.
 
 Create a fine-grained GitHub token with **Contents: Read and write** access to this repository, then store it as a Worker secret:
 
@@ -171,7 +171,7 @@ For local scheduled-handler testing, copy `.dev.vars.example` to `.dev.vars`, ru
    - Ensures code quality before merging
 
 2. **Draw synchronization**
-   - The Worker polls every five minutes during Toronto weekday business hours
+   - The Worker polls every 30 minutes during Toronto weekday business hours
    - The Worker validates IRCC data before modifying repository data
    - Both JSON files are committed atomically to avoid partial updates
    - Cloudflare Workers Logs record structured success and failure events

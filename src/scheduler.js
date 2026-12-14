@@ -154,19 +154,17 @@ async function prepareAlbertaUpdate(env, baseCommitSha) {
   };
 }
 
-export async function syncLatestDraw(env, scheduledTime) {
+export async function syncLatestDraw(env) {
   validateEnvironment(env);
   const baseCommitSha = await getBranchHead(env);
-  const pollProvincial = scheduledTime !== undefined && new Date(scheduledTime).getUTCMinutes() % 30 === 0;
-  const results = await Promise.allSettled([
-    prepareFederalUpdate(env, baseCommitSha),
-    ...(pollProvincial ? [
-      prepareOntarioUpdate(env, baseCommitSha),
-      prepareBritishColumbiaUpdate(env, baseCommitSha),
-      prepareNewfoundlandAndLabradorUpdate(env, baseCommitSha),
-      prepareAlbertaUpdate(env, baseCommitSha),
-    ] : []),
-  ]);
+  const jobs = [
+    ["IRCC", prepareFederalUpdate(env, baseCommitSha)],
+    ["OINP", prepareOntarioUpdate(env, baseCommitSha)],
+    ["BC PNP", prepareBritishColumbiaUpdate(env, baseCommitSha)],
+    ["NLPNP", prepareNewfoundlandAndLabradorUpdate(env, baseCommitSha)],
+    ["AAIP", prepareAlbertaUpdate(env, baseCommitSha)],
+  ];
+  const results = await Promise.allSettled(jobs.map(([, job]) => job));
   const updates = results.flatMap((result) => result.status === "fulfilled" ? [result.value] : []);
   const files = updates.flatMap((update) => update.files);
   const drawNumber = updates.find((update) => update.drawNumber !== undefined)?.drawNumber;
@@ -205,9 +203,11 @@ export async function syncLatestDraw(env, scheduledTime) {
   }));
 
   const failures = results.flatMap((result, index) => result.status === "rejected"
-    ? [`${["IRCC", "OINP", "BC PNP", "NLPNP", "AAIP"][index]}: ${result.reason.message}`] : []);
-  if (failures.length) throw new Error(failures.join("; "));
-  return { status: files.length ? "updated" : "unchanged", drawNumber, oinpAdded, bcpnpAdded, nlpnpAdded, aaipAdded, commitSha };
+    ? [{ source: jobs[index][0], error: String(result.reason) }] : []);
+  const status = failures.length
+    ? (updates.length ? "partial" : "skipped")
+    : (files.length ? "updated" : "unchanged");
+  return { status, failures, drawNumber, oinpAdded, bcpnpAdded, nlpnpAdded, aaipAdded, commitSha };
 }
 
 export async function handleScheduledDrawSync(controller, env, _ctx) {
@@ -223,8 +223,9 @@ export async function handleScheduledDrawSync(controller, env, _ctx) {
   console.log(JSON.stringify({ message: "Draw sync started", ...metadata }));
 
   try {
-    const result = await syncLatestDraw(env, controller.scheduledTime);
-    console.log(
+    const result = await syncLatestDraw(env);
+    const log = result.failures.length ? console.warn : console.log;
+    log(
       JSON.stringify({
         message: "Draw sync completed",
         ...metadata,

@@ -83,13 +83,25 @@ export function mapDrawDistribution(irccDraw) {
   };
 }
 
-export async function fetchLatestIrccDraw(fetchImpl = fetch) {
-  const response = await fetchImpl(IRCC_DRAWS_URL, {
+export async function fetchLatestIrccDraw(
+  fetchImpl = fetch,
+  wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms)),
+) {
+  const request = () => fetchImpl(IRCC_DRAWS_URL, {
     headers: { Accept: "application/json" },
     signal: AbortSignal.timeout(20_000),
   });
 
+  let response = await request();
+  for (const delay of [1_000, 2_000]) {
+    if (response.status < 500 || response.status >= 600) break;
+    await response.body?.cancel();
+    await wait(delay + Math.floor(Math.random() * delay));
+    response = await request();
+  }
+
   if (!response.ok) {
+    await response.body?.cancel();
     throw new Error(`IRCC request failed with HTTP ${response.status}`);
   }
 

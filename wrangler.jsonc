@@ -16,7 +16,7 @@
     "required": ["GITHUB_TOKEN"]
   },
   "triggers": {
-    "crons": ["*/5 13-20 * * MON-FRI"]
+    "crons": ["0,30 13-20 * * MON-FRI"]
   },
   "observability": {
     "enabled": true
@@ -33,7 +33,7 @@
         "required": ["GITHUB_TOKEN"]
       },
       "triggers": {
-        "crons": ["*/5 13-20 * * MON-FRI"]
+        "crons": ["0,30 13-20 * * MON-FRI"]
       },
       "observability": {
         "enabled": true
