@@ -8,9 +8,16 @@
       "Invitation counts cover NLPNP only. The source publishes combined batches with a separate Atlantic Immigration Program count.",
       "The source does not report minimum scores or individual NLPNP streams."
     ],
-    "generated_at": "2026-12-12T21:19:07.062Z"
+    "generated_at": "2026-12-15T19:30:52.250Z"
   },
   "draws": [
+    {
+      "id": "nlpnp-2026-12-15",
+      "date_issued": "2026-12-15",
+      "year": 2026,
+      "invitations": 12,
+      "minimum_score": null
+    },
     {
       "id": "nlpnp-2026-12-07",
       "date_issued": "2026-12-07",
