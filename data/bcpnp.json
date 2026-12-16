@@ -5,7 +5,7 @@
     "program": "BCPNP",
     "source_url": "https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/invitations-to-apply",
     "archives_url": "https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/archives#Invitations_to_apply",
-    "generated_at": "2026-12-12T21:00:21.292Z",
+    "generated_at": "2026-12-16T15:00:51.091Z",
     "notes": [
       "One record represents one invitation cohort.",
       "Live data is normalized from the official WelcomeBC invitations page; 2025 history is backfilled from official archive PDFs.",
@@ -29,6 +29,21 @@
     "skills_temporary_rural_remote_health_support_initiative": "Temporary Rural/Remote Health Support Initiative"
   },
   "draws": [
+    {
+      "id": "bcpnp-2026-12-15-entrepreneur_base-124_6",
+      "category_key": "entrepreneur_immigration",
+      "category_name": "Entrepreneur Immigration",
+      "stream_key": "entrepreneur_base",
+      "stream_name": "Base",
+      "date_issued": "2026-12-15",
+      "year": 2026,
+      "selection_factors": null,
+      "minimum_score": 124,
+      "minimum_score_rule": "minimum",
+      "invitations": 6,
+      "invitations_less_than": null,
+      "invitations_display": "6"
+    },
     {
       "id": "bcpnp-2026-12-10-skills_innovate_high_economic_impact-minimum_wage_of_47_hour_and_92_000_year_and_noc_0_1_2_or_3",
       "category_key": "skills_immigration",
