@@ -1,6 +1,14 @@
 {
   "draws": [
     {
+      "drawNumber": 461,
+      "date": "2026-12-17",
+      "invitationsIssued": 500,
+      "minimumCRS": 518,
+      "category": "Researchers with Canadian Work Experience, 2026-Version 2",
+      "year": "2026"
+    },
+    {
       "drawNumber": 460,
       "date": "2026-12-16",
       "invitationsIssued": 3000,
