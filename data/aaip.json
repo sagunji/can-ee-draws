@@ -9,9 +9,39 @@
       "Minimum scores use the Alberta Worker Expression of Interest points scale.",
       "When only an invitation threshold is reported, invitations is null and invitations_less_than contains the published upper bound."
     ],
-    "generated_at": "2026-12-12T21:33:46.775Z"
+    "generated_at": "2026-12-17T18:30:50.756Z"
   },
   "draws": [
+    {
+      "id": "aaip-2026-12-17-alberta_express_entry_stream_priority_sectors_general",
+      "date_issued": "2026-12-17",
+      "year": 2026,
+      "stream_key": "alberta_express_entry_stream_priority_sectors_general",
+      "stream_name": "Alberta Express Entry Stream – Priority Sectors (General)",
+      "minimum_score": 58,
+      "invitations": 326,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-12-16-rural_renewal_stream",
+      "date_issued": "2026-12-16",
+      "year": 2026,
+      "stream_key": "rural_renewal_stream",
+      "stream_name": "Rural Renewal Stream",
+      "minimum_score": 52,
+      "invitations": 68,
+      "invitations_less_than": null
+    },
+    {
+      "id": "aaip-2026-12-15-alberta_opportunity_stream",
+      "date_issued": "2026-12-15",
+      "year": 2026,
+      "stream_key": "alberta_opportunity_stream",
+      "stream_name": "Alberta Opportunity Stream",
+      "minimum_score": 55,
+      "invitations": 284,
+      "invitations_less_than": null
+    },
     {
       "id": "aaip-2026-12-01-alberta_opportunity_stream",
       "date_issued": "2026-12-01",
