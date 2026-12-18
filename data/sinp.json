@@ -1,0 +1,771 @@
+{
+  "meta": {
+    "name": "Saskatchewan Immigrant Nominee Program",
+    "program": "SINP",
+    "source_url": "https://www.saskatchewan.ca/residents/moving-to-saskatchewan/live-in-saskatchewan/by-immigrating/saskatchewan-immigrant-nominee-program/browse-sinp-programs/applicants-international-skilled-workers/international-skilled-worker-eoi-system",
+    "pdf_url": "https://publications.saskatchewan.ca/api/v1/products/102708/formats/113850/download",
+    "notes": [
+      "One record represents one International Skilled Worker EOI category selection.",
+      "Selection numbers distinguish multiple same-day selections in the same category."
+    ],
+    "generated_at": "2026-12-18T00:31:13.198Z"
+  },
+  "streams": {
+    "occupations_in_demand": "Occupations In-Demand",
+    "express_entry": "Express Entry",
+    "express_entry_and_occupations_in_demand": "Express Entry & Occupations In-Demand",
+    "special_measure": "Special Measure"
+  },
+  "draws": [
+    {
+      "id": "sinp-2024-09-12-express_entry-1",
+      "date_issued": "2024-09-12",
+      "year": 2024,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 88,
+      "invitations": 57
+    },
+    {
+      "id": "sinp-2024-09-12-occupations_in_demand-1",
+      "date_issued": "2024-09-12",
+      "year": 2024,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 88,
+      "invitations": 32
+    },
+    {
+      "id": "sinp-2024-06-13-express_entry-1",
+      "date_issued": "2024-06-13",
+      "year": 2024,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 88,
+      "invitations": 88
+    },
+    {
+      "id": "sinp-2024-06-13-occupations_in_demand-1",
+      "date_issued": "2024-06-13",
+      "year": 2024,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 88,
+      "invitations": 32
+    },
+    {
+      "id": "sinp-2024-03-07-express_entry-1",
+      "date_issued": "2024-03-07",
+      "year": 2024,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 89,
+      "invitations": 21
+    },
+    {
+      "id": "sinp-2024-03-07-occupations_in_demand-1",
+      "date_issued": "2024-03-07",
+      "year": 2024,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 89,
+      "invitations": 14
+    },
+    {
+      "id": "sinp-2023-12-27-express_entry-1",
+      "date_issued": "2023-12-27",
+      "year": 2023,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 69,
+      "invitations": 15
+    },
+    {
+      "id": "sinp-2023-12-27-occupations_in_demand-1",
+      "date_issued": "2023-12-27",
+      "year": 2023,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 69,
+      "invitations": 48
+    },
+    {
+      "id": "sinp-2023-10-23-express_entry-1",
+      "date_issued": "2023-10-23",
+      "year": 2023,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 84,
+      "invitations": 59
+    },
+    {
+      "id": "sinp-2023-10-23-occupations_in_demand-1",
+      "date_issued": "2023-10-23",
+      "year": 2023,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 84,
+      "invitations": 40
+    },
+    {
+      "id": "sinp-2023-08-16-express_entry-1",
+      "date_issued": "2023-08-16",
+      "year": 2023,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 60,
+      "invitations": 23
+    },
+    {
+      "id": "sinp-2023-08-16-express_entry-2",
+      "date_issued": "2023-08-16",
+      "year": 2023,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 2,
+      "minimum_score": 60,
+      "invitations": 98
+    },
+    {
+      "id": "sinp-2023-08-16-express_entry-3",
+      "date_issued": "2023-08-16",
+      "year": 2023,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 3,
+      "minimum_score": 60,
+      "invitations": 224
+    },
+    {
+      "id": "sinp-2023-08-16-occupations_in_demand-1",
+      "date_issued": "2023-08-16",
+      "year": 2023,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 60,
+      "invitations": 12
+    },
+    {
+      "id": "sinp-2023-08-16-occupations_in_demand-2",
+      "date_issued": "2023-08-16",
+      "year": 2023,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 2,
+      "minimum_score": 60,
+      "invitations": 78
+    },
+    {
+      "id": "sinp-2023-08-16-occupations_in_demand-3",
+      "date_issued": "2023-08-16",
+      "year": 2023,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 3,
+      "minimum_score": 60,
+      "invitations": 207
+    },
+    {
+      "id": "sinp-2023-06-08-express_entry-1",
+      "date_issued": "2023-06-08",
+      "year": 2023,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 69,
+      "invitations": 268
+    },
+    {
+      "id": "sinp-2023-06-08-occupations_in_demand-1",
+      "date_issued": "2023-06-08",
+      "year": 2023,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 69,
+      "invitations": 232
+    },
+    {
+      "id": "sinp-2023-05-18-express_entry-1",
+      "date_issued": "2023-05-18",
+      "year": 2023,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 67,
+      "invitations": 784
+    },
+    {
+      "id": "sinp-2023-05-18-occupations_in_demand-1",
+      "date_issued": "2023-05-18",
+      "year": 2023,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 67,
+      "invitations": 260
+    },
+    {
+      "id": "sinp-2023-05-03-express_entry-1",
+      "date_issued": "2023-05-03",
+      "year": 2023,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 68,
+      "invitations": 739
+    },
+    {
+      "id": "sinp-2023-05-03-occupations_in_demand-1",
+      "date_issued": "2023-05-03",
+      "year": 2023,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 68,
+      "invitations": 293
+    },
+    {
+      "id": "sinp-2023-04-20-express_entry-1",
+      "date_issued": "2023-04-20",
+      "year": 2023,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 69,
+      "invitations": 623
+    },
+    {
+      "id": "sinp-2023-04-20-occupations_in_demand-1",
+      "date_issued": "2023-04-20",
+      "year": 2023,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 69,
+      "invitations": 444
+    },
+    {
+      "id": "sinp-2023-03-23-express_entry-1",
+      "date_issued": "2023-03-23",
+      "year": 2023,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 82,
+      "invitations": 184
+    },
+    {
+      "id": "sinp-2023-03-23-occupations_in_demand-1",
+      "date_issued": "2023-03-23",
+      "year": 2023,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 82,
+      "invitations": 312
+    },
+    {
+      "id": "sinp-2023-02-16-express_entry-1",
+      "date_issued": "2023-02-16",
+      "year": 2023,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 84,
+      "invitations": 242
+    },
+    {
+      "id": "sinp-2023-02-16-occupations_in_demand-1",
+      "date_issued": "2023-02-16",
+      "year": 2023,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 84,
+      "invitations": 184
+    },
+    {
+      "id": "sinp-2023-02-16-special_measure-1",
+      "date_issued": "2023-02-16",
+      "year": 2023,
+      "stream_key": "special_measure",
+      "stream_name": "Special Measure",
+      "selection_number": 1,
+      "minimum_score": 65,
+      "invitations": 1
+    },
+    {
+      "id": "sinp-2022-12-21-express_entry-1",
+      "date_issued": "2022-12-21",
+      "year": 2022,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 80,
+      "invitations": 153
+    },
+    {
+      "id": "sinp-2022-12-21-occupations_in_demand-1",
+      "date_issued": "2022-12-21",
+      "year": 2022,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 80,
+      "invitations": 315
+    },
+    {
+      "id": "sinp-2022-12-15-express_entry-1",
+      "date_issued": "2022-12-15",
+      "year": 2022,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 82,
+      "invitations": 348
+    },
+    {
+      "id": "sinp-2022-12-15-occupations_in_demand-1",
+      "date_issued": "2022-12-15",
+      "year": 2022,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 82,
+      "invitations": 285
+    },
+    {
+      "id": "sinp-2022-12-15-special_measure-1",
+      "date_issued": "2022-12-15",
+      "year": 2022,
+      "stream_key": "special_measure",
+      "stream_name": "Special Measure",
+      "selection_number": 1,
+      "minimum_score": 62,
+      "invitations": 2
+    },
+    {
+      "id": "sinp-2022-11-08-express_entry-1",
+      "date_issued": "2022-11-08",
+      "year": 2022,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 69,
+      "invitations": 10
+    },
+    {
+      "id": "sinp-2022-11-08-occupations_in_demand-1",
+      "date_issued": "2022-11-08",
+      "year": 2022,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 69,
+      "invitations": 21
+    },
+    {
+      "id": "sinp-2022-11-08-special_measure-1",
+      "date_issued": "2022-11-08",
+      "year": 2022,
+      "stream_key": "special_measure",
+      "stream_name": "Special Measure",
+      "selection_number": 1,
+      "minimum_score": 64,
+      "invitations": 4
+    },
+    {
+      "id": "sinp-2022-09-28-express_entry-1",
+      "date_issued": "2022-09-28",
+      "year": 2022,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 81,
+      "invitations": 639
+    },
+    {
+      "id": "sinp-2022-09-28-occupations_in_demand-1",
+      "date_issued": "2022-09-28",
+      "year": 2022,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 83,
+      "invitations": 507
+    },
+    {
+      "id": "sinp-2022-09-15-express_entry-1",
+      "date_issued": "2022-09-15",
+      "year": 2022,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 60,
+      "invitations": 53
+    },
+    {
+      "id": "sinp-2022-09-15-occupations_in_demand-1",
+      "date_issued": "2022-09-15",
+      "year": 2022,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 60,
+      "invitations": 273
+    },
+    {
+      "id": "sinp-2022-09-07-express_entry-1",
+      "date_issued": "2022-09-07",
+      "year": 2022,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 70,
+      "invitations": 521
+    },
+    {
+      "id": "sinp-2022-09-07-occupations_in_demand-1",
+      "date_issued": "2022-09-07",
+      "year": 2022,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 70,
+      "invitations": 422
+    },
+    {
+      "id": "sinp-2022-09-06-express_entry-1",
+      "date_issued": "2022-09-06",
+      "year": 2022,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 60,
+      "invitations": 143
+    },
+    {
+      "id": "sinp-2022-09-06-express_entry-2",
+      "date_issued": "2022-09-06",
+      "year": 2022,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 2,
+      "minimum_score": 69,
+      "invitations": 159
+    },
+    {
+      "id": "sinp-2022-09-06-occupations_in_demand-1",
+      "date_issued": "2022-09-06",
+      "year": 2022,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 60,
+      "invitations": 240
+    },
+    {
+      "id": "sinp-2022-09-06-occupations_in_demand-2",
+      "date_issued": "2022-09-06",
+      "year": 2022,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 2,
+      "minimum_score": 69,
+      "invitations": 218
+    },
+    {
+      "id": "sinp-2022-09-01-express_entry-1",
+      "date_issued": "2022-09-01",
+      "year": 2022,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 61,
+      "invitations": 312
+    },
+    {
+      "id": "sinp-2022-09-01-occupations_in_demand-1",
+      "date_issued": "2022-09-01",
+      "year": 2022,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 61,
+      "invitations": 629
+    },
+    {
+      "id": "sinp-2022-08-25-express_entry-1",
+      "date_issued": "2022-08-25",
+      "year": 2022,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 65,
+      "invitations": 295
+    },
+    {
+      "id": "sinp-2022-08-25-occupations_in_demand-1",
+      "date_issued": "2022-08-25",
+      "year": 2022,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 65,
+      "invitations": 334
+    },
+    {
+      "id": "sinp-2022-08-18-express_entry-1",
+      "date_issued": "2022-08-18",
+      "year": 2022,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 67,
+      "invitations": 416
+    },
+    {
+      "id": "sinp-2022-08-18-occupations_in_demand-1",
+      "date_issued": "2022-08-18",
+      "year": 2022,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 67,
+      "invitations": 252
+    },
+    {
+      "id": "sinp-2022-08-11-express_entry-1",
+      "date_issued": "2022-08-11",
+      "year": 2022,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 68,
+      "invitations": 433
+    },
+    {
+      "id": "sinp-2022-08-11-occupations_in_demand-1",
+      "date_issued": "2022-08-11",
+      "year": 2022,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 68,
+      "invitations": 312
+    },
+    {
+      "id": "sinp-2022-07-27-express_entry-1",
+      "date_issued": "2022-07-27",
+      "year": 2022,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 68,
+      "invitations": 279
+    },
+    {
+      "id": "sinp-2022-07-27-occupations_in_demand-1",
+      "date_issued": "2022-07-27",
+      "year": 2022,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 68,
+      "invitations": 469
+    },
+    {
+      "id": "sinp-2022-07-21-express_entry-1",
+      "date_issued": "2022-07-21",
+      "year": 2022,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 68,
+      "invitations": 797
+    },
+    {
+      "id": "sinp-2022-07-21-special_measure-1",
+      "date_issued": "2022-07-21",
+      "year": 2022,
+      "stream_key": "special_measure",
+      "stream_name": "Special Measure",
+      "selection_number": 1,
+      "minimum_score": 60,
+      "invitations": 5
+    },
+    {
+      "id": "sinp-2022-07-14-express_entry-1",
+      "date_issued": "2022-07-14",
+      "year": 2022,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 69,
+      "invitations": 430
+    },
+    {
+      "id": "sinp-2022-07-14-occupations_in_demand-1",
+      "date_issued": "2022-07-14",
+      "year": 2022,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 69,
+      "invitations": 195
+    },
+    {
+      "id": "sinp-2022-07-14-special_measure-1",
+      "date_issued": "2022-07-14",
+      "year": 2022,
+      "stream_key": "special_measure",
+      "stream_name": "Special Measure",
+      "selection_number": 1,
+      "minimum_score": 66,
+      "invitations": 2
+    },
+    {
+      "id": "sinp-2022-07-06-express_entry-1",
+      "date_issued": "2022-07-06",
+      "year": 2022,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 73,
+      "invitations": 279
+    },
+    {
+      "id": "sinp-2022-07-06-occupations_in_demand-1",
+      "date_issued": "2022-07-06",
+      "year": 2022,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 61,
+      "invitations": 5
+    },
+    {
+      "id": "sinp-2022-07-06-occupations_in_demand-2",
+      "date_issued": "2022-07-06",
+      "year": 2022,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 2,
+      "minimum_score": 73,
+      "invitations": 398
+    },
+    {
+      "id": "sinp-2022-05-05-express_entry-1",
+      "date_issued": "2022-05-05",
+      "year": 2022,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 85,
+      "invitations": 106
+    },
+    {
+      "id": "sinp-2022-05-05-occupations_in_demand-1",
+      "date_issued": "2022-05-05",
+      "year": 2022,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 85,
+      "invitations": 91
+    },
+    {
+      "id": "sinp-2022-05-05-special_measure-1",
+      "date_issued": "2022-05-05",
+      "year": 2022,
+      "stream_key": "special_measure",
+      "stream_name": "Special Measure",
+      "selection_number": 1,
+      "minimum_score": 71,
+      "invitations": 1
+    },
+    {
+      "id": "sinp-2022-03-08-express_entry-1",
+      "date_issued": "2022-03-08",
+      "year": 2022,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 87,
+      "invitations": 39
+    },
+    {
+      "id": "sinp-2022-03-08-express_entry_and_occupations_in_demand-1",
+      "date_issued": "2022-03-08",
+      "year": 2022,
+      "stream_key": "express_entry_and_occupations_in_demand",
+      "stream_name": "Express Entry & Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 61,
+      "invitations": 3
+    },
+    {
+      "id": "sinp-2022-03-08-occupations_in_demand-1",
+      "date_issued": "2022-03-08",
+      "year": 2022,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 87,
+      "invitations": 43
+    },
+    {
+      "id": "sinp-2022-03-04-express_entry-1",
+      "date_issued": "2022-03-04",
+      "year": 2022,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 61,
+      "invitations": 14
+    },
+    {
+      "id": "sinp-2022-03-04-occupations_in_demand-1",
+      "date_issued": "2022-03-04",
+      "year": 2022,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 60,
+      "invitations": 22
+    },
+    {
+      "id": "sinp-2022-01-12-express_entry-1",
+      "date_issued": "2022-01-12",
+      "year": 2022,
+      "stream_key": "express_entry",
+      "stream_name": "Express Entry",
+      "selection_number": 1,
+      "minimum_score": 68,
+      "invitations": 37
+    },
+    {
+      "id": "sinp-2022-01-12-occupations_in_demand-1",
+      "date_issued": "2022-01-12",
+      "year": 2022,
+      "stream_key": "occupations_in_demand",
+      "stream_name": "Occupations In-Demand",
+      "selection_number": 1,
+      "minimum_score": 68,
+      "invitations": 67
+    }
+  ]
+}
