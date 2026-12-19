@@ -70,6 +70,13 @@ https://can-ee-draws.karanjit-sagun01.workers.dev
 
 For a live catalog of the API routes, request `GET /` on the base URL.
 
+`GET /api/draws/regional/details` lists the regional communities and programs.
+`GET /api/draws/regional?province=Ontario&city=Sudbury` returns that community's records.
+Both routes read `data/rcip-fcip-draws.json` from the configured GitHub branch
+at runtime. Publish new communities and draws by updating that file on the
+branch. GitHub caching can delay visibility for a few minutes. The
+`X-Regional-Data-Source` response header reports `github` or `bundle`.
+
 ## 💻 Local Development
 
 1. Clone the repository

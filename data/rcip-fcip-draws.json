@@ -1,11 +1,11 @@
 {
   "meta": {
-    "provinces": ["Ontario", "British Columbia"],
+    "provinces": ["Ontario", "British Columbia", "Alberta"],
     "country": "Canada",
     "programs": ["RCIP", "FCIP"],
     "schema_version": "1.3",
     "notes": [
-      "Communities publish either per-draw/intake records or monthly rollups.",
+      "Communities publish per-draw or intake results, monthly rollups, and annual or year-to-date totals.",
       "North Bay links provided are RCIP monthly statistics (no FCIP data on those pages)."
     ]
   },
@@ -1257,19 +1257,19 @@
       "province": "British Columbia",
       "data_source": "West Kootenay RCIP",
       "source_url": "https://westkootenayimmigration.ca/",
-      "last_updated": "2025-11-27",
+      "last_updated": "2026-11-19",
       "notes": [
-        "Intake for 2025 is closed. Expected to reopen in spring 2026.",
-        "Data provided as year-to-date aggregate statistics.",
-        "As of November 27, 2025: 171 designated employers, 173 employers in queue, 91 community recommendations (YTD), 271 community recommendation applications received (YTD)."
+        "The November 2025 snapshot is historical. The 2025 annual total and November 2026 snapshot come from the program metrics dashboard.",
+        "For June 2026, the program published the count approved for recommendation and the lowest score assessed. For September 2026, the dashboard shows the minimum score."
       ],
       "programs": [
         {
           "program": "RCIP",
-          "reporting_type": "year_to_date",
+          "reporting_type": "mixed",
           "records": [
             {
               "record_id": "2025-ytd",
+              "reporting_type": "year_to_date",
               "start_date": "2025-01-01",
               "end_date": "2025-11-27",
               "post_date": "2025-11-27",
@@ -1283,6 +1283,77 @@
               "sector_breakdown": null,
               "tie_breaker": null,
               "source_url": "https://westkootenayimmigration.ca/"
+            },
+            {
+              "record_id": "2025-annual",
+              "start_date": "2025-01-01",
+              "end_date": "2025-12-31",
+              "post_date": null,
+              "lowest_score": null,
+              "average_score": null,
+              "highest_score": null,
+              "candidates_recommended": null,
+              "community_recommendations_total": 148,
+              "successful_applicants": null,
+              "businesses_designated": null,
+              "sector_breakdown": null,
+              "tie_breaker": null,
+              "source_url": "https://westkootenayimmigration.ca/",
+              "reporting_type": "annual_rollups"
+            },
+            {
+              "record_id": "2026-june-intake",
+              "start_date": "2026-06-03",
+              "end_date": "2026-06-08",
+              "post_date": "2026-07-13",
+              "lowest_score": null,
+              "average_score": null,
+              "highest_score": null,
+              "candidates_recommended": 70,
+              "community_recommendations_total": null,
+              "successful_applicants": null,
+              "businesses_designated": null,
+              "sector_breakdown": null,
+              "tie_breaker": null,
+              "source_url": "https://westkootenayimmigration.ca/update-for-the-september-2026-intake/",
+              "reporting_type": "draws",
+              "lowest_score_assessed": 91,
+              "intake_dates_source_url": "https://westkootenayimmigration.ca/may-2026-rcip-intake-update/"
+            },
+            {
+              "record_id": "2026-september-intake",
+              "start_date": "2026-09-02",
+              "end_date": "2026-09-07",
+              "post_date": null,
+              "lowest_score": 93,
+              "average_score": null,
+              "highest_score": null,
+              "candidates_recommended": null,
+              "community_recommendations_total": null,
+              "successful_applicants": null,
+              "businesses_designated": null,
+              "sector_breakdown": null,
+              "tie_breaker": null,
+              "source_url": "https://westkootenayimmigration.ca/",
+              "reporting_type": "draws",
+              "intake_dates_source_url": "https://westkootenayimmigration.ca/may-2026-rcip-intake-update/"
+            },
+            {
+              "record_id": "2026-annual",
+              "start_date": "2026-01-01",
+              "end_date": "2026-11-19",
+              "post_date": "2026-11-19",
+              "lowest_score": null,
+              "average_score": null,
+              "highest_score": null,
+              "candidates_recommended": null,
+              "community_recommendations_total": 210,
+              "successful_applicants": null,
+              "businesses_designated": 343,
+              "sector_breakdown": null,
+              "tie_breaker": null,
+              "source_url": "https://westkootenayimmigration.ca/",
+              "reporting_type": "year_to_date"
             }
           ]
         },
@@ -1290,6 +1361,242 @@
           "program": "FCIP",
           "reporting_type": "not_published",
           "records": []
+        }
+      ]
+    },
+    {
+      "city": "North Okanagan–Shuswap",
+      "province": "British Columbia",
+      "data_source": "North Okanagan–Shuswap RCIP",
+      "source_url": "https://rcipnorthokanaganshuswap.com/",
+      "notes": [
+        "The official 2026 schedule publishes intake dates, recommendation meeting dates and cutoff scores. Recommendation counts are unpublished."
+      ],
+      "programs": [
+        {
+          "program": "RCIP",
+          "reporting_type": "draws",
+          "records": [
+            {
+              "record_id": "2026-intake-1",
+              "start_date": "2026-01-17",
+              "end_date": "2026-01-25",
+              "post_date": null,
+              "lowest_score": 91,
+              "average_score": null,
+              "highest_score": null,
+              "candidates_recommended": null,
+              "community_recommendations_total": null,
+              "successful_applicants": null,
+              "businesses_designated": null,
+              "sector_breakdown": null,
+              "tie_breaker": null,
+              "source_url": "https://rcipnorthokanaganshuswap.com/",
+              "decision_date": "2026-03-05"
+            },
+            {
+              "record_id": "2026-intake-2",
+              "start_date": "2026-03-22",
+              "end_date": "2026-03-31",
+              "post_date": null,
+              "lowest_score": 93,
+              "average_score": null,
+              "highest_score": null,
+              "candidates_recommended": null,
+              "community_recommendations_total": null,
+              "successful_applicants": null,
+              "businesses_designated": null,
+              "sector_breakdown": null,
+              "tie_breaker": null,
+              "source_url": "https://rcipnorthokanaganshuswap.com/",
+              "decision_date": "2026-05-04"
+            },
+            {
+              "record_id": "2026-intake-3",
+              "start_date": "2026-05-31",
+              "end_date": "2026-06-10",
+              "post_date": null,
+              "lowest_score": 94,
+              "average_score": null,
+              "highest_score": null,
+              "candidates_recommended": null,
+              "community_recommendations_total": null,
+              "successful_applicants": null,
+              "businesses_designated": null,
+              "sector_breakdown": null,
+              "tie_breaker": null,
+              "source_url": "https://rcipnorthokanaganshuswap.com/",
+              "decision_date": "2026-07-23"
+            },
+            {
+              "record_id": "2026-intake-4",
+              "start_date": "2026-09-12",
+              "end_date": "2026-09-20",
+              "post_date": null,
+              "lowest_score": 96,
+              "average_score": null,
+              "highest_score": null,
+              "candidates_recommended": null,
+              "community_recommendations_total": null,
+              "successful_applicants": null,
+              "businesses_designated": null,
+              "sector_breakdown": null,
+              "tie_breaker": null,
+              "source_url": "https://rcipnorthokanaganshuswap.com/",
+              "decision_date": "2026-10-28"
+            },
+            {
+              "record_id": "2026-intake-5",
+              "start_date": "2026-11-08",
+              "end_date": "2026-11-10",
+              "post_date": null,
+              "lowest_score": 96,
+              "average_score": null,
+              "highest_score": null,
+              "candidates_recommended": null,
+              "community_recommendations_total": null,
+              "successful_applicants": null,
+              "businesses_designated": null,
+              "sector_breakdown": null,
+              "tie_breaker": null,
+              "source_url": "https://rcipnorthokanaganshuswap.com/",
+              "decision_date": "2026-12-09"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Thunder Bay",
+      "province": "Ontario",
+      "data_source": "Thunder Bay CEDC",
+      "source_url": "https://gotothunderbay.ca/thunder-bay-cedc-supports-487-skilled-workers-through-rural-community-immigration-pilot-in-2026/",
+      "last_updated": "2026-12-02",
+      "notes": [
+        "The CEDC releases report annual recommendation totals."
+      ],
+      "programs": [
+        {
+          "program": "RCIP",
+          "reporting_type": "annual_rollups",
+          "records": [
+            {
+              "record_id": "2025-annual",
+              "start_date": "2025-01-01",
+              "end_date": "2025-12-31",
+              "post_date": "2026-01-22",
+              "lowest_score": null,
+              "average_score": null,
+              "highest_score": null,
+              "candidates_recommended": null,
+              "community_recommendations_total": 475,
+              "successful_applicants": null,
+              "businesses_designated": 358,
+              "sector_breakdown": null,
+              "tie_breaker": null,
+              "source_url": "https://gotothunderbay.ca/thunder-bay-cedc-marks-successful-first-year-of-rural-community-immigration-pilot/"
+            },
+            {
+              "record_id": "2026-annual",
+              "start_date": "2026-01-01",
+              "end_date": "2026-12-31",
+              "post_date": "2026-12-02",
+              "lowest_score": null,
+              "average_score": null,
+              "highest_score": null,
+              "candidates_recommended": null,
+              "community_recommendations_total": 487,
+              "successful_applicants": null,
+              "businesses_designated": 525,
+              "sector_breakdown": null,
+              "tie_breaker": null,
+              "source_url": "https://gotothunderbay.ca/thunder-bay-cedc-supports-487-skilled-workers-through-rural-community-immigration-pilot-in-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Peace Liard",
+      "province": "British Columbia",
+      "data_source": "Community Futures Peace Liard",
+      "source_url": "https://www.nebcimmigration.ca/",
+      "last_updated": "2026-11-27",
+      "notes": [
+        "The Northeast BC RCIP release reports 2025 results and 2026 totals as of November 27."
+      ],
+      "programs": [
+        {
+          "program": "RCIP",
+          "reporting_type": "annual_rollups",
+          "records": [
+            {
+              "record_id": "2025-annual",
+              "start_date": "2025-01-01",
+              "end_date": "2025-12-31",
+              "post_date": "2026-11-27",
+              "lowest_score": null,
+              "average_score": null,
+              "highest_score": null,
+              "candidates_recommended": null,
+              "community_recommendations_total": 80,
+              "successful_applicants": null,
+              "businesses_designated": null,
+              "sector_breakdown": null,
+              "tie_breaker": null,
+              "source_url": "https://communityfuturespeaceliard.com/wp-content/uploads/2026/11/RCIP_Press-Release_Nov-27_2026.pdf"
+            },
+            {
+              "record_id": "2026-annual",
+              "start_date": "2026-01-01",
+              "end_date": "2026-11-27",
+              "post_date": "2026-11-27",
+              "lowest_score": null,
+              "average_score": null,
+              "highest_score": null,
+              "candidates_recommended": null,
+              "community_recommendations_total": 85,
+              "successful_applicants": null,
+              "businesses_designated": 278,
+              "sector_breakdown": null,
+              "tie_breaker": null,
+              "source_url": "https://communityfuturespeaceliard.com/wp-content/uploads/2026/11/RCIP_Press-Release_Nov-27_2026.pdf",
+              "reporting_type": "year_to_date"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Claresholm",
+      "province": "Alberta",
+      "data_source": "Town of Claresholm RCIP",
+      "source_url": "https://claresholm-rcip.ca/",
+      "notes": [
+        "The program confirmed that it closed its 2026 intake after issuing all 36 annual allocations."
+      ],
+      "programs": [
+        {
+          "program": "RCIP",
+          "reporting_type": "annual_rollups",
+          "records": [
+            {
+              "record_id": "2026-annual",
+              "start_date": "2026-01-01",
+              "end_date": "2026-12-31",
+              "post_date": null,
+              "lowest_score": null,
+              "average_score": null,
+              "highest_score": null,
+              "candidates_recommended": null,
+              "community_recommendations_total": 36,
+              "successful_applicants": null,
+              "businesses_designated": null,
+              "sector_breakdown": null,
+              "tie_breaker": null,
+              "source_url": "https://claresholm-rcip.ca/"
+            }
+          ]
         }
       ]
     }
