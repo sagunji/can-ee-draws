@@ -91,6 +91,29 @@ const getApiInfo = (c) => {
         path: "/api/draws/sinp/details",
         description: "Get SINP source metadata, years, and stream keys",
       },
+      peipnpDraws: {
+        path: "/api/draws/peipnp",
+        description: "Get PEI expression of interest rounds",
+        parameters: ["year (optional)", "stream_key (optional)"],
+      },
+      peipnpDetails: {
+        path: "/api/draws/peipnp/details",
+        description: "Get PEI PNP source metadata, years, and stream keys",
+      },
+      nbpnpDraws: {
+        path: "/api/draws/nbpnp",
+        description: "Get New Brunswick PNP invitation rounds",
+        parameters: ["year (optional)", "stream_key (optional)"],
+      },
+      nbpnpDetails: {
+        path: "/api/draws/nbpnp/details",
+        description: "Get NB PNP source metadata, years, and stream keys",
+      },
+      provincialDraws: {
+        path: "/api/draws/provincial",
+        description: "Get draws and source information for all synchronized provincial programs",
+        parameters: ["program (optional)", "year (optional)", "stream_key (optional)"],
+      },
     },
   });
 };

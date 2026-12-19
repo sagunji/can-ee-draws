@@ -6,6 +6,8 @@ import { fetchBcpnpDraws, BCPNP_PATH, prepareBcpnpUpdate } from "./bcpnp-sync.js
 import { fetchNlpnpDraws, NLPNP_PATH, prepareNlpnpUpdate } from "./nlpnp-sync.js";
 import { fetchAaipDraws, AAIP_PATH, prepareAaipUpdate } from "./aaip-sync.js";
 import { fetchSinpDraws, prepareSinpUpdate, SINP_PAGE_URL, SINP_PATH } from "./sinp-sync.js";
+import { fetchPeipnpDraws, preparePeipnpUpdate, PEIPNP_PATH } from "./peipnp-sync.js";
+import { fetchNbpnpDraws, prepareNbpnpUpdate, NBPNP_PATH } from "./nbpnp-sync.js";
 
 const DRAWS_PATH = "data/ee-draws.json";
 const DISTRIBUTION_PATH = "data/distribution.json";
@@ -176,6 +178,26 @@ async function prepareSaskatchewanUpdate(env, baseCommitSha) {
   };
 }
 
+async function prepareAtlanticUpdate(env, baseCommitSha, { program, path, fetchDraws, prepareUpdate }) {
+  const [source, existing] = await Promise.all([
+    fetchDraws(),
+    getJsonFile(env, path, baseCommitSha),
+  ]);
+  const update = prepareUpdate(existing, source);
+  return {
+    added: update.newDraws.length,
+    files: update.changed ? [jsonFile(path, update.data)] : [],
+    notifications: env.DRAW_WEBHOOK_TOKEN ? update.newDraws.map((draw) => ({
+      program,
+      eventId: draw.id.replaceAll("+", "_"),
+      category: draw.stream_name,
+      date: draw.date_issued,
+      invitationsIssued: draw.invitations,
+      score: null,
+    })) : [],
+  };
+}
+
 export async function syncLatestDraw(env) {
   validateEnvironment(env);
   const baseCommitSha = await getBranchHead(env);
@@ -186,6 +208,14 @@ export async function syncLatestDraw(env) {
     ["NLPNP", prepareNewfoundlandAndLabradorUpdate(env, baseCommitSha)],
     ["AAIP", prepareAlbertaUpdate(env, baseCommitSha)],
     ["SINP", prepareSaskatchewanUpdate(env, baseCommitSha)],
+    ["PEIPNP", prepareAtlanticUpdate(env, baseCommitSha, {
+      program: "PEIPNP", path: PEIPNP_PATH,
+      fetchDraws: fetchPeipnpDraws, prepareUpdate: preparePeipnpUpdate,
+    })],
+    ["NBPNP", prepareAtlanticUpdate(env, baseCommitSha, {
+      program: "NBPNP", path: NBPNP_PATH,
+      fetchDraws: fetchNbpnpDraws, prepareUpdate: prepareNbpnpUpdate,
+    })],
   ];
   const results = await Promise.allSettled(jobs.map(([, job]) => job));
   const updates = results.flatMap((result) => result.status === "fulfilled" ? [result.value] : []);
@@ -196,6 +226,10 @@ export async function syncLatestDraw(env) {
   const nlpnpAdded = updates.find((update) => update.nlpnpAdded !== undefined)?.nlpnpAdded;
   const aaipAdded = updates.find((update) => update.aaipAdded !== undefined)?.aaipAdded;
   const sinpAdded = updates.find((update) => update.sinpAdded !== undefined)?.sinpAdded;
+  const added = (program) => {
+    const result = results[jobs.findIndex(([source]) => source === program)];
+    return result.status === "fulfilled" ? result.value.added : undefined;
+  };
   const labels = [
     files.some(({ path }) => path === DRAWS_PATH) ? `draw #${drawNumber}` : null,
     files.some(({ path }) => path === OINP_PATH) ? "OINP draws" : null,
@@ -203,6 +237,8 @@ export async function syncLatestDraw(env) {
     files.some(({ path }) => path === NLPNP_PATH) ? "NLPNP draws" : null,
     files.some(({ path }) => path === AAIP_PATH) ? "AAIP draws" : null,
     files.some(({ path }) => path === SINP_PATH) ? "SINP draws" : null,
+    files.some(({ path }) => path === PEIPNP_PATH) ? "PEI PNP draws" : null,
+    files.some(({ path }) => path === NBPNP_PATH) ? "NB PNP draws" : null,
   ].filter(Boolean);
   const commitSha = files.length
     ? await commitFiles(env, baseCommitSha, files, `[bot] Update ${labels.join(" and ")}`)
@@ -232,7 +268,10 @@ export async function syncLatestDraw(env) {
   const status = failures.length
     ? (updates.length ? "partial" : "skipped")
     : (files.length ? "updated" : "unchanged");
-  return { status, failures, drawNumber, oinpAdded, bcpnpAdded, nlpnpAdded, aaipAdded, sinpAdded, commitSha };
+  return {
+    status, failures, drawNumber, oinpAdded, bcpnpAdded, nlpnpAdded, aaipAdded, sinpAdded,
+    peipnpAdded: added("PEIPNP"), nbpnpAdded: added("NBPNP"), commitSha,
+  };
 }
 
 export async function handleScheduledDrawSync(controller, env, _ctx) {

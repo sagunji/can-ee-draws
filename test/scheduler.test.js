@@ -93,3 +93,49 @@ test("commits and notifies a draw fetched via Browser Run after an IRCC 520", as
     minimumCRS: 450, category: "General", year: "2026",
   }]);
 });
+
+test("commits both Atlantic PNP updates before sending authenticated notifications", async (t) => {
+  const files = [];
+  const notifications = [];
+  let published = false;
+  t.mock.method(globalThis, "fetch", async (input, init) => {
+    const { hostname, pathname } = new URL(input);
+    if (hostname === "www.princeedwardisland.ca") return new Response(`
+      <table><tr><th>Invitation Date</th><th>Business Work Permit Entrepreneur Invitations</th>
+      <th>Minimum Point Threshold for Business Invitations</th><th>Labour &amp; Express Entry Invitations</th>
+      <th>Invitation Totals for 2026</th><th>Selection Attributes</th></tr>
+      <tr><td>12/16/2026</td><td>0</td><td>-</td><td>103</td><td>103</td><td></td></tr></table>`);
+    if (hostname === "www.gnb.ca") return new Response(`
+      <h3>Strategic Initiative</h3><table><tr><td>Date of draw</td><td>November 2, 2026</td></tr>
+      <tr><td>Cut-off date and time</td><td>November 1, 2026</td></tr>
+      <tr><td>Invitations issued</td><td>192</td></tr></table>`);
+    if (hostname === "webhook.example") {
+      assert.ok(published);
+      assert.equal(init.headers.Authorization, "Bearer test-webhook-token");
+      notifications.push(JSON.parse(init.body));
+      return new Response(null, { status: 204 });
+    }
+    if (hostname !== "api.github.com") return new Response(null, { status: 403 });
+    if (pathname.endsWith("/git/ref/heads/main")) return Response.json({ object: { sha: "head" } });
+    if (pathname.includes("/contents/")) return Response.json({ meta: {}, draws: [] });
+    if (pathname.endsWith("/git/commits/head")) return Response.json({ tree: { sha: "base-tree" } });
+    if (pathname.endsWith("/git/blobs")) return Response.json({ sha: "blob" });
+    if (pathname.endsWith("/git/trees")) {
+      files.push(...JSON.parse(init.body).tree.map(({ path }) => path));
+      return Response.json({ sha: "tree" });
+    }
+    if (pathname.endsWith("/git/commits")) return Response.json({ sha: "commit" });
+    assert.ok(pathname.endsWith("/git/refs/heads/main"));
+    published = true;
+    return Response.json({ object: { sha: "commit" } });
+  });
+  const result = await syncLatestDraw({
+    GITHUB_OWNER: "test", GITHUB_REPO: "draws", GITHUB_BRANCH: "main", GITHUB_TOKEN: "test",
+    WEBHOOK_API: "https://webhook.example/", DRAW_WEBHOOK_TOKEN: "test-webhook-token",
+  });
+  assert.equal(result.peipnpAdded, 1);
+  assert.equal(result.nbpnpAdded, 1);
+  assert.deepEqual(files, ["data/peipnp.json", "data/nbpnp.json"]);
+  assert.deepEqual(notifications.map(({ program, invitationsIssued }) => [program, invitationsIssued]),
+    [["PEIPNP", 103], ["NBPNP", 192]]);
+});

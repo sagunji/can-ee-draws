@@ -1,0 +1,180 @@
+{
+  "meta": {
+    "program": "PEIPNP",
+    "source_url": "https://www.princeedwardisland.ca/en/information/office-of-immigration/expression-of-interest-draws",
+    "generated_at": "2026-12-19T14:28:37.738Z"
+  },
+  "streams": {
+    "expression_of_interest": "Expression of Interest"
+  },
+  "draws": [
+    {
+      "id": "peipnp-2026-12-16",
+      "date_issued": "2026-12-16",
+      "year": 2026,
+      "stream_key": "expression_of_interest",
+      "stream_name": "Expression of Interest",
+      "invitations": 103,
+      "business_invitations": 0,
+      "business_minimum_score": null,
+      "labour_and_express_entry_invitations": 103,
+      "selection_attributes": null
+    },
+    {
+      "id": "peipnp-2026-11-20",
+      "date_issued": "2026-11-20",
+      "year": 2026,
+      "stream_key": "expression_of_interest",
+      "stream_name": "Expression of Interest",
+      "invitations": 116,
+      "business_invitations": 0,
+      "business_minimum_score": null,
+      "labour_and_express_entry_invitations": 116,
+      "selection_attributes": null
+    },
+    {
+      "id": "peipnp-2026-11-09",
+      "date_issued": "2026-11-09",
+      "year": 2026,
+      "stream_key": "expression_of_interest",
+      "stream_name": "Expression of Interest",
+      "invitations": 192,
+      "business_invitations": 0,
+      "business_minimum_score": null,
+      "labour_and_express_entry_invitations": 192,
+      "selection_attributes": null
+    },
+    {
+      "id": "peipnp-2026-10-16",
+      "date_issued": "2026-10-16",
+      "year": 2026,
+      "stream_key": "expression_of_interest",
+      "stream_name": "Expression of Interest",
+      "invitations": 164,
+      "business_invitations": 0,
+      "business_minimum_score": null,
+      "labour_and_express_entry_invitations": 164,
+      "selection_attributes": null
+    },
+    {
+      "id": "peipnp-2026-10-07",
+      "date_issued": "2026-10-07",
+      "year": 2026,
+      "stream_key": "expression_of_interest",
+      "stream_name": "Expression of Interest",
+      "invitations": 90,
+      "business_invitations": 0,
+      "business_minimum_score": null,
+      "labour_and_express_entry_invitations": 90,
+      "selection_attributes": null
+    },
+    {
+      "id": "peipnp-2026-09-17",
+      "date_issued": "2026-09-17",
+      "year": 2026,
+      "stream_key": "expression_of_interest",
+      "stream_name": "Expression of Interest",
+      "invitations": 195,
+      "business_invitations": 0,
+      "business_minimum_score": null,
+      "labour_and_express_entry_invitations": 195,
+      "selection_attributes": null
+    },
+    {
+      "id": "peipnp-2026-08-20",
+      "date_issued": "2026-08-20",
+      "year": 2026,
+      "stream_key": "expression_of_interest",
+      "stream_name": "Expression of Interest",
+      "invitations": 181,
+      "business_invitations": 0,
+      "business_minimum_score": null,
+      "labour_and_express_entry_invitations": 181,
+      "selection_attributes": null
+    },
+    {
+      "id": "peipnp-2026-07-16",
+      "date_issued": "2026-07-16",
+      "year": 2026,
+      "stream_key": "expression_of_interest",
+      "stream_name": "Expression of Interest",
+      "invitations": 195,
+      "business_invitations": 0,
+      "business_minimum_score": null,
+      "labour_and_express_entry_invitations": 195,
+      "selection_attributes": null
+    },
+    {
+      "id": "peipnp-2026-06-18",
+      "date_issued": "2026-06-18",
+      "year": 2026,
+      "stream_key": "expression_of_interest",
+      "stream_name": "Expression of Interest",
+      "invitations": 182,
+      "business_invitations": 0,
+      "business_minimum_score": null,
+      "labour_and_express_entry_invitations": 182,
+      "selection_attributes": null
+    },
+    {
+      "id": "peipnp-2026-05-21",
+      "date_issued": "2026-05-21",
+      "year": 2026,
+      "stream_key": "expression_of_interest",
+      "stream_name": "Expression of Interest",
+      "invitations": 113,
+      "business_invitations": 0,
+      "business_minimum_score": null,
+      "labour_and_express_entry_invitations": 113,
+      "selection_attributes": null
+    },
+    {
+      "id": "peipnp-2026-04-16",
+      "date_issued": "2026-04-16",
+      "year": 2026,
+      "stream_key": "expression_of_interest",
+      "stream_name": "Expression of Interest",
+      "invitations": 127,
+      "business_invitations": 0,
+      "business_minimum_score": null,
+      "labour_and_express_entry_invitations": 127,
+      "selection_attributes": null
+    },
+    {
+      "id": "peipnp-2026-03-20",
+      "date_issued": "2026-03-20",
+      "year": 2026,
+      "stream_key": "expression_of_interest",
+      "stream_name": "Expression of Interest",
+      "invitations": 101,
+      "business_invitations": 0,
+      "business_minimum_score": null,
+      "labour_and_express_entry_invitations": 101,
+      "selection_attributes": null
+    },
+    {
+      "id": "peipnp-2026-02-19",
+      "date_issued": "2026-02-19",
+      "year": 2026,
+      "stream_key": "expression_of_interest",
+      "stream_name": "Expression of Interest",
+      "invitations": 109,
+      "business_invitations": 0,
+      "business_minimum_score": null,
+      "labour_and_express_entry_invitations": 109,
+      "selection_attributes": null
+    },
+    {
+      "id": "peipnp-2026-01-15",
+      "date_issued": "2026-01-15",
+      "year": 2026,
+      "stream_key": "expression_of_interest",
+      "stream_name": "Expression of Interest",
+      "invitations": 26,
+      "business_invitations": 0,
+      "business_minimum_score": null,
+      "labour_and_express_entry_invitations": 26,
+      "selection_attributes": null
+    }
+  ]
+}

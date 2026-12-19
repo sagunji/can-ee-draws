@@ -118,6 +118,14 @@ The Worker checks IRCC every 30 minutes during the weekday polling window. If th
 
 ### Cloudflare scheduler setup
 
+PEI PNP uses the official [expression of interest draw table](https://www.princeedwardisland.ca/en/information/office-of-immigration/expression-of-interest-draws). One record represents one invitation date and includes the combined Labour and Express Entry count, the business invitation count, and any published business score. PEI may serve a browser security check to automated requests. The poll logs that failure and retains the last snapshot. Use `pnpm backfill:peipnp [saved-draw-page.html]` to refresh from a saved official page when needed.
+
+NB PNP uses the official [invitation and selection rounds page](https://www.gnb.ca/en/topic/family-home-community/immigration/invitation-selection-rounds.html). The sync reads both latest and archived PNP tables, excludes Atlantic Immigration Program selections, and keeps each grouped round and its published count together. Use `pnpm backfill:nbpnp [saved-draw-page.html]` to refresh locally. Both backfills update snapshots without notifications.
+
+Use `GET /api/draws/peipnp` or `GET /api/draws/nbpnp` with optional `year` and `stream_key` filters. Their `/details` endpoints list the years and streams. The `X-PEIPNP-Data-Source` and `X-NBPNP-Data-Source` headers identify the GitHub or bundled snapshot. Include both seeded snapshots on the scheduler branch when publishing the Worker.
+
+`GET /api/draws/provincial` returns the catalog of synchronized programs and a newest-first `draws` array. Each draw includes its `program` code and original program-specific fields. Use optional `program`, `year`, and `stream_key` filters. Each catalog entry reports its snapshot source and returned draw count. Clients using this route receive new draws as the scheduler publishes snapshots. New integrations only need to be added in this Worker.
+
 AAIP checks the official [Alberta draw table](https://www.alberta.ca/aaip-processing-information) on the hour and half-hour during the weekday polling window. Publish the seeded `data/aaip.json` before deploying the watcher. Run `pnpm backfill:aaip [saved-draw-page.html]` to refresh locally without sending notifications. To rebuild the 2025 archive, extract the [official PDF](https://www.alberta.ca/system/files/im-aaip-draw-history-summary.pdf) using `pdftotext -layout` and pass the resulting text file as the second argument.
 
 Use `GET /api/draws/aaip` with optional `year` and `stream_key` filters, and `GET /api/draws/aaip/details` for metadata and available years and stream keys. The `X-AAIP-Data-Source` header indicates the snapshot source. Threshold-only counts are available in the API and omitted from numeric-count notifications.

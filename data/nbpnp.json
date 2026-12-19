@@ -1,0 +1,967 @@
+{
+  "meta": {
+    "program": "NBPNP",
+    "source_url": "https://www.gnb.ca/en/topic/family-home-community/immigration/invitation-selection-rounds.html",
+    "generated_at": "2026-12-19T14:27:15.603Z"
+  },
+  "streams": {
+    "skilled_worker": "New Brunswick Skilled Worker",
+    "strategic_initiative": "Strategic Initiative",
+    "express_entry": "New Brunswick Express Entry"
+  },
+  "draws": [
+    {
+      "id": "nbpnp-2026-11-13-skilled_worker-new-brunswick-experience+new-brunswick-graduates",
+      "date_issued": "2026-11-13",
+      "date_issued_end": "2026-11-13",
+      "draw_date_display": "November 13, 2026",
+      "year": 2026,
+      "stream_key": "skilled_worker",
+      "stream_name": "New Brunswick Skilled Worker",
+      "invitations": 198,
+      "cutoff_display": "November 10, 2026 [11:59:00 pm (AST)]",
+      "pathways": [
+        "New Brunswick Graduates",
+        "New Brunswick Experience"
+      ],
+      "occupational_categories": [
+        "Construction",
+        "Education, social and community services",
+        "Health care",
+        "Manufacturing",
+        "Other trades",
+        "Professional and IT",
+        "Sales and services"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-11-02-strategic_initiative-francophone-workers-in-new-brunswick+new-brunswick-francophone-priorities",
+      "date_issued": "2026-11-02",
+      "date_issued_end": "2026-11-02",
+      "draw_date_display": "November 02, 2026",
+      "year": 2026,
+      "stream_key": "strategic_initiative",
+      "stream_name": "Strategic Initiative",
+      "invitations": 192,
+      "cutoff_display": "November 01, 2026 [11:59:00 pm (AST)]",
+      "pathways": [
+        "Francophone Workers in New Brunswick",
+        "New Brunswick Francophone Priorities"
+      ],
+      "occupational_categories": [
+        "Construction",
+        "Education, social and community services",
+        "Manufacturing",
+        "Other trades",
+        "Professional and IT",
+        "Sales and services",
+        "Transportation"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-09-17-express_entry-employment-in-new-brunswick",
+      "date_issued": "2026-09-17",
+      "date_issued_end": "2026-09-17",
+      "draw_date_display": "September 17, 2026",
+      "year": 2026,
+      "stream_key": "express_entry",
+      "stream_name": "New Brunswick Express Entry",
+      "invitations": 102,
+      "cutoff_display": "September 13, 2026 [11:59:00 pm (AST)]",
+      "pathways": [
+        "Employment in New Brunswick"
+      ],
+      "occupational_categories": [
+        "Construction",
+        "Education, social and community services",
+        "Manufacturing",
+        "Other trades",
+        "Professional and IT",
+        "Sales and services",
+        "Transportation"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-09-15-2026-09-18-skilled_worker-new-brunswick-experience+new-brunswick-graduates",
+      "date_issued": "2026-09-15",
+      "date_issued_end": "2026-09-18",
+      "draw_date_display": "September 15 to 18, 2026",
+      "year": 2026,
+      "stream_key": "skilled_worker",
+      "stream_name": "New Brunswick Skilled Worker",
+      "invitations": 197,
+      "cutoff_display": "September 13, 2026 [11:59:00 pm (AST)]",
+      "pathways": [
+        "New Brunswick Graduates",
+        "New Brunswick Experience"
+      ],
+      "occupational_categories": [
+        "Construction",
+        "Education, social and community services",
+        "Manufacturing",
+        "Other trades",
+        "Professional and IT",
+        "Sales and services"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-09-11-strategic_initiative-francophone-workers-in-new-brunswick+new-brunswick-francophone-priorities",
+      "date_issued": "2026-09-11",
+      "date_issued_end": "2026-09-11",
+      "draw_date_display": "September 11, 2026",
+      "year": 2026,
+      "stream_key": "strategic_initiative",
+      "stream_name": "Strategic Initiative",
+      "invitations": 251,
+      "cutoff_display": "September 08, 2026 [11:59:00 pm (AST)]",
+      "pathways": [
+        "Francophone Workers in New Brunswick",
+        "New Brunswick Francophone Priorities"
+      ],
+      "occupational_categories": [
+        "Construction",
+        "Education, social and community services",
+        "Manufacturing",
+        "Other trades",
+        "Professional and IT",
+        "Sales and services",
+        "Transportation"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-07-18-skilled_worker-new-brunswick-graduates",
+      "date_issued": "2026-07-18",
+      "date_issued_end": "2026-07-18",
+      "draw_date_display": "July 18, 2026",
+      "year": 2026,
+      "stream_key": "skilled_worker",
+      "stream_name": "New Brunswick Skilled Worker",
+      "invitations": 209,
+      "cutoff_display": "July 17, 2026 [11:59:00 pm (AST)]",
+      "pathways": [
+        "New Brunswick Graduates"
+      ],
+      "occupational_categories": [
+        "Construction trades",
+        "Education, social and community services",
+        "Health care",
+        "Manufacturing",
+        "Other trades",
+        "Professional and IT",
+        "Sales and services",
+        "Transportation"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-07-16-2026-07-18-skilled_worker-new-brunswick-experience+new-brunswick-priorities",
+      "date_issued": "2026-07-16",
+      "date_issued_end": "2026-07-18",
+      "draw_date_display": "July 16 to 18, 2026",
+      "year": 2026,
+      "stream_key": "skilled_worker",
+      "stream_name": "New Brunswick Skilled Worker",
+      "invitations": 58,
+      "cutoff_display": "July 15, 2026 [11:59:00 pm (AST)]",
+      "pathways": [
+        "New Brunswick Experience",
+        "New Brunswick Priorities"
+      ],
+      "occupational_categories": [
+        "Construction trades",
+        "Health care"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-07-16-express_entry-employment-in-new-brunswick",
+      "date_issued": "2026-07-16",
+      "date_issued_end": "2026-07-16",
+      "draw_date_display": "July 16, 2026",
+      "year": 2026,
+      "stream_key": "express_entry",
+      "stream_name": "New Brunswick Express Entry",
+      "invitations": 115,
+      "cutoff_display": "July 15, 2026 [11:59:00 pm (AST)]",
+      "pathways": [
+        "Employment in New Brunswick"
+      ],
+      "occupational_categories": [
+        "Education, social and community services",
+        "Health care",
+        "Manufacturing",
+        "Professional and IT",
+        "Sales and services",
+        "Transportation"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-07-16-strategic_initiative-francophone-workers-in-new-brunswick+new-brunswick-francophone-priorities",
+      "date_issued": "2026-07-16",
+      "date_issued_end": "2026-07-16",
+      "draw_date_display": "July 16, 2026",
+      "year": 2026,
+      "stream_key": "strategic_initiative",
+      "stream_name": "Strategic Initiative",
+      "invitations": 254,
+      "cutoff_display": "July 15, 2026 [11:59:00 pm (AST)]",
+      "pathways": [
+        "Francophone workers in New Brunswick",
+        "New Brunswick Francophone priorities"
+      ],
+      "occupational_categories": [
+        "Education, social and community services",
+        "Food and accommodation",
+        "Health care",
+        "Manufacturing",
+        "Professional and IT",
+        "Sales and services",
+        "Transportation"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-06-04-express_entry-employment-in-new-brunswick",
+      "date_issued": "2026-06-04",
+      "date_issued_end": "2026-06-04",
+      "draw_date_display": "June 4, 2026",
+      "year": 2026,
+      "stream_key": "express_entry",
+      "stream_name": "New Brunswick Express Entry",
+      "invitations": 75,
+      "cutoff_display": "June 3, 2026, 11:59 pm (AST)",
+      "pathways": [
+        "Employment in New Brunswick"
+      ],
+      "occupational_categories": [
+        "Construction trades",
+        "Education, social and community services",
+        "Health care",
+        "Manufacturing",
+        "Professional and IT",
+        "Transportation"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-06-03-skilled_worker-new-brunswick-experience",
+      "date_issued": "2026-06-03",
+      "date_issued_end": "2026-06-03",
+      "draw_date_display": "June 3, 2026",
+      "year": 2026,
+      "stream_key": "skilled_worker",
+      "stream_name": "New Brunswick Skilled Worker",
+      "invitations": 243,
+      "cutoff_display": "June 2, 2026, 11:59 pm (AST)",
+      "pathways": [
+        "New Brunswick Experience"
+      ],
+      "occupational_categories": [
+        "Construction trades",
+        "Health care"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-06-03-skilled_worker-new-brunswick-graduates",
+      "date_issued": "2026-06-03",
+      "date_issued_end": "2026-06-03",
+      "draw_date_display": "June 3, 2026",
+      "year": 2026,
+      "stream_key": "skilled_worker",
+      "stream_name": "New Brunswick Skilled Worker",
+      "invitations": 138,
+      "cutoff_display": "June 2, 2026, 11:59 pm (AST)",
+      "pathways": [
+        "New Brunswick Graduates"
+      ],
+      "occupational_categories": [
+        "Education, social and community services",
+        "Construction trades",
+        "Health care",
+        "Transportation"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-06-03-strategic_initiative-francophone-workers-in-new-brunswick",
+      "date_issued": "2026-06-03",
+      "date_issued_end": "2026-06-03",
+      "draw_date_display": "June 3, 2026",
+      "year": 2026,
+      "stream_key": "strategic_initiative",
+      "stream_name": "Strategic Initiative",
+      "invitations": 52,
+      "cutoff_display": "June 2, 2026, 11:59 pm (AST)",
+      "pathways": [
+        "Francophone Workers in New Brunswick"
+      ],
+      "occupational_categories": [
+        "Construction trades",
+        "Education, social and community services",
+        "Health care",
+        "Manufacturing",
+        "Professional and IT",
+        "Transportation",
+        "Sales and services"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-06-03-strategic_initiative-new-brunswick-francophone-priorities",
+      "date_issued": "2026-06-03",
+      "date_issued_end": "2026-06-03",
+      "draw_date_display": "June 3, 2026",
+      "year": 2026,
+      "stream_key": "strategic_initiative",
+      "stream_name": "Strategic Initiative",
+      "invitations": 94,
+      "cutoff_display": "June 2, 2026, 11:59 pm (AST)",
+      "pathways": [
+        "New Brunswick Francophone Priorities"
+      ],
+      "occupational_categories": [
+        "Construction trades",
+        "Education, social and community services",
+        "Health care",
+        "Manufacturing",
+        "Professional and IT",
+        "Sales and services",
+        "Transportation"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-05-03-skilled_worker-new-brunswick-experience+new-brunswick-graduates",
+      "date_issued": "2026-05-03",
+      "date_issued_end": "2026-05-03",
+      "draw_date_display": "May 3, 2026",
+      "year": 2026,
+      "stream_key": "skilled_worker",
+      "stream_name": "New Brunswick Skilled Worker",
+      "invitations": 113,
+      "cutoff_display": "May 2, 2026, 11:59 pm (AST)",
+      "pathways": [
+        "New Brunswick Experience",
+        "New Brunswick Graduates"
+      ],
+      "occupational_categories": [
+        "All sectors"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-05-01-skilled_worker-new-brunswick-experience+new-brunswick-graduates",
+      "date_issued": "2026-05-01",
+      "date_issued_end": "2026-05-01",
+      "draw_date_display": "May 1, 2026",
+      "year": 2026,
+      "stream_key": "skilled_worker",
+      "stream_name": "New Brunswick Skilled Worker",
+      "invitations": 87,
+      "cutoff_display": "April 30, 2026, 11:59 pm (AST)",
+      "pathways": [
+        "New Brunswick Experience",
+        "New Brunswick Graduates"
+      ],
+      "occupational_categories": [
+        "Healthcare"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-04-30-express_entry-employment-in-new-brunswick",
+      "date_issued": "2026-04-30",
+      "date_issued_end": "2026-04-30",
+      "draw_date_display": "April 30, 2026",
+      "year": 2026,
+      "stream_key": "express_entry",
+      "stream_name": "New Brunswick Express Entry",
+      "invitations": 17,
+      "cutoff_display": "April 29, 2026, 11:59 pm (AST)",
+      "pathways": [
+        "Employment in New Brunswick"
+      ],
+      "occupational_categories": [
+        "Healthcare",
+        "Professional & IT"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-04-30-strategic_initiative-francophone-workers-in-new-brunswick+new-brunswick-francophone-priorities",
+      "date_issued": "2026-04-30",
+      "date_issued_end": "2026-04-30",
+      "draw_date_display": "April 30, 2026",
+      "year": 2026,
+      "stream_key": "strategic_initiative",
+      "stream_name": "Strategic Initiative",
+      "invitations": 106,
+      "cutoff_display": "April 29, 2026, 11:59 pm (AST)",
+      "pathways": [
+        "New Brunswick francophone priorities",
+        "Francophone workers in New Brunswick"
+      ],
+      "occupational_categories": [
+        "All sectors"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-03-30-express_entry-employment-in-new-brunswick",
+      "date_issued": "2026-03-30",
+      "date_issued_end": "2026-03-30",
+      "draw_date_display": "March 30, 2026",
+      "year": 2026,
+      "stream_key": "express_entry",
+      "stream_name": "New Brunswick Express Entry",
+      "invitations": 25,
+      "cutoff_display": "March 29, 2026, 11:59 pm (AST)",
+      "pathways": [
+        "Employment in New Brunswick"
+      ],
+      "occupational_categories": [
+        "Health care",
+        "Professional and IT occupations"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-03-03-2026-03-06-express_entry-employment-in-new-brunswick",
+      "date_issued": "2026-03-03",
+      "date_issued_end": "2026-03-06",
+      "draw_date_display": "March 3-6, 2026",
+      "year": 2026,
+      "stream_key": "express_entry",
+      "stream_name": "New Brunswick Express Entry",
+      "invitations": 29,
+      "cutoff_display": "March 2, 2026, 11:59 pm (AST)",
+      "pathways": [
+        "Employment in New Brunswick"
+      ],
+      "occupational_categories": [
+        "Health care",
+        "Education, social and community services",
+        "Construction trades",
+        "Professional occupations"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-03-03-2026-03-06-skilled_worker-new-brunswick-experience+new-brunswick-graduates",
+      "date_issued": "2026-03-03",
+      "date_issued_end": "2026-03-06",
+      "draw_date_display": "March 3-6, 2026",
+      "year": 2026,
+      "stream_key": "skilled_worker",
+      "stream_name": "New Brunswick Skilled Worker",
+      "invitations": 279,
+      "cutoff_display": "March 2, 2026, 11:59 pm (AST)",
+      "pathways": [
+        "New Brunswick Experience",
+        "New Brunswick Graduates"
+      ],
+      "occupational_categories": [
+        "Health care",
+        "Education, social and community services",
+        "Construction trades",
+        "Professional occupations"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-03-03-2026-03-06-strategic_initiative-francophone-workers-in-new-brunswick+new-brunswick-francophone-priorities",
+      "date_issued": "2026-03-03",
+      "date_issued_end": "2026-03-06",
+      "draw_date_display": "March 3-6, 2026",
+      "year": 2026,
+      "stream_key": "strategic_initiative",
+      "stream_name": "Strategic Initiative",
+      "invitations": 189,
+      "cutoff_display": "March 2, 2026, 11:59 pm (AST)",
+      "pathways": [
+        "Francophone Workers in New Brunswick",
+        "New Brunswick Francophone Priorities"
+      ],
+      "occupational_categories": [
+        "All sectors"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-02-11-skilled_worker-new-brunswick-experience+new-brunswick-graduates",
+      "date_issued": "2026-02-11",
+      "date_issued_end": "2026-02-11",
+      "draw_date_display": "February 11, 2026",
+      "year": 2026,
+      "stream_key": "skilled_worker",
+      "stream_name": "New Brunswick Skilled Worker",
+      "invitations": 196,
+      "cutoff_display": "February 10, 2026, 11:59 pm (AST)",
+      "pathways": [
+        "New Brunswick Experience",
+        "New Brunswick Graduates"
+      ],
+      "occupational_categories": [
+        "Health care"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-02-02-express_entry-employment-in-new-brunswick",
+      "date_issued": "2026-02-02",
+      "date_issued_end": "2026-02-02",
+      "draw_date_display": "February 2, 2026",
+      "year": 2026,
+      "stream_key": "express_entry",
+      "stream_name": "New Brunswick Express Entry",
+      "invitations": 170,
+      "cutoff_display": "February 1, 2026, 11:59 pm (AST)",
+      "pathways": [
+        "Employment in New Brunswick"
+      ],
+      "occupational_categories": [
+        "All sectors"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-02-02-strategic_initiative-francophone-workers-in-new-brunswick+new-brunswick-francophone-priorities",
+      "date_issued": "2026-02-02",
+      "date_issued_end": "2026-02-02",
+      "draw_date_display": "February 2, 2026",
+      "year": 2026,
+      "stream_key": "strategic_initiative",
+      "stream_name": "Strategic Initiative",
+      "invitations": 160,
+      "cutoff_display": "February 1, 2026, 11:59 pm (AST)",
+      "pathways": [
+        "New Brunswick Francophone Priorities",
+        "Francophone Workers in New Brunswick"
+      ],
+      "occupational_categories": [
+        "All sectors"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-01-13-2026-01-15-express_entry-employment-in-new-brunswick",
+      "date_issued": "2026-01-13",
+      "date_issued_end": "2026-01-15",
+      "draw_date_display": "January 13-15, 2026",
+      "year": 2026,
+      "stream_key": "express_entry",
+      "stream_name": "New Brunswick Express Entry",
+      "invitations": 20,
+      "cutoff_display": "January 12, 2026, 11:59 pm (AST)",
+      "pathways": [
+        "Employment in New Brunswick"
+      ],
+      "occupational_categories": [
+        "All sectors"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-01-13-2026-01-15-skilled_worker-new-brunswick-experience+new-brunswick-graduates",
+      "date_issued": "2026-01-13",
+      "date_issued_end": "2026-01-15",
+      "draw_date_display": "January 13-15, 2026",
+      "year": 2026,
+      "stream_key": "skilled_worker",
+      "stream_name": "New Brunswick Skilled Worker",
+      "invitations": 244,
+      "cutoff_display": "January 12, 2026, 11:59 pm (AST)",
+      "pathways": [
+        "New Brunswick experience",
+        "New Brunswick graduates"
+      ],
+      "occupational_categories": [
+        "All sectors"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2026-01-13-2026-01-15-strategic_initiative-new-brunswick-francophone-priorities",
+      "date_issued": "2026-01-13",
+      "date_issued_end": "2026-01-15",
+      "draw_date_display": "January 13-15, 2026",
+      "year": 2026,
+      "stream_key": "strategic_initiative",
+      "stream_name": "Strategic Initiative",
+      "invitations": 115,
+      "cutoff_display": "January 12, 2026, 11:59 pm (AST)",
+      "pathways": [
+        "New Brunswick Francophone priorities"
+      ],
+      "occupational_categories": [
+        "All sectors"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2025-12-09-express_entry-employment-in-new-brunswick-francophone",
+      "date_issued": "2025-12-09",
+      "date_issued_end": "2025-12-09",
+      "draw_date_display": "December 9, 2025",
+      "year": 2025,
+      "stream_key": "express_entry",
+      "stream_name": "New Brunswick Express Entry",
+      "invitations": 8,
+      "cutoff_display": "December 8, 2025, 11:59 pm (AST)",
+      "pathways": [
+        "Employment in New Brunswick"
+      ],
+      "occupational_categories": [
+        "Francophone applicants, all sectors"
+      ],
+      "processing_footnote": true
+    },
+    {
+      "id": "nbpnp-2025-12-09-skilled_worker-new-brunswick-experience+new-brunswick-graduates-francophone",
+      "date_issued": "2025-12-09",
+      "date_issued_end": "2025-12-09",
+      "draw_date_display": "December 9, 2025",
+      "year": 2025,
+      "stream_key": "skilled_worker",
+      "stream_name": "New Brunswick Skilled Worker",
+      "invitations": 102,
+      "cutoff_display": "December 8, 2025, 11:59 pm (AST)",
+      "pathways": [
+        "New Brunswick Experience",
+        "New Brunswick Graduates"
+      ],
+      "occupational_categories": [
+        "Francophone applicants, all sectors"
+      ],
+      "processing_footnote": true
+    },
+    {
+      "id": "nbpnp-2025-11-16-express_entry-employment-in-new-brunswick",
+      "date_issued": "2025-11-16",
+      "date_issued_end": "2025-11-16",
+      "draw_date_display": "November 16, 2025",
+      "year": 2025,
+      "stream_key": "express_entry",
+      "stream_name": "New Brunswick Express Entry",
+      "invitations": 35,
+      "cutoff_display": "November 15, 2025, 11:59 pm (AST)",
+      "pathways": [
+        "Employment in New Brunswick"
+      ],
+      "occupational_categories": [
+        "all sectors"
+      ],
+      "processing_footnote": true
+    },
+    {
+      "id": "nbpnp-2025-10-08-2025-10-09-express_entry-employment-in-new-brunswick",
+      "date_issued": "2025-10-08",
+      "date_issued_end": "2025-10-09",
+      "draw_date_display": "October 8-9, 2025",
+      "year": 2025,
+      "stream_key": "express_entry",
+      "stream_name": "New Brunswick Express Entry",
+      "invitations": 221,
+      "cutoff_display": "October 5, 2025, 11:59 pm (AST)",
+      "pathways": [
+        "Employment in New Brunswick"
+      ],
+      "occupational_categories": [
+        "All sectors"
+      ],
+      "processing_footnote": true
+    },
+    {
+      "id": "nbpnp-2025-10-06-2025-10-07-skilled_worker-new-brunswick-experience",
+      "date_issued": "2025-10-06",
+      "date_issued_end": "2025-10-07",
+      "draw_date_display": "October 6-7, 2025",
+      "year": 2025,
+      "stream_key": "skilled_worker",
+      "stream_name": "New Brunswick Skilled Worker",
+      "invitations": 91,
+      "cutoff_display": "October 5, 2025, 11:59 pm (AST)",
+      "pathways": [
+        "New Brunswick Experience"
+      ],
+      "occupational_categories": [
+        "Health care"
+      ],
+      "processing_footnote": true
+    },
+    {
+      "id": "nbpnp-2025-10-06-2025-10-07-skilled_worker-new-brunswick-graduates",
+      "date_issued": "2025-10-06",
+      "date_issued_end": "2025-10-07",
+      "draw_date_display": "October 6-7, 2025",
+      "year": 2025,
+      "stream_key": "skilled_worker",
+      "stream_name": "New Brunswick Skilled Worker",
+      "invitations": 210,
+      "cutoff_display": "October 5, 2025, 11:59 pm (AST)",
+      "pathways": [
+        "New Brunswick Graduates"
+      ],
+      "occupational_categories": [
+        "Health care",
+        "Education and social & community services",
+        "Construction trades",
+        "Note: The October 6-7 draw period did not include NOC 75101 - Material handlers."
+      ],
+      "processing_footnote": true
+    },
+    {
+      "id": "nbpnp-2025-08-11-2025-08-19-express_entry-employment-in-new-brunswick",
+      "date_issued": "2025-08-11",
+      "date_issued_end": "2025-08-19",
+      "draw_date_display": "August 11-19, 2025",
+      "year": 2025,
+      "stream_key": "express_entry",
+      "stream_name": "New Brunswick Express Entry",
+      "invitations": 50,
+      "cutoff_display": "August 10, 2025, 11:59 pm (AST)",
+      "pathways": [
+        "Employment in New Brunswick"
+      ],
+      "occupational_categories": [
+        "All sectors",
+        "Note: The August 11-19 draw period did not include NOC 42201 - Social and community service workers or NOC 62200 - Chefs."
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2025-08-11-2025-08-19-skilled_worker-new-brunswick-experience",
+      "date_issued": "2025-08-11",
+      "date_issued_end": "2025-08-19",
+      "draw_date_display": "August 11-19, 2025",
+      "year": 2025,
+      "stream_key": "skilled_worker",
+      "stream_name": "New Brunswick Skilled Worker",
+      "invitations": 481,
+      "cutoff_display": "August 10, 2025, 11:59 pm (AST)",
+      "pathways": [
+        "New Brunswick Experience"
+      ],
+      "occupational_categories": [
+        "Health care",
+        "Education and social & community services",
+        "Construction trades",
+        "Note: The August 11-19 draw period did not include NOC 42201 - Social and community service workers or NOC 75101 - Material handlers."
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2025-08-11-2025-08-19-skilled_worker-new-brunswick-experience-francophone",
+      "date_issued": "2025-08-11",
+      "date_issued_end": "2025-08-19",
+      "draw_date_display": "August 11-19, 2025",
+      "year": 2025,
+      "stream_key": "skilled_worker",
+      "stream_name": "New Brunswick Skilled Worker",
+      "invitations": 132,
+      "cutoff_display": "August 10, 2025, 11:59 pm (AST)",
+      "pathways": [
+        "New Brunswick Experience"
+      ],
+      "occupational_categories": [
+        "Francophone candidates in all sectors",
+        "Note: The August 11-19 draw period did not include NOC 42201 - Social and community service workers, NOC 62200 - Chefs, or NOC 75101 - Material handlers."
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2025-08-11-2025-08-19-skilled_worker-new-brunswick-graduates",
+      "date_issued": "2025-08-11",
+      "date_issued_end": "2025-08-19",
+      "draw_date_display": "August 11-19, 2025",
+      "year": 2025,
+      "stream_key": "skilled_worker",
+      "stream_name": "New Brunswick Skilled Worker",
+      "invitations": 389,
+      "cutoff_display": "August 10, 2025, 11:59 pm (AST)",
+      "pathways": [
+        "New Brunswick Graduates"
+      ],
+      "occupational_categories": [
+        "All sectors",
+        "Note: The August 11-19 draw period did not include NOC 42201 - Social and community service workers, NOC 62200 - Chefs, or NOC 75101 - Material handlers."
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2025-06-17-skilled_worker-new-brunswick-priority-occupations",
+      "date_issued": "2025-06-17",
+      "date_issued_end": "2025-06-17",
+      "draw_date_display": "June 17, 2025",
+      "year": 2025,
+      "stream_key": "skilled_worker",
+      "stream_name": "New Brunswick Skilled Worker",
+      "invitations": 12,
+      "cutoff_display": "June 15, 2025, 11:59 pm (AST)",
+      "pathways": [
+        "New Brunswick Priority Occupations"
+      ],
+      "occupational_categories": [
+        "Health care"
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2025-06-16-2025-06-17-skilled_worker-new-brunswick-graduates",
+      "date_issued": "2025-06-16",
+      "date_issued_end": "2025-06-17",
+      "draw_date_display": "June 16 and 17, 2025",
+      "year": 2025,
+      "stream_key": "skilled_worker",
+      "stream_name": "New Brunswick Skilled Worker",
+      "invitations": 274,
+      "cutoff_display": "June 15, 2025, 11:59 pm (AST)",
+      "pathways": [
+        "New Brunswick Graduates"
+      ],
+      "occupational_categories": [
+        "All sectors",
+        "Note: The June 16 & 17 draw was limited to candidates with work permits expiring in 2025 and in January and February 2026 only. The June 16 & 17 draw did not include Chefs (NOC 62200) or Material Handlers (NOC 75101)."
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2025-06-16-express_entry-employment-in-new-brunswick",
+      "date_issued": "2025-06-16",
+      "date_issued_end": "2025-06-16",
+      "draw_date_display": "June 16, 2025",
+      "year": 2025,
+      "stream_key": "express_entry",
+      "stream_name": "New Brunswick Express Entry",
+      "invitations": 297,
+      "cutoff_display": "June 15, 2025, 11:59 pm (AST)",
+      "pathways": [
+        "Employment in New Brunswick"
+      ],
+      "occupational_categories": [
+        "All sectors",
+        "Note: This draw was limited to candidates who have been working full time for a New Brunswick employer for at least the past 12 consecutive months while authorized to work in Canada. The June 16 draw did not include Chefs (NOC 62200)."
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2025-06-16-skilled_worker-new-brunswick-experience",
+      "date_issued": "2025-06-16",
+      "date_issued_end": "2025-06-16",
+      "draw_date_display": "June 16, 2025",
+      "year": 2025,
+      "stream_key": "skilled_worker",
+      "stream_name": "New Brunswick Skilled Worker",
+      "invitations": 25,
+      "cutoff_display": "June 15, 2025, 11:59 pm (AST)",
+      "pathways": [
+        "New Brunswick Experience"
+      ],
+      "occupational_categories": [
+        "Health care",
+        "Education and social & community services",
+        "Construction trades",
+        "Note: The June 16 draw was limited to candidates with work permits expiring in 2025 and in January and February 2026 only. The June 16 draw did not include Material Handlers (NOC 75101)."
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2025-05-05-skilled_worker-new-brunswick-experience+new-brunswick-graduates",
+      "date_issued": "2025-05-05",
+      "date_issued_end": "2025-05-05",
+      "draw_date_display": "May 5, 2025",
+      "year": 2025,
+      "stream_key": "skilled_worker",
+      "stream_name": "New Brunswick Skilled Worker",
+      "invitations": 432,
+      "cutoff_display": "May 4, 2025, 11:59 pm (AST)",
+      "pathways": [
+        "New Brunswick Experience",
+        "New Brunswick Graduates"
+      ],
+      "occupational_categories": [
+        "Health care",
+        "Education and social & community services",
+        "Construction trades",
+        "Note: The May 5 draw did not include Material Handlers (NOC 75101)."
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2025-04-09-express_entry-employment-in-new-brunswick",
+      "date_issued": "2025-04-09",
+      "date_issued_end": "2025-04-09",
+      "draw_date_display": "April 9, 2025",
+      "year": 2025,
+      "stream_key": "express_entry",
+      "stream_name": "New Brunswick Express Entry",
+      "invitations": 45,
+      "cutoff_display": "April 6, 2025, 11:59 pm (AST)",
+      "pathways": [
+        "Employment in New Brunswick"
+      ],
+      "occupational_categories": [
+        "Healthcare",
+        "Education and Social & Community Services",
+        "Construction Trades",
+        "Note: This draw was limited to candidates who have been working full time for a New Brunswick employer for at least the past 12 consecutive months while authorized to work in Canada."
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2025-04-07-2025-04-08-skilled_worker-new-brunswick-experience+new-brunswick-graduates",
+      "date_issued": "2025-04-07",
+      "date_issued_end": "2025-04-08",
+      "draw_date_display": "April 7 and April 8, 2025",
+      "year": 2025,
+      "stream_key": "skilled_worker",
+      "stream_name": "New Brunswick Skilled Worker",
+      "invitations": 432,
+      "cutoff_display": "April 6, 2025, 11:59 pm (AST)",
+      "pathways": [
+        "New Brunswick Experience",
+        "New Brunswick Graduates"
+      ],
+      "occupational_categories": [
+        "Healthcare",
+        "Education and Social & Community Services",
+        "Construction Trades",
+        "Agriculture, Aquaculture, and Forestry",
+        "IT",
+        "Transportation",
+        "Manufacturing",
+        "Professional Occupations",
+        "Note: This draw was limited to candidates with work permits expiring in 2025 only, apart from occupations in Healthcare, Education and Social and Community Services, and Construction Trades. This draw was limited to occupations categorized under the NOC at the 1000- and 2000-levels, and in TEER categories 0, 1, and 2."
+      ],
+      "processing_footnote": false
+    },
+    {
+      "id": "nbpnp-2025-03-05-2025-03-06-skilled_worker-new-brunswick-experience+new-brunswick-graduates",
+      "date_issued": "2025-03-05",
+      "date_issued_end": "2025-03-06",
+      "draw_date_display": "March 5 and March 6, 2025",
+      "year": 2025,
+      "stream_key": "skilled_worker",
+      "stream_name": "New Brunswick Skilled Worker",
+      "invitations": 498,
+      "cutoff_display": "March 6, 2025, 11:59 pm (AST)",
+      "pathways": [
+        "New Brunswick Experience",
+        "New Brunswick Graduates"
+      ],
+      "occupational_categories": [
+        "Healthcare",
+        "Education and Social & Community Services",
+        "Construction Trades"
+      ],
+      "processing_footnote": false
+    }
+  ]
+}

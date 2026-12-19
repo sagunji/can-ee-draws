@@ -10,6 +10,8 @@ import { getBCPNPDraws, getBCPNPDetails } from "./controllers/bcpnp.controller";
 import { getNLPNPDraws, getNLPNPDetails } from "./controllers/nlpnp.controller";
 import { getAAIPDraws, getAAIPDetails } from "./controllers/aaip.controller";
 import { getSINPDraws, getSINPDetails } from "./controllers/sinp.controller";
+import { peiPnp, nbPnp } from "./controllers/atlantic-pnp.controller";
+import { getProvincialDraws } from "./controllers/provincial-draws.controller";
 import { handleScheduledDrawSync } from "./scheduler";
 
 const app = new Hono();
@@ -72,6 +74,12 @@ app.get("/api/draws/aaip/details", getAAIPDetails);
 
 app.get("/api/draws/sinp", getSINPDraws);
 app.get("/api/draws/sinp/details", getSINPDetails);
+
+app.get("/api/draws/peipnp", peiPnp.draws);
+app.get("/api/draws/peipnp/details", peiPnp.details);
+app.get("/api/draws/nbpnp", nbPnp.draws);
+app.get("/api/draws/nbpnp/details", nbPnp.details);
+app.get("/api/draws/provincial", (c) => getProvincialDraws(c, app));
 
 // Export the Worker handlers
 export default {

@@ -17,6 +17,8 @@
     "backfill:nlpnp": "node ./scripts/nlpnp-backfill.js",
     "backfill:aaip": "node ./scripts/aaip-backfill.js",
     "backfill:sinp": "node ./scripts/sinp-backfill.js",
+    "backfill:peipnp": "node ./scripts/atlantic-pnp-backfill.js peipnp",
+    "backfill:nbpnp": "node ./scripts/atlantic-pnp-backfill.js nbpnp",
     "extract": "node ./scripts/extractor.js"
   },
   "keywords": [],
