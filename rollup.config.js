@@ -9,6 +9,7 @@ export default {
     file: "dist/worker.js",
     format: "es",
     sourcemap: true,
+    inlineDynamicImports: true,
   },
   plugins: [
     nodeResolve({

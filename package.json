@@ -16,6 +16,7 @@
     "backfill:bcpnp": "node ./scripts/bcpnp-backfill.js",
     "backfill:nlpnp": "node ./scripts/nlpnp-backfill.js",
     "backfill:aaip": "node ./scripts/aaip-backfill.js",
+    "backfill:sinp": "node ./scripts/sinp-backfill.js",
     "extract": "node ./scripts/extractor.js"
   },
   "keywords": [],
@@ -23,7 +24,8 @@
   "license": "MIT",
   "dependencies": {
     "hono": "^4.7.7",
-    "parse5": "^8.1.1"
+    "parse5": "^8.1.1",
+    "unpdf": "^3.1.0"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261207.1",

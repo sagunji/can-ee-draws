@@ -5,6 +5,7 @@ import { fetchOinpDraws, OINP_PATH, prepareOinpUpdate } from "./oinp-sync.js";
 import { fetchBcpnpDraws, BCPNP_PATH, prepareBcpnpUpdate } from "./bcpnp-sync.js";
 import { fetchNlpnpDraws, NLPNP_PATH, prepareNlpnpUpdate } from "./nlpnp-sync.js";
 import { fetchAaipDraws, AAIP_PATH, prepareAaipUpdate } from "./aaip-sync.js";
+import { fetchSinpDraws, prepareSinpUpdate, SINP_PAGE_URL, SINP_PATH } from "./sinp-sync.js";
 
 const DRAWS_PATH = "data/ee-draws.json";
 const DISTRIBUTION_PATH = "data/distribution.json";
@@ -154,6 +155,27 @@ async function prepareAlbertaUpdate(env, baseCommitSha) {
   };
 }
 
+async function prepareSaskatchewanUpdate(env, baseCommitSha) {
+  const [source, existing] = await Promise.all([
+    fetchSinpDraws(),
+    getJsonFile(env, SINP_PATH, baseCommitSha),
+  ]);
+  const update = prepareSinpUpdate(existing, source);
+  return {
+    sinpAdded: update.newDraws.length,
+    files: update.changed ? [jsonFile(SINP_PATH, update.data)] : [],
+    notifications: env.DRAW_WEBHOOK_TOKEN ? update.newDraws.map((draw) => ({
+      program: "SINP",
+      eventId: draw.id,
+      category: draw.stream_name,
+      date: draw.date_issued,
+      invitationsIssued: draw.invitations,
+      score: { label: "Lowest ranked SINP candidate score", minimum: draw.minimum_score },
+      source_url: SINP_PAGE_URL,
+    })) : [],
+  };
+}
+
 export async function syncLatestDraw(env) {
   validateEnvironment(env);
   const baseCommitSha = await getBranchHead(env);
@@ -163,6 +185,7 @@ export async function syncLatestDraw(env) {
     ["BC PNP", prepareBritishColumbiaUpdate(env, baseCommitSha)],
     ["NLPNP", prepareNewfoundlandAndLabradorUpdate(env, baseCommitSha)],
     ["AAIP", prepareAlbertaUpdate(env, baseCommitSha)],
+    ["SINP", prepareSaskatchewanUpdate(env, baseCommitSha)],
   ];
   const results = await Promise.allSettled(jobs.map(([, job]) => job));
   const updates = results.flatMap((result) => result.status === "fulfilled" ? [result.value] : []);
@@ -172,12 +195,14 @@ export async function syncLatestDraw(env) {
   const bcpnpAdded = updates.find((update) => update.bcpnpAdded !== undefined)?.bcpnpAdded;
   const nlpnpAdded = updates.find((update) => update.nlpnpAdded !== undefined)?.nlpnpAdded;
   const aaipAdded = updates.find((update) => update.aaipAdded !== undefined)?.aaipAdded;
+  const sinpAdded = updates.find((update) => update.sinpAdded !== undefined)?.sinpAdded;
   const labels = [
     files.some(({ path }) => path === DRAWS_PATH) ? `draw #${drawNumber}` : null,
     files.some(({ path }) => path === OINP_PATH) ? "OINP draws" : null,
     files.some(({ path }) => path === BCPNP_PATH) ? "BC PNP draws" : null,
     files.some(({ path }) => path === NLPNP_PATH) ? "NLPNP draws" : null,
     files.some(({ path }) => path === AAIP_PATH) ? "AAIP draws" : null,
+    files.some(({ path }) => path === SINP_PATH) ? "SINP draws" : null,
   ].filter(Boolean);
   const commitSha = files.length
     ? await commitFiles(env, baseCommitSha, files, `[bot] Update ${labels.join(" and ")}`)
@@ -207,7 +232,7 @@ export async function syncLatestDraw(env) {
   const status = failures.length
     ? (updates.length ? "partial" : "skipped")
     : (files.length ? "updated" : "unchanged");
-  return { status, failures, drawNumber, oinpAdded, bcpnpAdded, nlpnpAdded, aaipAdded, commitSha };
+  return { status, failures, drawNumber, oinpAdded, bcpnpAdded, nlpnpAdded, aaipAdded, sinpAdded, commitSha };
 }
 
 export async function handleScheduledDrawSync(controller, env, _ctx) {

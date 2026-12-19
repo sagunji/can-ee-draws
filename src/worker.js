@@ -9,6 +9,7 @@ import { getOINPDraws, getOINPDetails } from "./controllers/oinp.controller";
 import { getBCPNPDraws, getBCPNPDetails } from "./controllers/bcpnp.controller";
 import { getNLPNPDraws, getNLPNPDetails } from "./controllers/nlpnp.controller";
 import { getAAIPDraws, getAAIPDetails } from "./controllers/aaip.controller";
+import { getSINPDraws, getSINPDetails } from "./controllers/sinp.controller";
 import { handleScheduledDrawSync } from "./scheduler";
 
 const app = new Hono();
@@ -68,6 +69,9 @@ app.get("/api/draws/nlpnp/details", getNLPNPDetails);
 
 app.get("/api/draws/aaip", getAAIPDraws);
 app.get("/api/draws/aaip/details", getAAIPDetails);
+
+app.get("/api/draws/sinp", getSINPDraws);
+app.get("/api/draws/sinp/details", getSINPDetails);
 
 // Export the Worker handlers
 export default {

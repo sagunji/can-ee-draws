@@ -82,6 +82,15 @@ const getApiInfo = (c) => {
         path: "/api/draws/aaip/details",
         description: "Get AAIP source metadata, years, and stream keys",
       },
+      sinpDraws: {
+        path: "/api/draws/sinp",
+        description: "Get Saskatchewan EOI selections with optional year and stream filters",
+        parameters: ["year (optional)", "stream_key (optional)"],
+      },
+      sinpDetails: {
+        path: "/api/draws/sinp/details",
+        description: "Get SINP source metadata, years, and stream keys",
+      },
     },
   });
 };
