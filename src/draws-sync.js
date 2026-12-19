@@ -35,6 +35,7 @@ const categoryMappings = [
   [/^education$/i, "Education"],
   [/physician/i, "Physician"],
   [/military/i, "Military"],
+  [/researchers/i, "Researchers"],
   [/no program specified/i, null],
 ];
 
