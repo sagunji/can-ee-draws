@@ -23,7 +23,7 @@ async function getRegionalSnapshot(c) {
     try {
       const response = await fetch(`https://raw.githubusercontent.com/${ref}/data/rcip-fcip-draws.json`, {
         signal: AbortSignal.timeout(3_000),
-        redirect: "error",
+        redirect: "manual",
       });
       if (!response.ok) throw new Error(`GitHub returned HTTP ${response.status}`);
       const data = await response.json();
