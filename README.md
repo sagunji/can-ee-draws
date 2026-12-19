@@ -28,7 +28,7 @@ https://can-ee-draws.karanjit-sagun01.workers.dev
 1. **Get All Draws**
 
    ```
-   GET /draws
+   GET /api/draws
    ```
 
    Query Parameters:
@@ -39,27 +39,43 @@ https://can-ee-draws.karanjit-sagun01.workers.dev
 2. **Get Latest Draw**
 
    ```
-   GET /draws/latest
+   GET /api/draws/latest
    ```
 
    Returns the draw closest to today's date
 
 3. **Get Candidate Pool Distribution**
    ```
-   GET /pool
+   GET /api/pool
    ```
    Returns the current CRS score distribution of candidates in the Express Entry pool
 
+4. **Get Pool Progress**
+
+   ```
+   GET /api/pool/progress
+   ```
+
+   Returns the current pool progress relative to the most recent draw.
+
+5. **Get Draw Categories**
+
+   ```
+   GET /api/categories
+   ```
+
+   Returns the available draw categories and their counts.
+
 ### API Documentation
 
-For detailed API documentation, visit: [https://can-ee-draws.workers.dev/api/docs](https://can-ee-draws.workers.dev/api/docs)
+For a live catalog of the API routes, request `GET /` on the base URL.
 
 ## 💻 Local Development
 
 1. Clone the repository
 
    ```bash
-   git clone https://github.com/yourusername/can-ee-draws.git
+   git clone https://github.com/sagunji/can-ee-draws.git
    cd can-ee-draws
    ```
 
